@@ -2,8 +2,8 @@
   "id": "a630680e-95a8-457e-8190-5c47410a9aa0",
   "slug": "queso-for-a-cause-at-lebanon-pancheros",
   "title": "Queso for a Cause at Lebanon Pancheros!",
-  "seo_title": "Queso for a Cause at Pancheros in Lebanon, MO",
-  "description": "Queso for a Cause is a fundraiser dinner at Pancheros Mexican Grill where you eat a meal while supporting the Lebanon Area Foundation, which Pancheros will donate 10% of all sales during the event to. Family and friends are invited to come anytime during the event. It takes place Thursday, December 10, 2026, from 5:00 PM to 8:00 PM at 1539 S Jefferson Ave in Lebanon, MO.",
+  "seo_title": "Queso for a Cause Fundraiser at Pancheros",
+  "description": "This is a fundraising meal where you eat at Pancheros and help support the Lebanon Area Foundation, which was chosen as the beneficiary of the restaurant's annual Queso for a Cause event. Pancheros will donate 10% of all sales during the event to the foundation to support local community initiatives. Families, friends, and anyone hungry for a burrito are invited to stop in at any point during the event.",
   "start": "2026-12-10T23:00:00+00:00",
   "end": "2026-12-11T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,7 +16,10 @@
     "website": "https://allevents.in/org/lebanon-area-foundation/23927779"
   },
   "categories": [
-    "community"
+    "community",
+    "family",
+    "live-music",
+    "food-and-drink"
   ],
   "price": null,
   "is_free": null,
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/queso-for-a-cause-at-lebanon-pancheros/200031069315153"
   ],
-  "updated_at": "2026-11-28T10:26:49.601Z",
+  "updated_at": "2026-11-29T10:29:56.631Z",
   "public_slug": "queso-for-cause-at-lebanon-pancheros-2026-12-10",
   "city_slug": "lebanon",
   "path": "/events/lebanon/queso-for-cause-at-lebanon-pancheros-2026-12-10/",

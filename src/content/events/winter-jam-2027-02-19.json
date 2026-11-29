@@ -2,8 +2,8 @@
   "id": "4bc4719a-cd9f-4576-a116-ffcec146b8e1",
   "slug": "winter-jam",
   "title": "Winter Jam",
-  "seo_title": "Winter Jam 2027 Christian Music Night with Crowder",
-  "description": "Winter Jam 2027 is an evening of Christian music and worship featuring Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, and NewSong, plus a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts things off, and General Admission doors open at 6:00pm. No advance tickets are needed; entry is a $15 donation at the door, and parking is $20 ($50 premium).",
+  "seo_title": "Winter Jam 2027 Christian Music Night",
+  "description": "Winter Jam is a night of Christian music and worship featuring Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, and NewSong, with a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts earlier for those who arrive early. Entry is a $15 donation at the door and no advance tickets are required; parking is $20, or $50 for premium parking.",
   "start": "2027-02-20T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -12,21 +12,21 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Missouri State University",
+    "name": "Great Southern Bank Arena",
     "website": "https://greatsouthernbankarena.com/"
   },
   "categories": [
     "networking",
     "live-music"
   ],
-  "price": "$15 donation at the door; parking $20 ($50 premium)",
+  "price": "$15 donation at the door",
   "is_free": false,
   "registration_url": "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097",
   "image_url": null,
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097"
   ],
-  "updated_at": "2026-11-28T10:26:49.601Z",
+  "updated_at": "2026-11-29T10:29:56.631Z",
   "public_slug": "winter-jam-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/winter-jam-2027-02-19/",

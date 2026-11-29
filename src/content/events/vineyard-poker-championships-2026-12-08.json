@@ -2,8 +2,8 @@
   "id": "7448dbb5-1ea5-489d-b12f-50587113e00d",
   "slug": "vineyard-poker-championships",
   "title": "Vineyard Poker Championships",
-  "seo_title": "Vineyard Poker Championships in Ozark, MO | Dec 8",
-  "description": "The Vineyard Poker Championships is an invite-only poker tournament where players who earned their seat through previous Vineyard poker nights compete for one championship, with fine cigars and friendly rivalry along the way. The buy-in is $50, and reservations can be made by calling (417) 882-0399 or online. It takes place Tuesday, December 8, 2026 at 6:00 PM at Vineyard Market, 1759 W State Hwy J, Ozark, MO.",
+  "seo_title": "Vineyard Poker Championships | Invite-Only Tournament",
+  "description": "This is an invite-only poker tournament where players compete for the championship over an evening of poker, fine cigars, good company, and friendly rivalry. It is reserved for players who earned their seat through the previous poker nights, and the field has been narrowed so the stakes are higher. The buy-in is $50, and you can sign up by calling (417) 882-0399 or reserving online.",
   "start": "2026-12-09T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,9 +25,9 @@
   "source_urls": [
     "https://thevineyardmarket.com/events/vineyard-poker-championships-december-2026"
   ],
-  "updated_at": "2026-11-28T10:26:49.601Z",
+  "updated_at": "2026-11-29T10:29:56.631Z",
   "public_slug": "vineyard-poker-championships-2026-12-08",
   "city_slug": "ozark",
   "path": "/events/ozark/vineyard-poker-championships-2026-12-08/",
-  "action_type": "details"
+  "action_type": "register"
 }

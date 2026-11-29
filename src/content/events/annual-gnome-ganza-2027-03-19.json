@@ -1,0 +1,34 @@
+{
+  "id": "a065fd9c-0c80-41ed-b3d3-d628d99ac646",
+  "slug": "annual-gnome-a-ganza",
+  "title": "Annual Gnome-A-Ganza",
+  "seo_title": "Annual Gnome-A-Ganza Arborist Gathering",
+  "description": "Annual Gnome-A-Ganza is a two-day gathering of the arborist community with hands-on tree climbing, rigging, networking, and learning. It is a business networking event for people who work with trees, with plenty of gnome-themed fun along the way.",
+  "start": "2027-03-19T13:30:00+00:00",
+  "end": "2027-03-22T01:30:00+00:00",
+  "timezone": "America/Chicago",
+  "annual": true,
+  "venue": "3930 W Junge Blvd",
+  "address": "3930 West Junge Boulevard, Joplin, MO, 64801",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "networking"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/annual-gnome-a-ganza-tickets-2005466164283",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198678935%2F2261477308063%2F1%2Foriginal.20261125-132558?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.862&fp-y=0.632&s=c983ceab18c855efa8765e6a5f92205a",
+  "source_urls": [
+    "https://www.eventbrite.com/e/annual-gnome-a-ganza-tickets-2005466164283"
+  ],
+  "updated_at": "2026-11-29T10:29:56.631Z",
+  "public_slug": "annual-gnome-ganza-2027-03-19",
+  "city_slug": "joplin",
+  "path": "/events/joplin/annual-gnome-ganza-2027-03-19/",
+  "action_type": "details"
+}

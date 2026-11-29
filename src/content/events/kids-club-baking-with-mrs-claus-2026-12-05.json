@@ -1,0 +1,33 @@
+{
+  "id": "c63a4ec4-190f-47ff-89b1-9607cbe1f326",
+  "slug": "kids-club-baking-with-mrs-claus",
+  "title": "Kids’ Club Baking with Mrs. Claus",
+  "seo_title": "Kids' Club Baking with Mrs. Claus",
+  "description": "Kids join Mrs. Claus and Santa's Elves to bake and decorate Christmas cookies. Each child also decorates their own chef's apron and hat to take home.",
+  "start": "2026-12-05T17:00:00+00:00",
+  "end": "2026-12-05T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Table Rock Event Room at Fun Mountain",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/baking-with-mrs-claus",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2022/11/Web-JPG-2025_BCL_Events_Holidays_Christmas_Characters_Mrs-Clause-Cookie-2.jpg",
+  "source_urls": [
+    "https://bigcedar.com/activity/baking-with-mrs-claus"
+  ],
+  "updated_at": "2026-11-29T10:29:56.631Z",
+  "public_slug": "kids-club-baking-with-mrs-claus-2026-12-05",
+  "city_slug": "branson",
+  "path": "/events/branson/kids-club-baking-with-mrs-claus-2026-12-05/",
+  "action_type": "details"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "9b9566d7-4300-4ecc-b2c0-578d34585458",
+  "slug": "waffles-the-grinch",
+  "title": "Waffles & The Grinch",
+  "seo_title": "Waffles & The Grinch Movie Event",
+  "description": "Waffles & The Grinch is a holiday event where you can enjoy waffles and watch The Grinch on the big screen. It is hosted by B&B Theatres Joplin 7 & B-Roll Bowling.",
+  "start": "2026-12-05T16:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "B&B Theatres Joplin 7 & B-Roll Bowling",
+  "address": "3129 S Hammons Blvd, Joplin, MO 64804-4455, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "B&B Theatres Joplin 7 & B-Roll Bowling",
+    "website": null
+  },
+  "categories": [
+    "sports"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/waffles-andamp-the-grinch-eid3a0edg9r3k",
+  "image_url": "https://dyn-image.allevents.in/generate-image?v=4&title=Waffles+%26+The+Grinch&date=Sat%2C+05+Dec+at+10%3A00+am&bg=5",
+  "source_urls": [
+    "https://happeningnext.com/event/waffles-andamp-the-grinch-eid3a0edg9r3k"
+  ],
+  "updated_at": "2026-11-29T10:29:56.631Z",
+  "public_slug": "waffles-grinch-2026-12-05",
+  "city_slug": "joplin",
+  "path": "/events/joplin/waffles-grinch-2026-12-05/",
+  "action_type": "details"
+}
