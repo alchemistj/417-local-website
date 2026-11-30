@@ -1,9 +1,9 @@
 {
   "id": "ead6fab6-a4c0-4050-901d-a8b61a32c19b",
   "slug": "wynonna-judd-the-hard-truth-tour",
-  "title": "WYNONNA JUDD – The Hard Truth Tour",
-  "seo_title": "Wynonna Judd – The Hard Truth Tour Live Concert",
-  "description": "This is a live concert by country music artist Wynonna Judd on her Hard Truth Tour, where you watch her perform her music on stage. She first rose to fame with her mother, Naomi, as one half of The Judds, with eight consecutive No. 1 hits before a solo career, and The Hard Truth features some of her most personal work yet. Tickets should be bought only from HammonsHall.com or MissouriStateTix.com, the official ticket sources.",
+  "title": "Wynonna Judd – The Hard Truth Tour",
+  "seo_title": "Wynonna Judd: The Hard Truth Tour Live Concert",
+  "description": "This is a live country music concert where you see Wynonna Judd perform songs from her latest project, The Hard Truth, along with her powerful voice and personal storytelling. She first rose to fame alongside her mother, Naomi, as one half of The Judds, scoring eight consecutive No. 1 hits before going solo. Tickets should be bought only through HammonsHall.com or MissouriStateTix.com.",
   "start": "2027-02-20T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -12,7 +12,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Juanita K. Hammons Hall for the Performing Arts",
+    "name": "Missouri State University",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -25,7 +25,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4096"
   ],
-  "updated_at": "2026-11-29T10:29:56.631Z",
+  "updated_at": "2026-11-30T10:31:34.743Z",
   "public_slug": "wynonna-judd-hard-truth-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/wynonna-judd-hard-truth-2027-02-19/",

@@ -3,7 +3,7 @@
   "slug": "free-pictures-with-santa-at-front-page",
   "title": "Free Pictures with Santa at Front Page",
   "seo_title": "Free Pictures with Santa at Front Page",
-  "description": "Meet Santa and take free holiday photos in the Santa area using your own phone or camera, with staff on hand to offer guidance if needed. Admission is free and all ages are encouraged to visit. Expect a line: you'll get a number on arrival and can shop and walk around the store while you wait. The venue is wheelchair accessible with a large free parking lot, and pets are welcome on a leash or in a carrier if they are comfortable in crowds.",
+  "description": "Meet Santa and take free holiday photos in the Santa area using your own phone or camera, with staff on hand to offer guidance if needed. All ages are encouraged to visit, and pets are welcome on a leash or in a carrier if they are comfortable in crowds. Expect a line: you get a number on arrival and can shop and walk around the store while you wait. The venue is wheelchair accessible and has a large lot with free parking.",
   "start": "2026-12-19T19:00:00+00:00",
   "end": "2026-12-19T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,18 +16,23 @@
     "website": null
   },
   "categories": [
-    "holiday"
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
   ],
-  "price": "Free",
-  "is_free": true,
+  "price": null,
+  "is_free": null,
   "registration_url": "https://happeningnext.com/event/free-pictures-with-santa-at-front-page-eid3a0e4oj68a",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy81M2FkOTljNGM0NzRmMDJhMTNkMTBhMmY5ZWU2NWQ5YWY1YmFiNWNkOWZlZTgzZDk4NmU2NmQyYTZhYTVlZGNjLXJpbWctdzExNDktaDEzNjktZGM5ODA4MDgtZ21pcj92PTE3OTA4NTgyNTA.avif",
   "source_urls": [
     "https://happeningnext.com/event/free-pictures-with-santa-at-front-page-eid3a0e4oj68a"
   ],
-  "updated_at": "2026-11-29T10:29:56.631Z",
+  "updated_at": "2026-11-30T10:31:34.743Z",
   "public_slug": "free-pictures-with-santa-at-front-page-2026-12-19",
   "city_slug": "joplin",
   "path": "/events/joplin/free-pictures-with-santa-at-front-page-2026-12-19/",
-  "action_type": "show_up"
+  "action_type": "details"
 }

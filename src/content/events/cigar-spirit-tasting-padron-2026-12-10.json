@@ -3,7 +3,7 @@
   "slug": "cigar-spirit-tasting-padron",
   "title": "Cigar & Spirit Tasting | Padron",
   "seo_title": "Holiday Cigar & Spirit Tasting with Padron Cigars",
-  "description": "This is a holiday edition of a cigar and spirit tasting featuring Padron Cigars and a lineup of spirits still to be announced. Guests enjoy cigars, good company, and holiday cheer, and a Best Santa Claus Contest may be added, so wearing your best Santa outfit is encouraged. Tickets are $65, and reservations are required by phone at (417) 882-0399 or online.",
+  "description": "This holiday edition of the Cigar & Spirit Tasting pairs Padron cigars with a lineup of spirits chosen for the season (spirits to be announced), with good company and holiday cheer. A Best Santa Claus Contest may be added with a possible special prize, and the suggested attire is your best Santa Claus outfit. Tickets are $65, and reservations are advised by calling (417) 882-0399 or reserving online.",
   "start": "2026-12-11T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -17,7 +17,8 @@
   },
   "categories": [
     "food-and-drink",
-    "holiday"
+    "holiday",
+    "community"
   ],
   "price": "$65",
   "is_free": false,
@@ -26,7 +27,7 @@
   "source_urls": [
     "https://thevineyardmarket.com/events/cigar-spirit-tasting-padron-december-2026"
   ],
-  "updated_at": "2026-11-29T10:29:56.631Z",
+  "updated_at": "2026-11-30T10:31:34.743Z",
   "public_slug": "cigar-spirit-tasting-padron-2026-12-10",
   "city_slug": "ozark",
   "path": "/events/ozark/cigar-spirit-tasting-padron-2026-12-10/",

@@ -3,7 +3,7 @@
   "slug": "derrick-stroup-running-hot-tour",
   "title": "DERRICK STROUP: RUNNING HOT TOUR",
   "seo_title": "Derrick Stroup: Running Hot Tour Stand-Up Comedy",
-  "description": "Stand-up comedian Derrick Stroup, an Alabama native, performs rapid-fire Southern storytelling on his Running Hot Tour. His debut Netflix special, Nostalgic, looks back on growing up as a 90's kid in rural Alabama, and he has appeared on The Tonight Show Starring Jimmy Fallon. Tickets are reserved seating and range from $37.26 to $175.95; there is no elevator access to the balcony, no outside food or drink is allowed in the theatre, and you can call 417-863-9491 with questions or for ADA seating.",
+  "description": "Stand-up comedian Derrick Stroup, an Alabama native, performs rapid-fire Southern storytelling on his Running Hot Tour. His debut Netflix special, Nostalgic, looks back on growing up as a 90's kid in rural Alabama, and he has appeared on The Tonight Show Starring Jimmy Fallon. Seating is reserved, there is no elevator access to the balcony, and no outside food or drink is allowed in the theatre; call 417-863-9491 with questions or for ADA seating.",
   "start": "2027-03-28T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -16,17 +16,16 @@
     "website": null
   },
   "categories": [
-    "comedy",
     "arts-and-theater"
   ],
-  "price": "$37.26 to $175.95",
-  "is_free": false,
-  "registration_url": "https://www.etix.com/ticket/p/73864979/derrick-strouprunning-hot-tour-springfield-gillioz-theatre?partner_id=100",
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://gillioztheatre.com/event/derrick-stroup-running-hot-tour/gillioz-theatre/e-springfield-missouri",
   "image_url": "https://gillioztheatre.com/wp-content/uploads/2026/10/derrick-stroup-running-hot-tour.jpeg",
   "source_urls": [
     "https://gillioztheatre.com/event/derrick-stroup-running-hot-tour/gillioz-theatre/e-springfield-missouri"
   ],
-  "updated_at": "2026-11-29T10:29:56.631Z",
+  "updated_at": "2026-11-30T10:31:34.743Z",
   "public_slug": "derrick-stroup-running-hot-2027-03-27",
   "city_slug": "springfield",
   "path": "/events/springfield/derrick-stroup-running-hot-2027-03-27/",

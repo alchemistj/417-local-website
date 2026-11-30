@@ -2,8 +2,8 @@
   "id": "9b9566d7-4300-4ecc-b2c0-578d34585458",
   "slug": "waffles-the-grinch",
   "title": "Waffles & The Grinch",
-  "seo_title": "Waffles & The Grinch Movie Event",
-  "description": "Waffles & The Grinch is a holiday event where you can enjoy waffles and watch The Grinch on the big screen. It is hosted by B&B Theatres Joplin 7 & B-Roll Bowling.",
+  "seo_title": "Waffles & The Grinch Family Movie Morning",
+  "description": "Watch a Grinch-themed showing of The Grinch with a waffle included with every ticket, then visit the waffle bar for toppings and take photos with the Grinch and his dog Max. Families are encouraged to wear Christmas PJs. Tickets are required, and since the 10AM showing sold out, a second showing was added at 12:30PM.",
   "start": "2026-12-05T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -16,7 +16,8 @@
     "website": null
   },
   "categories": [
-    "sports"
+    "sports",
+    "holiday"
   ],
   "price": null,
   "is_free": null,
@@ -25,7 +26,7 @@
   "source_urls": [
     "https://happeningnext.com/event/waffles-andamp-the-grinch-eid3a0edg9r3k"
   ],
-  "updated_at": "2026-11-29T10:29:56.631Z",
+  "updated_at": "2026-11-30T10:31:34.743Z",
   "public_slug": "waffles-grinch-2026-12-05",
   "city_slug": "joplin",
   "path": "/events/joplin/waffles-grinch-2026-12-05/",
