@@ -1,0 +1,33 @@
+{
+  "id": "1c6c1e5b-ca9c-49d7-b521-657d7c9355d0",
+  "slug": "acc-rec-ceramics",
+  "title": "Acc Rec Ceramics",
+  "seo_title": "Acc Rec Ceramics Class",
+  "description": "Acc Rec Ceramics is a ceramics class where you work with clay in a hands-on workshop setting. No further details about the audience, price, or registration are available.",
+  "start": "2026-12-03T15:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "305 E Talmage",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9365",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9365"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "acc-rec-ceramics-2026-12-03",
+  "city_slug": "springfield",
+  "path": "/events/springfield/acc-rec-ceramics-2026-12-03/",
+  "action_type": "signup"
+}

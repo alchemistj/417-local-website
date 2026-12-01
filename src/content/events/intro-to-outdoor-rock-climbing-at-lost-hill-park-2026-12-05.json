@@ -1,0 +1,33 @@
+{
+  "id": "0dd08b31-8731-4e6c-b6b2-2d56b42af24b",
+  "slug": "intro-to-outdoor-rock-climbing-at-lost-hill-park",
+  "title": "Intro. to Outdoor Rock Climbing at Lost Hill Park",
+  "seo_title": "Intro to Outdoor Rock Climbing at Lost Hill Park",
+  "description": "This is an introduction to outdoor rock climbing, held outdoors at Lost Hill Park. It is a chance to learn the basics of climbing on real rock. No other details about pricing, gear, or experience requirements are listed.",
+  "start": "2026-12-05T19:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Lost Hill Park",
+  "address": "4705 N Farm Road 151, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9849",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9849"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "intro-to-outdoor-rock-climbing-at-lost-hill-park-2026-12-05",
+  "city_slug": "springfield",
+  "path": "/events/springfield/intro-to-outdoor-rock-climbing-at-lost-hill-park-2026-12-05/",
+  "action_type": "details"
+}

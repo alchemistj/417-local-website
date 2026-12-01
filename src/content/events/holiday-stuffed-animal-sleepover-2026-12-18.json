@@ -1,0 +1,33 @@
+{
+  "id": "28a76f20-62d3-4746-8ace-d7e5894c0152",
+  "slug": "holiday-stuffed-animal-sleepover",
+  "title": "Holiday Stuffed Animal Sleepover",
+  "seo_title": "Holiday Stuffed Animal Sleepover at Lebanon-Laclede Library",
+  "description": "This is a holiday-themed stuffed animal sleepover hosted by the Lebanon-Laclede County Library. Stuffed animals stay at the library overnight, and the event runs into the following morning.",
+  "start": "2026-12-18T20:00:00+00:00",
+  "end": "2026-12-19T16:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "915 S Jefferson Ave, Lebanon, MO, United States, Missouri 65536",
+  "address": "915 S Jefferson Ave, Lebanon, MO 65536-3667, United States, Lebanon, MO",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": "Lebanon-Laclede County Library",
+    "website": "https://allevents.in/org/lebanon-laclede-county-library/21264264"
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/lebanon/holiday-stuffed-animal-sleepover/200031114602311",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8xMjhhZjBlNzJlNjdlMGUyYmVkYjlmYzJmYjhhOGNiY2RhZDRkMzZmYjczODEzZTk0OTQyNjI3ZGUxNjVlZTBmLXJpbWctdzEyMDAtaDYzMC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NTQ5ODQ1MQ.avif",
+  "source_urls": [
+    "https://allevents.in/lebanon/holiday-stuffed-animal-sleepover/200031114602311"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "holiday-stuffed-animal-sleepover-2026-12-18",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/holiday-stuffed-animal-sleepover-2026-12-18/",
+  "action_type": "details"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "122789f1-9ce1-4d69-b2c9-e9b6a549e19c",
+  "slug": "sip-and-stroll-at-gardens-aglow",
+  "title": "Sip and Stroll at Gardens Aglow",
+  "seo_title": "Sip and Stroll at Gardens Aglow | Ages 21 and Up",
+  "description": "Sip and Stroll at Gardens Aglow is a holiday festival where you walk through a Japanese stroll garden outdoors while enjoying a drink. This visit is for guests ages 21 and up.",
+  "start": "2026-12-10T23:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Mizumoto Japanese Stroll Garden",
+  "address": "2400 S Scenic, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "outdoors",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10011",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10011"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "sip-and-stroll-at-gardens-aglow-2026-12-10",
+  "city_slug": "springfield",
+  "path": "/events/springfield/sip-and-stroll-at-gardens-aglow-2026-12-10/",
+  "action_type": "details"
+}

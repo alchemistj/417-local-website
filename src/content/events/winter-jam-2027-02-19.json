@@ -2,18 +2,18 @@
   "id": "4bc4719a-cd9f-4576-a116-ffcec146b8e1",
   "slug": "winter-jam",
   "title": "Winter Jam",
-  "seo_title": "Winter Jam 2027 Christian Music Night with Crowder",
-  "description": "Winter Jam 2027 is a night of Christian music and worship featuring Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, and NewSong, plus a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts things off, so arrive early. Entry is a $15 donation at the door with no advance tickets required; Jam Nation doors open at 5:00pm and general admission at 6:00pm, and parking is $20 or $50 for premium.",
+  "seo_title": "Winter Jam 2027 Christian Music Night",
+  "description": "Winter Jam 2027 is a night of Christian music and worship featuring Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, and NewSong, with a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts earlier for those who arrive early. No advance tickets are needed; entry is a $15 donation at the door, and parking is $20 ($50 premium) online in advance or at the lot entrance.",
   "start": "2027-02-20T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": "901 S. National Ave.",
+  "address": null,
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Great Southern Bank Arena",
-    "website": "https://greatsouthernbankarena.com/"
+    "name": "Missouri State University",
+    "website": null
   },
   "categories": [
     "networking",
@@ -26,7 +26,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097"
   ],
-  "updated_at": "2026-11-30T10:31:34.743Z",
+  "updated_at": "2026-12-01T10:33:32.782Z",
   "public_slug": "winter-jam-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/winter-jam-2027-02-19/",

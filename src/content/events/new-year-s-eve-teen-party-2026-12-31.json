@@ -1,0 +1,37 @@
+{
+  "id": "b1a0fa14-7f6e-49f4-9b46-ef19982f498f",
+  "slug": "new-years-eve-teen-party",
+  "title": "New Year’s Eve Teen Party",
+  "seo_title": "New Year's Eve Teen Party at Fun Mountain",
+  "description": "This is a New Year's Eve party for teens at Fun Mountain. Teens get a private dinner with a DJ, followed by a private Holiday Lights Tram Tour, as part of the evening's celebration.",
+  "start": "2027-01-01T01:00:00+00:00",
+  "end": "2027-01-01T06:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Fun Mountain",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday",
+    "classes-and-workshops",
+    "arts-and-theater",
+    "sports"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/new-years-eve-teen-party",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2023/11/Teen-New-Year-Party.jpg",
+  "source_urls": [
+    "https://bigcedar.com/activity/new-years-eve-teen-party",
+    "https://bigcedar.com/activity/new-years-eve-kids-party"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "new-year-s-eve-teen-party-2026-12-31",
+  "city_slug": "branson",
+  "path": "/events/branson/new-year-s-eve-teen-party-2026-12-31/",
+  "action_type": "details"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1239a5f6-8015-41ba-b128-72bb2ead4297",
+  "slug": "senior-night-out-bingo-pizza",
+  "title": "Senior Night Out: Bingo & Pizza",
+  "seo_title": "Senior Night Out: Bingo & Pizza for Ages 55+",
+  "description": "Senior Night Out is a community gathering where you can play bingo and enjoy pizza. It is for adults ages 55 and up.",
+  "start": "2026-12-10T21:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Northview Center",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10006",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10006"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "senior-night-out-bingo-pizza-2026-12-10",
+  "city_slug": "springfield",
+  "path": "/events/springfield/senior-night-out-bingo-pizza-2026-12-10/",
+  "action_type": "details"
+}

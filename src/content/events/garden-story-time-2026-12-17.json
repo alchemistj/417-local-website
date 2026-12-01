@@ -1,0 +1,34 @@
+{
+  "id": "c0bb6487-c8fc-4f08-a26b-da239b10c5b3",
+  "slug": "garden-story-time",
+  "title": "Garden Story Time",
+  "seo_title": "Garden Story Time for All Ages",
+  "description": "Garden Story Time is a story time session set in a botanical garden, with an outdoors focus and kids in mind. It is for all ages, so families can attend together.",
+  "start": "2026-12-17T16:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Springfield Botanical Gardens",
+  "address": "2400 S Scenic Avenue, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "kids",
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9758",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9758"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "garden-story-time-2026-12-17",
+  "city_slug": "springfield",
+  "path": "/events/springfield/garden-story-time-2026-12-17/",
+  "action_type": "details"
+}

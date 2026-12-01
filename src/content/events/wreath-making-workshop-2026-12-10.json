@@ -1,0 +1,34 @@
+{
+  "id": "63d0299c-195f-4977-a37a-680228e0ad5d",
+  "slug": "wreath-making-workshop",
+  "title": "Wreath Making Workshop",
+  "seo_title": "Wreath Making Workshop for Ages 15 and Up",
+  "description": "This is a hands-on wreath making workshop where participants create their own wreath. It is for ages 15 and up. The workshop is held outdoors at the botanical gardens.",
+  "start": "2026-12-10T23:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Springfield Botanical Gardens",
+  "address": "2400 S Scenic Avenue, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "professional-development",
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10010",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10010"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "wreath-making-workshop-2026-12-10",
+  "city_slug": "springfield",
+  "path": "/events/springfield/wreath-making-workshop-2026-12-10/",
+  "action_type": "details"
+}

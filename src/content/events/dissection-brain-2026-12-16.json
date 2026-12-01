@@ -1,0 +1,33 @@
+{
+  "id": "7007f216-d1d0-4204-a11a-3a39ab19cf7d",
+  "slug": "dissection-brain",
+  "title": "Dissection: Brain",
+  "seo_title": "Brain Dissection Program for Grades 6-12",
+  "description": "Dissection: Brain is an outdoors-based program where participants explore a brain through hands-on dissection. It is designed for students in grades 6-12.",
+  "start": "2026-12-16T15:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Rutledge-Wilson Farm Park",
+  "address": "3825 W Farm Road 146, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9998",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9998"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "dissection-brain-2026-12-16",
+  "city_slug": "springfield",
+  "path": "/events/springfield/dissection-brain-2026-12-16/",
+  "action_type": "details"
+}

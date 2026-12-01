@@ -1,0 +1,33 @@
+{
+  "id": "59a898b5-65e0-429a-81ed-a6ed44d79b06",
+  "slug": "equine-horses-and-donkeys",
+  "title": "Equine: Horses and Donkeys",
+  "seo_title": "Equine: Horses and Donkeys Farm Program for Kids",
+  "description": "Equine: Horses and Donkeys is an outdoor farm park program where kids learn about horses and donkeys. It is designed for children in grades 1-5, who attend together with an adult.",
+  "start": "2026-12-09T15:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Rutledge-Wilson Farm Park",
+  "address": "3825 W Farm Road 146, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9997",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9997"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "equine-horses-and-donkeys-2026-12-09",
+  "city_slug": "springfield",
+  "path": "/events/springfield/equine-horses-and-donkeys-2026-12-09/",
+  "action_type": "details"
+}

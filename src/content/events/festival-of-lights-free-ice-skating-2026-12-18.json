@@ -1,0 +1,35 @@
+{
+  "id": "7c395802-c5ec-4023-9c81-a662cdafe124",
+  "slug": "festival-of-lights-free-ice-skating",
+  "title": "Festival of Lights Free Ice Skating",
+  "seo_title": "Festival of Lights Free Ice Skating",
+  "description": "Festival of Lights Free Ice Skating is a holiday festival event where you can lace up and skate outdoors at the ice park. It is for all ages, so families, friends, and skaters of any generation can join in.",
+  "start": "2026-12-19T00:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Brightspeed Ice Park",
+  "address": "635 E Trafficway, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "outdoors",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9937",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9937"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "festival-of-lights-free-ice-skating-2026-12-18",
+  "city_slug": "springfield",
+  "path": "/events/springfield/festival-of-lights-free-ice-skating-2026-12-18/",
+  "action_type": "details"
+}

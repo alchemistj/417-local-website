@@ -1,0 +1,33 @@
+{
+  "id": "fb70b86f-02b9-4281-b63f-1d58bb6acfb9",
+  "slug": "critters-crafting-with-santa",
+  "title": "Critters & Crafting with Santa",
+  "seo_title": "Critters & Crafting with Santa for Kids",
+  "description": "Critters & Crafting with Santa is an outdoors holiday event at a farm park where kids can take part in crafting and visit with Santa. It is for children ages 12 and under.",
+  "start": "2026-12-12T16:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Rutledge-Wilson Farm Park",
+  "address": "3825 W Farm Road 146, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10001",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10001"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "critters-crafting-with-santa-2026-12-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/critters-crafting-with-santa-2026-12-12/",
+  "action_type": "details"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "38a407c1-3126-445e-9f9a-42ec2f1d311c",
+  "slug": "heritage-holiday-event",
+  "title": "Heritage Holiday Event",
+  "seo_title": "Heritage Holiday Event with Heritage Tractor",
+  "description": "This is a holiday event hosted by Heritage Tractor, where guests can stop by and take part in the season's festivities. The facts provided don't include details on specific activities, pricing, or who the event is aimed at.",
+  "start": "2026-12-15T22:00:00+00:00",
+  "end": "2026-12-16T01:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "404 South Prosperity Avenue, Joplin, MO 64801",
+  "address": "404 S Prosperity Ave, Joplin, MO 64801-8752, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Heritage Tractor (Joplin MO)",
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/heritage-holiday-event-eid3a0edx1k1o",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy8wZDU5YjgwYTQ3NGJhZTkxOTg2ODMxYWZkMjJjMzVhZDVlMzU3ZjVlMDZkNzZhYTIyMjliYjBjOWYxODI0Y2FlLXJpbWctdzEyMDAtaDYyOC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NjA4OTYxOA.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/heritage-holiday-event-eid3a0edx1k1o"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "heritage-holiday-event-2026-12-15",
+  "city_slug": "joplin",
+  "path": "/events/joplin/heritage-holiday-event-2026-12-15/",
+  "action_type": "details"
+}

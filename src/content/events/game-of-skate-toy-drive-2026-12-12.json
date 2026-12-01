@@ -1,0 +1,33 @@
+{
+  "id": "09c589f2-a7f8-4cf7-b334-2764eadd0596",
+  "slug": "game-of-skate-toy-drive",
+  "title": "Game of SKATE/Toy Drive",
+  "seo_title": "Game of SKATE and Toy Drive",
+  "description": "This is a game of SKATE paired with a toy drive, held at a skate park. The summary says it is for ages 7 and up.",
+  "start": "2026-12-13T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Springfield Skate Park",
+  "address": "945 W Meadowmere Street, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10012",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10012"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "game-of-skate-toy-drive-2026-12-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/game-of-skate-toy-drive-2026-12-12/",
+  "action_type": "details"
+}

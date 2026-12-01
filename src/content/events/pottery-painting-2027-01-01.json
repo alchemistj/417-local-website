@@ -1,0 +1,33 @@
+{
+  "id": "eef80516-6162-4cf7-888c-c325217976b9",
+  "slug": "pottery-painting",
+  "title": "Pottery Painting",
+  "seo_title": "Pottery Painting Class",
+  "description": "Pottery Painting is a one-hour class where you paint a piece of pottery in a hands-on workshop setting. The facts provided don't say who it is aimed at, what supplies are included, or what it costs.",
+  "start": "2027-01-01T20:00:00+00:00",
+  "end": "2027-01-01T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Table Rock Event Room at Fun Mountain",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/pottery-painting",
+  "image_url": null,
+  "source_urls": [
+    "https://bigcedar.com/activity/pottery-painting"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "pottery-painting-2027-01-01",
+  "city_slug": "branson",
+  "path": "/events/branson/pottery-painting-2027-01-01/",
+  "action_type": "details"
+}

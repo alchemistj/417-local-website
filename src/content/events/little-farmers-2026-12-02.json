@@ -1,0 +1,33 @@
+{
+  "id": "6be43bb0-8426-4ae4-af39-9d7231a9caa3",
+  "slug": "little-farmers",
+  "title": "Little Farmers",
+  "seo_title": "Little Farmers: Farm Park Program for Ages 2-5",
+  "description": "Little Farmers is an outdoors program at a farm park where young children take part alongside an adult. It is designed for kids ages 2 to 5, and each child should come with an adult.",
+  "start": "2026-12-02T16:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Rutledge-Wilson Farm Park",
+  "address": "3825 W Farm Road 146, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9989",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9989"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "little-farmers-2026-12-02",
+  "city_slug": "springfield",
+  "path": "/events/springfield/little-farmers-2026-12-02/",
+  "action_type": "details"
+}

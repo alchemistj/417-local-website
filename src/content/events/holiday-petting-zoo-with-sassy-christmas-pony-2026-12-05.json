@@ -1,0 +1,35 @@
+{
+  "id": "ddbc59f1-ec8f-476f-823f-fe14d88e9a2f",
+  "slug": "holiday-petting-zoo-with-sassy-the-christmas-pony",
+  "title": "Holiday Petting Zoo with Sassy the Christmas Pony",
+  "seo_title": "Holiday Petting Zoo with Sassy the Christmas Pony",
+  "description": "Meet Sassy the Christmas pony at a holiday petting zoo, presented by Thunder Bear Ranch as this year's A Very Sassy Christmas. It is a family-friendly visit that is included with museum admission.",
+  "start": "2026-12-05T16:00:00+00:00",
+  "end": "2026-12-05T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Discovery Center of Springfield",
+  "address": "438 E St. Louis St.",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Discovery Center",
+    "website": "https://www.discoverycenter.org/"
+  },
+  "categories": [
+    "arts-and-theater",
+    "family",
+    "holiday"
+  ],
+  "price": "Included with museum admission",
+  "is_free": null,
+  "registration_url": "https://www.discoverycenter.org/event/holiday-petting-zoo-with-sassy-the-christmas-pony",
+  "image_url": null,
+  "source_urls": [
+    "https://www.discoverycenter.org/event/holiday-petting-zoo-with-sassy-the-christmas-pony"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "holiday-petting-zoo-with-sassy-christmas-pony-2026-12-05",
+  "city_slug": "springfield",
+  "path": "/events/springfield/holiday-petting-zoo-with-sassy-christmas-pony-2026-12-05/",
+  "action_type": "details"
+}

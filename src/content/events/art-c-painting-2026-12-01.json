@@ -1,0 +1,33 @@
+{
+  "id": "2379a948-67a4-457b-9179-a73c18841ff8",
+  "slug": "art-c-painting",
+  "title": "Art-C Painting",
+  "seo_title": "Art-C Painting Class for Ages 55 and Up",
+  "description": "Art-C Painting is a class where participants work on painting in a workshop setting. It is for adults ages 55 and up.",
+  "start": "2026-12-01T14:45:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Northview Center",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10007",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10007"
+  ],
+  "updated_at": "2026-12-01T10:33:32.782Z",
+  "public_slug": "art-c-painting-2026-12-01",
+  "city_slug": "springfield",
+  "path": "/events/springfield/art-c-painting-2026-12-01/",
+  "action_type": "details"
+}
