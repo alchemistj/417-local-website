@@ -2,8 +2,8 @@
   "id": "5a18595c-53f2-4f9c-8b29-0bb61fdfb324",
   "slug": "acc-rec-ceramics",
   "title": "Acc Rec Ceramics",
-  "seo_title": "Acc Rec Ceramics Class",
-  "description": "Acc Rec Ceramics is a ceramics class listed under classes and workshops. Details beyond the listing are limited, so check with the venue for what to expect and how to sign up.",
+  "seo_title": "Acc Rec Ceramics Class for Ages 16+ with a Disability",
+  "description": "Acc Rec Ceramics is a hands-on class where you create ceramic projects, made for people ages 16 and up with a disability. Classes are offered three times a week, so you can choose the one that fits your schedule. The cost is $40 for a 4-week session or $10 per class as a drop-in.",
   "start": "2026-12-02T15:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -18,15 +18,15 @@
   "categories": [
     "classes-and-workshops"
   ],
-  "price": null,
-  "is_free": null,
-  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9364",
+  "price": "$40/4wk session, or $10/class drop-in",
+  "is_free": false,
+  "registration_url": "https://anc.apm.activecommunities.com/parkboardspringfieldmo/activity/search?activity_keyword=ar+ceramics&activity_select_param=2&onlineSiteId=0&viewMode=list",
   "image_url": null,
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9364",
     "https://www.parkboard.org/Calendar.aspx?EID=9396"
   ],
-  "updated_at": "2026-12-01T10:33:32.782Z",
+  "updated_at": "2026-12-02T10:32:02.925Z",
   "public_slug": "acc-rec-ceramics-2026-12-02",
   "city_slug": "springfield",
   "path": "/events/springfield/acc-rec-ceramics-2026-12-02/",

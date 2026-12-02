@@ -1,0 +1,34 @@
+{
+  "id": "2a336f68-ec03-461f-b979-5d2006b87efd",
+  "slug": "treats-and-trivia-with-mrs-claus",
+  "title": "Treats and Trivia with Mrs. Claus",
+  "seo_title": "Treats and Trivia with Mrs. Claus",
+  "description": "Treats & Trivia with Mrs. Claus is a festive family holiday experience where guests team up for Christmas-themed trivia. Mrs. Claus hosts the game in the Elves Winter Workshop. It is geared toward families.",
+  "start": "2026-12-22T15:00:00+00:00",
+  "end": "2026-12-22T16:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Table Rock Event Room at Fun Mountain",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "professional-development",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/treats-and-trivia-with-mrs-claus",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2026/11/Woman_leading_restaurant_trivia_…_9c2e7d83_2K.jpg",
+  "source_urls": [
+    "https://bigcedar.com/activity/treats-and-trivia-with-mrs-claus"
+  ],
+  "updated_at": "2026-12-02T10:32:02.925Z",
+  "public_slug": "treats-and-trivia-with-mrs-claus-2026-12-22",
+  "city_slug": "branson",
+  "path": "/events/branson/treats-and-trivia-with-mrs-claus-2026-12-22/",
+  "action_type": "details"
+}

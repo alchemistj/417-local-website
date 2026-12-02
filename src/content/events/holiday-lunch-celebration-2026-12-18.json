@@ -2,8 +2,8 @@
   "id": "cd284fa6-1d1d-4147-9dc0-fd4a8f29444e",
   "slug": "holiday-lunch-celebration",
   "title": "Holiday Lunch Celebration",
-  "seo_title": "Holiday Lunch Celebration",
-  "description": "This is a holiday-themed lunch celebration where attendees gather to share a midday meal during the season. No further details about the menu, program, or admission are available.",
+  "seo_title": "Holiday Lunch Celebration with Music by Gary Turner",
+  "description": "Join friends for a special holiday meal provided by SeniorAge, with music from guest Gary Turner. Guests are invited to wear their fun holiday sweaters. It is aimed at adults 60 and up, and guests under 60 are also welcome; the suggested donation is $4 for ages 60 and up and $8 for those under 60.",
   "start": "2026-12-18T17:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -18,14 +18,14 @@
   "categories": [
     "holiday"
   ],
-  "price": null,
-  "is_free": null,
+  "price": "$4 suggested donation for ages 60 and up; $8 for guests under 60",
+  "is_free": false,
   "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10002",
   "image_url": null,
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=10002"
   ],
-  "updated_at": "2026-12-01T10:33:32.782Z",
+  "updated_at": "2026-12-02T10:32:02.925Z",
   "public_slug": "holiday-lunch-celebration-2026-12-18",
   "city_slug": "springfield",
   "path": "/events/springfield/holiday-lunch-celebration-2026-12-18/",
