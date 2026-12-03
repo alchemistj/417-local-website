@@ -3,7 +3,7 @@
   "slug": "pre-k-open-studio",
   "title": "Pre-K Open Studio",
   "seo_title": "Pre-K Open Studio for Kids Ages 3-5",
-  "description": "Pre-K Open Studio is a drop-in art session where young artists can get creative with a caretaker by their side. It is designed for kids ages 3-5 and is free to attend. Pre-registration is highly recommended so there are enough supplies and staff.",
+  "description": "Pre-K Open Studio is a drop-in art session where little artists can get creative. It is for kids ages 3-5, who attend with a caretaker. Pre-registration is highly recommended so there are enough supplies and staff.",
   "start": "2026-12-04T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -18,16 +18,16 @@
   "categories": [
     "kids"
   ],
-  "price": "Free",
-  "is_free": true,
+  "price": null,
+  "is_free": null,
   "registration_url": "https://sgfmuseum.org/Calendar.aspx?EID=10947",
   "image_url": null,
   "source_urls": [
     "https://sgfmuseum.org/Calendar.aspx?EID=10947"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "pre-k-open-studio-2026-12-04",
   "city_slug": "springfield",
   "path": "/events/springfield/pre-k-open-studio-2026-12-04/",
-  "action_type": "rsvp"
+  "action_type": "register"
 }

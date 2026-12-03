@@ -1,0 +1,33 @@
+{
+  "id": "ef22267f-c553-497e-a85d-073045223ab7",
+  "slug": "tinsel-tidings-christmas-eve-market",
+  "title": "Tinsel & Tidings Christmas Eve Market",
+  "seo_title": "Tinsel & Tidings Christmas Eve Market",
+  "description": "Tinsel & Tidings is a holiday market held on Christmas Eve, where you can stop by to browse and enjoy a festive seasonal atmosphere. It is hosted by Joplin Empire Market as part of its holiday programming.",
+  "start": "2026-12-24T16:00:00+00:00",
+  "end": "2026-12-24T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Joplin Empire Market",
+  "address": "998 E 3rd St, Joplin, MO 64801, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin Empire Market",
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/tinsel-andamp-tidings-christmas-eve-market-eid3a0ee8iwxe",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9jZWQyOTM0ODQxMzY1MTNlNTUwYzQ5ODlmODc1YTNiMzk3YWZkMzJhZmRjZDdlOTNmOTc1ZGIxYWJhMzY4NzY0LXJpbWctdzk2MC1oNTQwLWRjOThlOGM4LWdtaXI_dj0xNzk2MjEzMjgw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/tinsel-andamp-tidings-christmas-eve-market-eid3a0ee8iwxe"
+  ],
+  "updated_at": "2026-12-03T10:29:35.344Z",
+  "public_slug": "tinsel-tidings-christmas-eve-market-2026-12-24",
+  "city_slug": "joplin",
+  "path": "/events/joplin/tinsel-tidings-christmas-eve-market-2026-12-24/",
+  "action_type": "details"
+}

@@ -2,8 +2,8 @@
   "id": "ef4c06eb-1e16-43a7-a07c-dc7676259622",
   "slug": "casting-call-christmas-dessert-theater",
   "title": "“Casting Call” Christmas Dessert Theater",
-  "seo_title": "Casting Call Christmas Dessert Theater | Free Comedy Show",
-  "description": "This is a Christmas comedy show with music, set around auditions for a Live Nativity, featuring characters like an aspiring Broadway angel, a know-it-all wise man, a phone-obsessed teenage Mary, and a Hollywood-minded King Herod. Guests enjoy desserts and beverages during the evening, and the show reminds us that Christmas is about celebrating the One who brought hope, love, and salvation. Admission is free, but seating is limited, so reserving a ticket ahead of time is advised; childcare is available for children 5 and younger.",
+  "seo_title": "Casting Call Christmas Dessert Theater",
+  "description": "This is a Christmas comedy show with holiday music, set around auditions for a Live Nativity with a cast of quirky characters, including an aspiring Broadway angel, a know-it-all wise man, and a Hollywood-minded King Herod. Guests enjoy desserts and beverages during the evening, and the story reminds us that Christmas is about the One who came to bring hope, love, and salvation. Seating is limited, so reserving a ticket ahead of time is advised, and childcare is available for children 5 and younger.",
   "start": "2026-12-06T01:00:00+00:00",
   "end": "2026-12-06T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,18 +16,17 @@
     "website": null
   },
   "categories": [
-    "comedy",
     "arts-and-theater",
     "holiday"
   ],
-  "price": "Free",
-  "is_free": true,
-  "registration_url": "http://firstjoplin.org/desserttheater",
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/casting-call-christmas-dessert-theater-eid3a0edur1e3",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9lMmFiYWVkNTMzNWQ0YWQ0MmQyYmI5OGZhMmNkMDc3ZTRkY2UzNWUwNTY0ODkxZjkxNjhhZGE5YWE0N2JjMDc5LXJpbWctdzEyMDAtaDY3NS1kYzY4MDgwOC1nbWlyP3Y9MTc5NjA2MTc5MA.avif",
   "source_urls": [
     "https://happeningnext.com/event/casting-call-christmas-dessert-theater-eid3a0edur1e3"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "casting-call-christmas-dessert-theater-2026-12-05",
   "city_slug": "joplin",
   "path": "/events/joplin/casting-call-christmas-dessert-theater-2026-12-05/",

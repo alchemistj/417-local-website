@@ -1,0 +1,36 @@
+{
+  "id": "bbb9dc81-6bd1-407f-8afe-463f752c1514",
+  "slug": "hermes-and-herea",
+  "title": "Hermes and Herea",
+  "seo_title": "Hermes and Herea | Community Event with Live Music",
+  "description": "Hermes and Herea is a community event with live music and food and drink, hosted by Mardardogs. It is listed as a family-friendly outing, so visitors can come along with kids and enjoy the music and refreshments together.",
+  "start": "2027-02-01T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Lebanon MO",
+  "address": "Lebanon, MO",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": "Mardardogs",
+    "website": "https://allevents.in/org/mardardogs/28517256"
+  },
+  "categories": [
+    "community",
+    "family",
+    "live-music",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/lebanon/hermes-and-herea/200031165871518",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy83ODQzMjE3ZWFjM2E0NzM0YzY0MjM2YTVlMzM0ZmUyNjljNGFlNTNmNWM3YjQ1OTEzNjMyM2E3YTI1MTAyNjUwLXJpbWctdzEyMDAtaDEyNzYtZGMwODA4MDgtZ21pcj92PTE3OTU5MzU0Mzg.avif",
+  "source_urls": [
+    "https://allevents.in/lebanon/hermes-and-herea/200031165871518"
+  ],
+  "updated_at": "2026-12-03T10:29:35.344Z",
+  "public_slug": "hermes-and-herea-2027-02-01",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/hermes-and-herea-2027-02-01/",
+  "action_type": "details"
+}

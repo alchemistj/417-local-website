@@ -3,7 +3,7 @@
   "slug": "a-charlie-brown-christmas-live-on-stage",
   "title": "A Charlie Brown Christmas Live on Stage",
   "seo_title": "A Charlie Brown Christmas Live on Stage",
-  "description": "This touring stage production brings the Peanuts gang to life as Charlie Brown, Snoopy, Lucy, Linus and friends put on their own Christmas play and discover the true meaning of the season. Adapted from Charles M. Schulz's Emmy and Peabody Award-winning animated special, it features the music of Vince Guaraldi. It is made for families and all ages, and every patron needs a ticket regardless of age.",
+  "description": "A touring stage production of A Charlie Brown Christmas, where Charlie Brown, Snoopy, Lucy, Linus and the Peanuts gang put on their own Christmas play and discover the true meaning of the season. Adapted from Charles M. Schulz's Emmy and Peabody Award-winning animated special, it features the music of Vince Guaraldi. It is for all ages, and every patron needs a ticket regardless of age.",
   "start": "2026-12-21T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -12,14 +12,13 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Juanita K. Hammons Hall for the Performing Arts, Missouri State University",
+    "name": "Missouri State University",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
     "holiday",
-    "family",
-    "kids",
-    "arts-and-theater"
+    "arts-and-theater",
+    "family"
   ],
   "price": null,
   "is_free": null,
@@ -28,7 +27,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=3691"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "charlie-brown-christmas-live-on-stage-2026-12-20",
   "city_slug": "springfield",
   "path": "/events/springfield/charlie-brown-christmas-live-on-stage-2026-12-20/",

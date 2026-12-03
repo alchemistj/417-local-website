@@ -3,7 +3,7 @@
   "slug": "intro-to-outdoor-rock-climbing-at-lost-hill-park",
   "title": "Intro. to Outdoor Rock Climbing at Lost Hill Park",
   "seo_title": "Intro to Outdoor Rock Climbing for Beginners",
-  "description": "This beginner-friendly class introduces outdoor rock climbing on a scenic bluff, led by an AMGA-certified instructor. Participants learn knot tying, belaying, and basic climbing technique, and all equipment is included. The cost is $40 per person, and it is open to ages 9 and up, with ages 9-12 joining alongside an adult; register by the day of the program.",
+  "description": "This beginner-friendly introduction to outdoor rock climbing takes place on a scenic bluff and is led by an AMGA-certified instructor. Participants learn knot tying, belaying and basic climbing technique, and all equipment is included. It is for ages 9 and up, with ages 9-12 joining alongside an adult, and registration is needed by the day of the program.",
   "start": "2026-12-05T19:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -18,14 +18,14 @@
   "categories": [
     "outdoors"
   ],
-  "price": "$40/Person",
-  "is_free": false,
+  "price": null,
+  "is_free": null,
   "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9849",
   "image_url": null,
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9849"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "intro-to-outdoor-rock-climbing-at-lost-hill-park-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/intro-to-outdoor-rock-climbing-at-lost-hill-park-2026-12-05/",

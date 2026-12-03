@@ -2,12 +2,12 @@
   "id": "0611e286-9aa9-4348-aca1-762e8051820d",
   "slug": "mahj-mondays-at-the-gillioz",
   "title": "Mahj Mondays at the Gillioz",
-  "seo_title": "Mahj Mondays: American Mahjong Open Play",
-  "description": "Mahj Mondays are open play nights for American Mahjong, presented with Blooming Bams, where you can drop in or stay all evening. Admission is free, and players should already know American Mahjong (NMJL rules) and bring their own 2026 NMJL card; tile sets are provided, and Blooming Bams offers Mahjong 101 beforehand for newcomers. An RSVP is requested via the Facebook event, BYO food is welcome, and the Gallery Bar serves alcoholic and nonalcoholic drinks.",
+  "seo_title": "Mahj Mondays: Open Play American Mahjong Night",
+  "description": "Mahj Mondays is a free open play night for American Mahjong, where you can drop in or stay the whole time. It's for players of all skill levels who already know American Mahjong (NMJL rules) and bring their own 2026 NMJL card; several tile sets are provided, BYO food is welcome, and the Gallery Bar serves drinks including Mahjong cocktails. An RSVP is requested via the Facebook event, and new players are encouraged to take Mahjong 101 with Blooming Bams first.",
   "start": "2026-12-07T23:30:00+00:00",
   "end": "2026-12-08T02:30:00+00:00",
   "timezone": "America/Chicago",
-  "venue": "The Gallery at the Gillioz",
+  "venue": "The Gallery at the Gillioz Theatre",
   "address": "325 Park Central E.",
   "city": "Springfield",
   "state": "MO",
@@ -16,9 +16,7 @@
     "website": "https://gillioztheatre.com/"
   },
   "categories": [
-    "arts-and-theater",
-    "outdoors",
-    "community"
+    "arts-and-theater"
   ],
   "price": "Free",
   "is_free": true,
@@ -27,7 +25,7 @@
   "source_urls": [
     "https://gillioztheatre.com/event/mahj-mondays-at-the-gillioz-5"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "mahj-mondays-at-gillioz-2026-12-07",
   "city_slug": "springfield",
   "path": "/events/springfield/mahj-mondays-at-gillioz-2026-12-07/",

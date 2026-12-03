@@ -3,11 +3,11 @@
   "slug": "story-time-at-graddys-playhouse",
   "title": "Story Time at Graddy's Playhouse",
   "seo_title": "Story Time at Graddy's Playhouse",
-  "description": "Story time at Graddy's Playhouse features books about home read with Adam Graddy's real estate team, plus a chance to explore the brand new exhibit. The house has hands-on STEM activities and interactive pretend play spaces, including a real-life kitchen, living room, and backyard. It is a kids' program that is held every first Friday of the month.",
+  "description": "This is a monthly story time where families read books about home with Adam Graddy's real estate team and explore the new exhibit. The playhouse offers hands-on STEM activities and interactive pretend play spaces, including a real-life kitchen, living room, and backyard. It takes place every first Friday of the month and suits kids and families.",
   "start": "2026-12-04T16:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
-  "venue": "Graddy's Playhouse",
+  "venue": "Graddy's Playhouse, Discovery Center of Springfield",
   "address": "438 E St. Louis St.",
   "city": "Springfield",
   "state": "MO",
@@ -18,7 +18,8 @@
   "categories": [
     "arts-and-theater",
     "festivals",
-    "kids"
+    "kids",
+    "family"
   ],
   "price": null,
   "is_free": null,
@@ -27,7 +28,7 @@
   "source_urls": [
     "https://www.discoverycenter.org/event/story-time-at-graddys-playhouse-7"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "story-time-at-graddy-s-playhouse-2026-12-04",
   "city_slug": "springfield",
   "path": "/events/springfield/story-time-at-graddy-s-playhouse-2026-12-04/",

@@ -2,8 +2,8 @@
   "id": "e2475140-9462-4047-8e74-499254b2af55",
   "slug": "toys-4-tots-fundraiser",
   "title": "Toys 4 Tots Fundraiser",
-  "seo_title": "Toys 4 Tots Fundraiser with Wine Flight",
-  "description": "This holiday fundraiser invites you to donate a new, unwrapped toy valued at $20 or more to Toys 4 Tots, and you receive a complimentary wine flight as a thank-you. The donation helps make the season brighter for a child in the local community. Reservations are advised, so call (417) 882-0399 to reserve.",
+  "seo_title": "Toys 4 Tots Fundraiser with Wine Flight Thank-You",
+  "description": "This holiday fundraiser for Toys 4 Tots invites you to drop off a new, unwrapped toy valued at $20 or more, and each toy donation earns a complimentary wine flight as a thank-you. It is a simple way to share holiday cheer and help brighten the season for a child in the community. Reservations are recommended; call (417) 882-0399 to reserve.",
   "start": "2026-12-04T17:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -20,14 +20,14 @@
     "holiday",
     "food-and-drink"
   ],
-  "price": "$20 toy donation (new, unwrapped toy valued at $20 or more)",
+  "price": "$20 toy donation",
   "is_free": false,
   "registration_url": "https://thevineyardmarket.com/events/toys-4-tots-fundraiser-december-2026",
   "image_url": null,
   "source_urls": [
     "https://thevineyardmarket.com/events/toys-4-tots-fundraiser-december-2026"
   ],
-  "updated_at": "2026-12-02T10:32:02.925Z",
+  "updated_at": "2026-12-03T10:29:35.344Z",
   "public_slug": "toys-4-tots-fundraiser-2026-12-04",
   "city_slug": "ozark",
   "path": "/events/ozark/toys-4-tots-fundraiser-2026-12-04/",
