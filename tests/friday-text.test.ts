@@ -269,7 +269,7 @@ describe.skipIf(!existsSync(builtPage))("built Friday text page", () => {
     expect(html).toContain("selectNodeContents");
     expect(html).toContain("Copied");
     expect(html).toContain('id="friday-text"');
-    expect(html).toContain('href="/things-to-do-in-springfield-mo-this-weekend/"');
+    expect(html).toContain('href="/events/springfield/this-weekend/"');
     expect(html).toContain('href="/events/springfield/"');
     const css = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].reduce((total, match) => total + (match[1]?.length ?? 0), 0);
     expect(css).toBeLessThan(30 * 1024);

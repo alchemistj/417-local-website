@@ -1,7 +1,7 @@
 import seed from "../../docs/build/redirects-seed.json";
 import shortlinks from "../../docs/build/shortlinks.json";
 import { OLD_BUSINESS_PATHS, businessHubPath, businessNichePath } from "../lib/businessPaths";
-import { WEEKEND_CITY_SLUGS, cityWeekendPath } from "../lib/eventPaths";
+import { WEEKEND_CITY_SLUGS, cityWeekendPath, legacyCityWeekendPath } from "../lib/eventPaths";
 
 /**
  * The one redirect map (SOP Rule 15). `npm run redirects` writes vercel.json from it and a test
@@ -62,12 +62,15 @@ export function buildRedirects(): Redirect[] {
   add("/author/:path*", "/blog/");
   // City-first event URLs. Flat category pages moved under Springfield.
   // food-and-drink has no page in this export, so it is not redirected at a missing address.
-  // The five weekend cities 301 to the flat keyword URL. The other cities 301 to their hub.
+  // Dec 2026: weekend guides moved from the flat keyword URL to /events/<city>/this-weekend/
+  // (the Indianapolis winners keep time windows under the city). The flat URL never went live on
+  // 417local.com (404 on the WordPress site), so it is redirected only to catch preview links.
+  // The other cities 301 to their hub.
   const movedEventPages: Record<string, string> = {
-    "events/this-weekend": "/things-to-do-in-springfield-mo-this-weekend/",
+    "events/this-weekend": cityWeekendPath("springfield"),
   };
   for (const city of WEEKEND_CITY_SLUGS) {
-    movedEventPages[`events/${city}/this-weekend`] = cityWeekendPath(city);
+    movedEventPages[legacyCityWeekendPath(city).replace(/^\/|\/$/g, "")] = cityWeekendPath(city);
   }
   // Ridgedale is Big Cedar Lodge resort programming only, which the junk filter hides, so it has no hub to redirect to.
   for (const city of ["republic", "lake-ozark", "nixa", "ozark", "rogersville"]) {

@@ -194,6 +194,8 @@ describe("event chips", () => {
     const music = eventChips("springfield", events, sunday, "/events/springfield/live-music/");
     expect(music.map((chip) => chip.label)).toEqual([
       "All events",
+      "Today",
+      "This weekend",
       "Live Music",
       "Family Events",
       "Kids' Events",
@@ -201,6 +203,8 @@ describe("event chips", () => {
     ]);
     expect(music.map((chip) => chip.href)).toEqual([
       "/events/springfield/",
+      "/events/springfield/today/",
+      "/events/springfield/this-weekend/",
       "/events/springfield/live-music/",
       "/events/springfield/family/",
       "/events/springfield/kids/",
@@ -210,7 +214,10 @@ describe("event chips", () => {
 
     const hub = eventChips("springfield", events, sunday, "/events/springfield/");
     expect(hub[0]).toMatchObject({ label: "All events", current: true });
-    expect(eventChips("springfield", events, sunday, "/things-to-do-in-springfield-mo-this-weekend/").every((chip) => !chip.current)).toBe(true);
+    const weekend = eventChips("springfield", events, sunday, "/events/springfield/this-weekend/");
+    expect(weekend.filter((chip) => chip.current).map((chip) => chip.label)).toEqual(["This weekend"]);
+    // Cities without a weekend page get no time chips.
+    expect(eventChips("nixa", events, sunday, "/events/nixa/").some((chip) => chip.label === "Today")).toBe(false);
   });
 });
 

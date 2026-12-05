@@ -260,18 +260,19 @@ describe("cross-city don't miss", () => {
 });
 
 describe("weekend URLs", () => {
-  it("uses one flat path for the five cities and sends the others to their hub", () => {
+  it("puts the weekend page under the city hub for the five cities and sends the others to their hub", () => {
     expect(hasWeekendPage("springfield")).toBe(true);
     expect(hasWeekendPage("republic")).toBe(false);
     for (const city of WEEKEND_CITY_SLUGS) {
-      expect(cityWeekendPath(city)).toBe(`/things-to-do-in-${city}-mo-this-weekend/`);
+      expect(cityWeekendPath(city)).toBe(`/events/${city}/this-weekend/`);
     }
     expect(cityWeekendPath("nixa")).toBe("/events/nixa/");
     const bySource = Object.fromEntries(REDIRECTS.map((redirect) => [redirect.source, redirect.destination]));
-    expect(bySource["/events/lebanon/this-weekend/"]).toBe("/things-to-do-in-lebanon-mo-this-weekend/");
-    expect(bySource["/events/lebanon/this-weekend"]).toBe("/things-to-do-in-lebanon-mo-this-weekend/");
+    expect(bySource["/things-to-do-in-lebanon-mo-this-weekend/"]).toBe("/events/lebanon/this-weekend/");
+    expect(bySource["/things-to-do-in-lebanon-mo-this-weekend"]).toBe("/events/lebanon/this-weekend/");
+    expect(bySource["/events/lebanon/this-weekend/"]).toBeUndefined();
     expect(bySource["/events/ozark/this-weekend/"]).toBe("/events/ozark/");
-    expect(bySource["/events/this-weekend/"]).toBe("/things-to-do-in-springfield-mo-this-weekend/");
+    expect(bySource["/events/this-weekend/"]).toBe("/events/springfield/this-weekend/");
   });
 
   it("gives the five weekend pages unique titles and descriptions", () => {

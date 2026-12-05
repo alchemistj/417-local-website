@@ -39,6 +39,7 @@ const cityName = cityDisplayName(city);
     { name: "Home", path: "/" },
     { name: "Events", path: "/events/" },
     { name: cityName, path: hub.path },
+    { name: "Calendar", path: `/events/${city}/calendar/` },
     { name: model.label, path: model.path },
   ]}
 >
