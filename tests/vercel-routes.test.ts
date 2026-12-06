@@ -35,17 +35,14 @@ describe("Vercel redirect routes", () => {
   });
 
   it("moves the flat event pages under Springfield and leaves the new pages alone", () => {
-    expect(match("/events/this-weekend/")?.headers.Location).toBe("/things-to-do-in-springfield-mo-this-weekend/");
+    expect(match("/events/this-weekend/")?.headers.Location).toBe("/events/springfield/this-weekend/");
     expect(match("/events/this-weekend")?.status).toBe(301);
     expect(match("/events/live-music/")?.headers.Location).toBe("/events/springfield/live-music/");
     expect(match("/events/live-music")?.status).toBe(301);
-    for (const path of ["/events/springfield/this-weekend/", "/events/springfield/this-weekend"]) {
-      expect(match(path)?.headers.Location, path).toBe("/things-to-do-in-springfield-mo-this-weekend/");
-      expect(match(path)?.status, path).toBe(301);
-    }
-    for (const city of ["joplin", "branson", "bolivar", "lebanon"]) {
-      for (const path of [`/events/${city}/this-weekend/`, `/events/${city}/this-weekend`]) {
-        expect(match(path)?.headers.Location, path).toBe(`/things-to-do-in-${city}-mo-this-weekend/`);
+    // Dec 2026: the old flat weekend URLs 301 to the page under the city hub.
+    for (const city of ["springfield", "joplin", "branson", "bolivar", "lebanon"]) {
+      for (const path of [`/things-to-do-in-${city}-mo-this-weekend/`, `/things-to-do-in-${city}-mo-this-weekend`]) {
+        expect(match(path)?.headers.Location, path).toBe(`/events/${city}/this-weekend/`);
         expect(match(path)?.status, path).toBe(301);
       }
     }
@@ -59,11 +56,12 @@ describe("Vercel redirect routes", () => {
       "/",
       "/events/",
       "/events/springfield/",
-      "/things-to-do-in-springfield-mo-this-weekend/",
-      "/things-to-do-in-joplin-mo-this-weekend/",
-      "/things-to-do-in-branson-mo-this-weekend/",
-      "/things-to-do-in-bolivar-mo-this-weekend/",
-      "/things-to-do-in-lebanon-mo-this-weekend/",
+      "/events/springfield/this-weekend/",
+      "/events/joplin/this-weekend/",
+      "/events/branson/this-weekend/",
+      "/events/bolivar/this-weekend/",
+      "/events/lebanon/this-weekend/",
+      "/events/springfield/today/",
       "/events/springfield/live-music/",
       "/business-events/springfield-mo/",
       "/blog/",

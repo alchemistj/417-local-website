@@ -81,14 +81,28 @@ export function eventCardImagePath(event: EventData): string {
   return `/event-cards/${city}/${slug}.png`;
 }
 
-/** The five cities with a flat this-weekend page. */
+/** The five cities with a this-weekend page. */
 export function hasWeekendPage(citySlug: string): boolean {
   return (WEEKEND_CITY_SLUGS as readonly string[]).includes(citySlug);
 }
 
-/** Flat keyword URL for the five weekend cities. Other cities link to their hub. */
+/**
+ * Weekend guide for the five weekend cities, under the city hub (Dec 2026, Indianapolis model:
+ * Eventbrite, SeatGeek and Do317 all keep time windows as children of the city).
+ * Other cities link to their hub.
+ */
 export function cityWeekendPath(citySlug: string): string {
-  return hasWeekendPage(citySlug) ? `/things-to-do-in-${citySlug}-mo-this-weekend/` : `/events/${citySlug}/`;
+  return hasWeekendPage(citySlug) ? `/events/${citySlug}/this-weekend/` : `/events/${citySlug}/`;
+}
+
+/** The old flat weekend URL (before Dec 2026). Only the redirect map uses it. */
+export function legacyCityWeekendPath(citySlug: string): string {
+  return `/things-to-do-in-${citySlug}-mo-this-weekend/`;
+}
+
+/** Today page for the five weekend cities, also under the city hub. */
+export function cityTodayPath(citySlug: string): string {
+  return hasWeekendPage(citySlug) ? `/events/${citySlug}/today/` : `/events/${citySlug}/`;
 }
 
 export function reservedEventSlugs(events: EventData[] = []): Set<string> {
@@ -99,6 +113,8 @@ export function reservedEventSlugs(events: EventData[] = []): Set<string> {
     "business-networking",
     "this-weekend",
     "weekend",
+    "today",
+    "tonight",
     "weekly",
     "monthly",
     "calendar",

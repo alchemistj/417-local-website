@@ -1,0 +1,46 @@
+---
+import type { GetStaticPaths } from "astro";
+import DayPage from "../../../components/DayPage.astro";
+import { cityHubPage, cityTodayPage } from "../../../data/staticPages";
+import { dayPageDates, eventsOnDate } from "../../../lib/calendarView";
+import { WEEKEND_CITY_SLUGS, cityDisplayName } from "../../../lib/eventPaths";
+import { eventChips } from "../../../lib/eventRoutes";
+import { getRecurring, getSiteEvents } from "../../../lib/loadEvents";
+import { recurringOnDate } from "../../../lib/recurring";
+
+// Today pages for the five weekend cities (Dec 2026, Indianapolis model). The site rebuilds with
+// every morning export, so "today" is the build day in Central time.
+export const getStaticPaths = (() => {
+  return WEEKEND_CITY_SLUGS.map((city) => ({ params: { city } }));
+}) satisfies GetStaticPaths;
+
+const city = Astro.params.city;
+if (!city) throw new Error("Missing city");
+const now = new Date();
+const allEvents = await getSiteEvents();
+const recurring = await getRecurring();
+const cityName = cityDisplayName(city);
+const hub = cityHubPage(city);
+const page = cityTodayPage(city, allEvents, now);
+const events = eventsOnDate(allEvents, city, page.date, now);
+const weekly = recurringOnDate(recurring, city, page.date);
+const dates = dayPageDates(city, allEvents, recurring, now);
+const next = dates.find((date) => date > page.date) ?? null;
+---
+
+<DayPage
+  meta={page}
+  h1={page.h1}
+  city={city}
+  cityName={cityName}
+  hubPath={hub.path}
+  events={events}
+  weekly={weekly}
+  prev={null}
+  next={next}
+  chips={eventChips(city, allEvents, now, page.path)}
+  intro={`Things to do in ${cityName}, MO today and tonight, by start time. Planning ahead? See things to do this weekend.`}
+  indexable={events.length + weekly.length > 0}
+  crumbName="Today"
+  emptyState={`No one-off events are listed in ${cityName} today. Tap This weekend above for what is coming up.`}
+/>

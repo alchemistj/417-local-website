@@ -1,10 +1,10 @@
 ---
 import type { GetStaticPaths } from "astro";
-import WeekendPage from "../components/WeekendPage.astro";
-import { WEEKEND_CITY_SLUGS, eventPath } from "../lib/eventPaths";
-import { eventHasClockTime, formatEventDate, placeName } from "../lib/events";
-import { getSiteEvents } from "../lib/loadEvents";
-import { weekendPicks } from "../lib/weekendPicks";
+import WeekendPage from "../../../components/WeekendPage.astro";
+import { WEEKEND_CITY_SLUGS, eventPath } from "../../../lib/eventPaths";
+import { eventHasClockTime, formatEventDate, placeName } from "../../../lib/events";
+import { getSiteEvents } from "../../../lib/loadEvents";
+import { weekendPicks } from "../../../lib/weekendPicks";
 
 export const getStaticPaths = (() => {
   return WEEKEND_CITY_SLUGS.map((city) => ({ params: { city } }));

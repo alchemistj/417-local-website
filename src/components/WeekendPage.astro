@@ -39,7 +39,7 @@ const meta = cityWeekendPage(city, allEvents, now);
 const hub = cityHubPage(city);
 const name = cityDisplayName(city);
 const others = WEEKEND_CITY_SLUGS.filter((slug) => slug !== city);
-const chips = eventChips(city, events, now, "");
+const chips = eventChips(city, events, now, cityWeekendPath(city));
 const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunday: "Sun" };
 ---
 

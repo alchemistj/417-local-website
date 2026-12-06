@@ -63,7 +63,7 @@ export const HOME_EVENTS_TILE = {
   heading: "Events",
   body: "Business events, community happenings and more around Springfield, MO.",
   links: [
-    { label: "Things to do in Springfield this weekend", href: "/things-to-do-in-springfield-mo-this-weekend/" },
+    { label: "Things to do in Springfield this weekend", href: "/events/springfield/this-weekend/" },
     { label: "All events", href: "/events/" },
     { label: "Springfield business events", href: "/business-events/springfield-mo/" },
     { label: "Submit your event", href: "/submit-your-event/" },

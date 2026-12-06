@@ -1,4 +1,5 @@
 ---
+import { citiesWithEvents } from "../../../../lib/eventRoutes";
 import type { GetStaticPaths } from "astro";
 import EventList from "../../../../components/EventList.astro";
 import EventsLayout from "../../../../layouts/EventsLayout.astro";
@@ -13,6 +14,10 @@ export const getStaticPaths = (async () => {
 
 const now = new Date();
 const city = businessCity(businessCities(await getSiteEvents(), now), Astro.params.city ?? "");
+// City level in the breadcrumb, like Eventbrite's Home > City > Business (Dec 2026). Only when the city has an events hub.
+const cityCrumb = city && citiesWithEvents(await getSiteEvents()).includes(city.citySlug)
+  ? [{ name: city.cityName, path: `/events/${city.citySlug}/` }]
+  : [];
 const group = city?.groups.find((item) => item.slug === Astro.params.group);
 if (!city || !group) throw new Error(`No business group page for ${Astro.params.city}/${Astro.params.group}`);
 const meta = groupMeta(city, group);
@@ -30,6 +35,7 @@ const siteUrl = lead.url;
   crumbs={[
     { name: "Home", path: "/" },
     { name: "Events", path: "/events/" },
+    ...cityCrumb,
     { name: "Business Events", path: hub.path },
     { name: group.name, path: meta.path },
   ]}

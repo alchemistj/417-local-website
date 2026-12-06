@@ -29,7 +29,7 @@ describe("weekend title and H1", () => {
       expect(copy.h1).toContain("(Nov 27–29)");
       expect(page.description).toContain("Fri Nov 27 to Sun Nov 29");
       expect(copy.intro.join(" ")).toContain("updated weekly");
-      expect(page.path).toBe(`/things-to-do-in-${city}-mo-this-weekend/`);
+      expect(page.path).toBe(`/events/${city}/this-weekend/`);
     }
   });
 
@@ -40,7 +40,7 @@ describe("weekend title and H1", () => {
   });
 
   it("links to the weekend page from the main menu", () => {
-    expect(NAV_ITEMS.find((item) => item.label === "This Weekend")?.href).toBe("/things-to-do-in-springfield-mo-this-weekend/");
+    expect(NAV_ITEMS.find((item) => item.label === "This Weekend")?.href).toBe("/events/springfield/this-weekend/");
   });
 });
 

@@ -18,8 +18,13 @@ interface Props {
   next: string | null;
   chips: EventChip[];
   city: string;
+  /** The /today/ page sets these. Dated day pages keep the defaults (noindex, "this day" intro). */
+  intro?: string;
+  indexable?: boolean;
+  crumbName?: string;
+  emptyState?: string;
 }
-const { meta, h1, cityName, hubPath, events, weekly, prev, next, chips, city } = Astro.props;
+const { meta, h1, cityName, hubPath, events, weekly, prev, next, chips, city, intro, indexable = false, crumbName, emptyState } = Astro.props;
 
 /** Short enough to stay on one line at 390px: "Fri, Nov 13". */
 function shortDayLabel(ymdDate: string): string {
@@ -38,20 +43,21 @@ function shortDayLabel(ymdDate: string): string {
 <EventsLayout
   meta={meta}
   h1={h1}
-  intro={`What is happening in ${cityName} on this day. One-off events are listed by start time.`}
+  intro={intro ?? `What is happening in ${cityName} on this day. One-off events are listed by start time.`}
   chips={chips}
-  noindex
+  noindex={!indexable}
   crumbs={[
     { name: "Home", path: "/" },
     { name: "Events", path: "/events/" },
     { name: cityName, path: hubPath },
-    { name: h1, path: meta.path },
+    { name: crumbName ?? h1, path: meta.path },
   ]}
 >
   <nav class="day-nav" aria-label="Nearby days">
     {prev ? <a href={`/events/${city}/${prev}/`}>← {shortDayLabel(prev)}</a> : <span></span>}
     {next && <a href={`/events/${city}/${next}/`}>{shortDayLabel(next)} →</a>}
   </nav>
+  {events.length === 0 && weekly.length === 0 && emptyState && <p>{emptyState}</p>}
   {events.length > 0 && <EventFilters />}
   {events.length > 0 && <EventList events={events} headings={false} idPrefix="day" />}
   {weekly.length > 0 && (

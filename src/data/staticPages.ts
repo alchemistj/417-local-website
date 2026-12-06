@@ -1,10 +1,11 @@
 import bestOfCopy from "../../docs/best-of-hub-copy.json";
 import eventsCopy from "../../docs/events-pages-copy.json";
 import foodGuideCopy from "../../docs/food-and-drink-guide-copy.json";
-import { weekendMetaDescription, weekendTitleRange } from "../lib/calendarView";
+import { eventsOnDate, weekendMetaDescription, weekendTitleRange } from "../lib/calendarView";
 import { GENERAL_EVENT_CATEGORY_LABELS, type EventData, type GeneralEventCategory } from "../lib/eventSchema";
 import { businessHubPath } from "../lib/businessPaths";
-import { cityDisplayName, cityWeekendPath } from "../lib/eventPaths";
+import { cityDisplayName, cityTodayPath, cityWeekendPath } from "../lib/eventPaths";
+import { chicagoYmd, formatDayHeading } from "../lib/events";
 import { WEEKEND_INTRO } from "./weekendCities";
 
 /**
@@ -87,6 +88,30 @@ export function cityWeekendPage(citySlug: string, events: EventData[] = [], now 
     title: `Things to Do in ${name}, MO This Weekend (${weekendTitleRange(now)})`,
     description: weekendMetaDescription(citySlug, events, now),
     label: `This weekend in ${name}`,
+  };
+}
+
+/**
+ * "Things to do in <city> today" (Dec 2026, Indianapolis model: Do317's /events/today/ and Eventbrite's
+ * events--today page win both the today and tonight searches). Rebuilt with every daily export, so the
+ * date in the H1 is the build day in Central time.
+ */
+export function cityTodayPage(citySlug: string, events: EventData[] = [], now = new Date()): StaticPageMeta & { h1: string; date: string; count: number } {
+  const name = cityDisplayName(citySlug);
+  const date = chicagoYmd(now);
+  const today = eventsOnDate(events, citySlug, date, now);
+  const day = formatDayHeading(date);
+  const picks = today.slice(0, 2).map((event) => event.title).join(" and ");
+  return {
+    path: cityTodayPath(citySlug),
+    title: `Things to Do in ${name}, MO Today & Tonight | 417 Local`,
+    description: today.length
+      ? `Things to do in ${name}, MO today and tonight (${day}): ${picks}${today.length > 2 ? ` and ${today.length - 2} more` : ""}.`.slice(0, 155)
+      : `Things to do in ${name}, MO today and tonight (${day}), plus weekly happenings and what is coming up this weekend.`,
+    label: `Today in ${name}`,
+    h1: `Things to Do in ${name}, MO Today (${day})`,
+    date,
+    count: today.length,
   };
 }
 

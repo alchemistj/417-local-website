@@ -190,9 +190,8 @@ describe.skipIf(!built)("built site", () => {
     const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     expect(locs.sort()).toEqual(registry.filter((r) => r.indexable && r.sitemap !== false).map((r) => `${SITE}${r.path}`).sort());
     expect(locs).not.toContain(`${SITE}/thank-you/`);
-    expect(locs.some((loc) => loc.includes("/this-weekend/"))).toBe(false);
     for (const slug of WEEKEND_CITY_SLUGS) {
-      expect(locs).toContain(`${SITE}/things-to-do-in-${slug}-mo-this-weekend/`);
+      expect(locs).toContain(`${SITE}/events/${slug}/this-weekend/`);
     }
     expect(locs.some((loc) => loc.includes("/category/"))).toBe(false);
     expect(locs).toContain(`${SITE}/food-and-drink-springfield-mo/`);
@@ -285,13 +284,12 @@ describe.skipIf(!built)("built site", () => {
     const eventsShell = (route: string) =>
       route.startsWith("/events/")
       || route.startsWith("/business-events/")
-      || route === "/this-friday-in-springfield/"
-      || /^\/things-to-do-in-[a-z0-9-]+-mo-this-weekend\/$/.test(route);
+      || route === "/this-friday-in-springfield/";
     for (const p of pages) {
       if (listPaths.has(p.route) || eventsShell(p.route)) continue;
       expect(p.html, p.route).not.toMatch(/aria-label="Breadcrumb"|class="breadcrumbs"/);
     }
-    for (const route of ["/events/", "/events/springfield/", "/things-to-do-in-springfield-mo-this-weekend/", "/this-friday-in-springfield/"]) {
+    for (const route of ["/events/", "/events/springfield/", "/events/springfield/this-weekend/", "/this-friday-in-springfield/"]) {
       const html = pages.find((p) => p.route === route)?.html ?? "";
       expect(html, route).toMatch(/<nav class="crumbs" aria-label="Breadcrumb"/);
       expect(html, route).toContain(">Home<");
@@ -350,7 +348,7 @@ describe.skipIf(!built)("built site", () => {
       WEEKEND_CITY_SLUGS.map((slug) => `/events/${slug}/`),
     );
     for (const slug of WEEKEND_CITY_SLUGS) {
-      expect(hub, slug).toContain(`href="/things-to-do-in-${slug}-mo-this-weekend/"`);
+      expect(hub, slug).toContain(`href="/events/${slug}/this-weekend/"`);
       expect(hub, slug).toContain(`${cityDisplayName(slug)} events`);
     }
     expect(hub).toContain('href="/events/springfield/"');
@@ -375,7 +373,7 @@ describe.skipIf(!built)("built site", () => {
 
     const headings = [...cityHub.matchAll(/<h[1-6][^>]*>([\s\S]*?)<\/h[1-6]>/g)].map((m) => decode(m[1].replace(/<[^>]+>/g, "")));
     expect(headings.some((text) => /this weekend/i.test(text))).toBe(false);
-    expect(cityHub).toContain('href="/things-to-do-in-springfield-mo-this-weekend/"');
+    expect(cityHub).toContain('href="/events/springfield/this-weekend/"');
     const dontMissAt = cityHub.indexOf('id="dont-miss-heading"');
     const comingAt = cityHub.indexOf('id="coming-up-heading"');
     const upcomingAt = cityHub.indexOf('id="upcoming-heading"');
@@ -392,12 +390,12 @@ describe.skipIf(!built)("built site", () => {
       else expect(cityHub).not.toContain(href);
     }
 
-    const weekendPage = pages.find((p) => p.route === "/things-to-do-in-springfield-mo-this-weekend/");
-    expect(weekendPage, "/things-to-do-in-springfield-mo-this-weekend/").toBeTruthy();
+    const weekendPage = pages.find((p) => p.route === "/events/springfield/this-weekend/");
+    expect(weekendPage, "/events/springfield/this-weekend/").toBeTruthy();
     const weekendHtml = weekendPage!.html;
     expectCopy(
       weekendHtml,
-      "/things-to-do-in-springfield-mo-this-weekend/",
+      "/events/springfield/this-weekend/",
       cityWeekendPage("springfield", siteEvents, builtAt).title,
       cityWeekendPage("springfield", siteEvents, builtAt).description,
       cityWeekendCopy("springfield", builtAt).h1,
@@ -412,10 +410,10 @@ describe.skipIf(!built)("built site", () => {
       `${SITE}/`,
       `${SITE}/events/`,
       `${SITE}/events/springfield/`,
-      `${SITE}/things-to-do-in-springfield-mo-this-weekend/`,
+      `${SITE}/events/springfield/this-weekend/`,
     ]);
 
-    const joplin = pages.find((page) => page.route === "/things-to-do-in-joplin-mo-this-weekend/");
+    const joplin = pages.find((page) => page.route === "/events/joplin/this-weekend/");
     expect(joplin, "joplin weekend page").toBeTruthy();
     const joplinText = decode(joplin!.html);
     expect(joplinText).toContain(WEEKEND_INTRO.joplin);
@@ -428,7 +426,7 @@ describe.skipIf(!built)("built site", () => {
     expect(bransonHub).toContain("Runs Nov 17");
     expect(bransonHub.match(/Holiday Family Bingo/g)?.length).toBe(1);
     expect(joplinText).toContain(">Things to Do in Joplin, MO This Weekend<");
-    expect(joplin!.html).toContain(`<link rel="canonical" href="${SITE}/things-to-do-in-joplin-mo-this-weekend/">`);
+    expect(joplin!.html).toContain(`<link rel="canonical" href="${SITE}/events/joplin/this-weekend/">`);
     for (const page of pages) {
       expect(page.html, page.route).not.toMatch(/href="\/events\/[^"]*this-weekend\/"/);
     }
@@ -552,9 +550,9 @@ describe.skipIf(!built)("built site", () => {
       expect(decode(music.html)).toContain("← All Springfield events");
     }
 
-    const weekend = pages.find((page) => page.route === "/things-to-do-in-springfield-mo-this-weekend/");
+    const weekend = pages.find((page) => page.route === "/events/springfield/this-weekend/");
     expect(weekend).toBeTruthy();
     expect(chips(weekend!.html)[0]?.label).toBe("All events");
-    expect(chips(weekend!.html).some((chip) => chip.current)).toBe(false);
+    expect(chips(weekend!.html).filter((chip) => chip.current).map((chip) => chip.label)).toEqual(["This weekend"]);
   });
 });

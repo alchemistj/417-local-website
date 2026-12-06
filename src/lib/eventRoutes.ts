@@ -1,4 +1,4 @@
-import { cityHubPage, cityWeekendPage, generalCategoryPage } from "../data/staticPages";
+import { cityHubPage, cityTodayPage, cityWeekendPage, generalCategoryPage } from "../data/staticPages";
 import { businessEventRoutes } from "./businessEvents";
 import { businessHubPath } from "./businessPaths";
 import { fridayTextPage } from "./fridayText";
@@ -21,7 +21,7 @@ import {
   sortByStart,
 } from "./events";
 import { eventMetaDescription, eventPageTitle } from "./eventPage";
-import { KNOWN_CITY_SLUGS, WEEKEND_CITY_SLUGS, assertNoReservedEventSlug, assertUniqueEventPaths, cityDisplayName, eventCitySlug, eventPath } from "./eventPaths";
+import { KNOWN_CITY_SLUGS, WEEKEND_CITY_SLUGS, assertNoReservedEventSlug, assertUniqueEventPaths, cityDisplayName, cityTodayPath, cityWeekendPath, eventCitySlug, eventPath, hasWeekendPage } from "./eventPaths";
 import { assertUniqueSeriesPaths, recurringOnDate, seriesMeta, seriesPath, type RecurringItem } from "./recurring";
 import type { RouteEntry } from "./routes";
 
@@ -64,8 +64,16 @@ function businessChipHref(cityEvents: EventData[], now: Date): string {
 /** All events, then each category with an upcoming event, then business events. */
 export function eventChips(city: string, events: EventData[], now: Date, currentPath: string): EventChip[] {
   const cityEvents = events.filter((event) => eventCitySlug(event) === city);
+  // Time windows first, like Do317's Today / This Weekend tabs (Dec 2026, Indianapolis model).
+  const timeChips: EventChip[] = hasWeekendPage(city)
+    ? [
+        { label: "Today", href: cityTodayPath(city), current: false },
+        { label: "This weekend", href: cityWeekendPath(city), current: false },
+      ]
+    : [];
   const chips: EventChip[] = [
     { label: "All events", href: `/events/${city}/`, current: false },
+    ...timeChips,
     ...listedCategories(cityEvents, now).map((slug) => ({
       label: GENERAL_EVENT_CATEGORY_LABELS[slug],
       href: `/events/${city}/${slug}/`,
@@ -123,6 +131,22 @@ function cityWeekendRoutes(events: EventData[], now: Date): RouteEntry[] {
       description: meta.description,
       lastmod: chicagoYmd(now),
       indexable: true,
+    };
+  });
+}
+
+function cityTodayRoutes(events: EventData[], recurring: RecurringItem[], now: Date): RouteEntry[] {
+  return WEEKEND_CITY_SLUGS.map((city) => {
+    const meta = cityTodayPage(city, events, now);
+    // An empty "today" is a thin page: keep it reachable but out of Google until something is on.
+    const weekly = recurringOnDate(recurring, city, meta.date);
+    return {
+      path: meta.path,
+      type: "static" as const,
+      title: meta.title,
+      description: meta.description,
+      lastmod: chicagoYmd(now),
+      indexable: meta.count + weekly.length > 0,
     };
   });
 }
@@ -208,6 +232,7 @@ export function eventSectionRoutes(events: EventData[], now: Date = new Date(), 
   return [
     ...cityHubRoutes(events),
     ...cityWeekendRoutes(events, now),
+    ...cityTodayRoutes(events, recurring, now),
     ...businessEventRoutes(events, now),
     fridayTextRoute(events, recurring, now),
     ...generalCategoryRoutes(events, now),
