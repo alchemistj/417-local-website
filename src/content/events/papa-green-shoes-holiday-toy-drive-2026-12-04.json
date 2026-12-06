@@ -2,12 +2,11 @@
   "id": "6575789d-cd2f-42cd-91d5-9f80869fcd36",
   "slug": "papa-green-shoes-holiday-toy-drive",
   "title": "Papa Green Shoes Holiday Toy Drive",
-  "seo_title": "Papa Green Shoes Holiday Toy Drive in Springfield, MO",
-  "description": "The Papa Green Shoes Holiday Toy Drive is a holiday event hosted by Papa Green Shoes at MoonTown Sound. It takes place on December 4, 2026, with the time still to be determined, at 1135 E Commercial Street in Springfield, Missouri.",
-  "start": "2026-12-04",
-  "end": null,
+  "seo_title": "Papa Green Shoes Holiday Toy Drive Live Music Night",
+  "description": "A night of live music with Papa Green Shoes that doubles as a holiday toy drive, collecting new toys for children in need this Christmas. Admission is $10, and guests are asked to bring a new toy to donate. It suits music fans who want to help local kids have a brighter holiday season.",
+  "start": "2026-12-05T02:00:00+00:00",
+  "end": "2026-12-05T05:00:00+00:00",
   "timezone": "America/Chicago",
-  "time_tbd": true,
   "venue": "MoonTown Sound",
   "address": "1135 E Commercial Street, Springfield MO 65803,Springfield,MO,United States, Springfield, MO",
   "city": "Springfield",
@@ -17,16 +16,17 @@
     "website": "https://allevents.in/org/papa-green-shoes/9889889"
   },
   "categories": [
+    "live-music",
     "holiday"
   ],
-  "price": null,
-  "is_free": null,
+  "price": "$10 admission",
+  "is_free": false,
   "registration_url": "https://allevents.in/springfield/papa-green-shoes-holiday-toy-drive/200030989920055",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy84MGY0YzgwYWEzOGQxMmE4MDgyMzZhYzVjNzVjZWY4ZjM1NWFmOWU1MmRiYTlhMmIzNzYyNGE1ZjEzMGI3MTY0LXJpbWctdzEyMDAtaDYyOC1kYzA4NDgyOC1nbWlyP3Y9MTc5NDAwNTY5NQ.avif",
   "source_urls": [
     "https://allevents.in/springfield/papa-green-shoes-holiday-toy-drive/200030989920055"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "papa-green-shoes-holiday-toy-drive-2026-12-04",
   "city_slug": "springfield",
   "path": "/events/springfield/papa-green-shoes-holiday-toy-drive-2026-12-04/",

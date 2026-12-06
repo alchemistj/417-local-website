@@ -2,13 +2,13 @@
   "id": "344c77b6-5910-4762-9532-9803f868b7d1",
   "slug": "springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-ages",
   "title": "Springfield, MO – Midget Mayhem / Little Mania – Thu, Dec 10 (All Ages)",
-  "seo_title": "Midget Mayhem / Little Mania in Springfield, MO – Dec 10",
-  "description": "This is a live wrestling and brawling show in Springfield, Missouri, where you watch performers from Midget Mayhem Wrestling & Brawling LIVE in the ring, with ringside, VIP and general seating. It is for all ages. It takes place Thursday, December 10, 2026, from 7:00 PM to 9:00 PM at Abou Ben Adhem Shrine, 601 E St Louis St; tickets start at USD 32, online tickets are limited, and attendees can come early to pre-game and have drinks.",
+  "seo_title": "Midget Mayhem / Little Mania Live Wrestling Show",
+  "description": "Midget Mayhem / Little Mania is a live wrestling and brawling show featuring little people performers throwing punches and kicks in the ring. It is open to all ages. Ringside, VIP, and general seating are available, though online tickets are limited, and you can come early to pre-game and have drinks.",
   "start": "2026-12-11T01:00:00+00:00",
   "end": "2026-12-11T03:00:00+00:00",
   "timezone": "America/Chicago",
   "venue": "Abou Ben Adhem Shrine",
-  "address": "601 E St Louis St, Springfield, MO",
+  "address": "601 E St Louis St, Springfield, MO, 65801",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
@@ -18,14 +18,15 @@
   "categories": [
     "sports"
   ],
-  "price": "Starting at USD 32",
-  "is_free": false,
-  "registration_url": "https://allevents.in/springfield/springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-ages/100002004407339309",
-  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy8zMTFhZDZkZmZjYjM5MWQ3Mjg4MzhjY2Y3MTY2YTYxYTVmM2JlYTJiODg3NzQyMzEzMWJjNDZkZDExNjZlYjJhLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTM4NTEzODY.avif",
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-ages-tickets-2004407339309",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197313220%2F48972353510%2F1%2Foriginal.20261105-013558?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1366%2C683&s=2540b7286315992f325c87bf189e260d",
   "source_urls": [
-    "https://allevents.in/springfield/springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-ages/100002004407339309"
+    "https://allevents.in/springfield/springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-ages/100002004407339309",
+    "https://www.eventbrite.com/e/springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-ages-tickets-2004407339309"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-2026-12-10",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-mo-midget-mayhem-little-mania-thu-dec-10-all-2026-12-10/",

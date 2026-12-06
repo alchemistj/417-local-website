@@ -1,0 +1,35 @@
+{
+  "id": "0899d8e0-5622-4575-ac55-1e6dc7b7546d",
+  "slug": "december-market",
+  "title": "December Market",
+  "seo_title": "December Market by Back Road Relics",
+  "description": "December Market is a multi-day community market where you can browse and shop during a festive seasonal event. Hosted by Back Road Relics, it is set up as a family-friendly festival and runs from Thursday afternoon through Saturday.",
+  "start": "2026-12-10T21:00:00+00:00",
+  "end": "2026-12-12T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "211 W Broadway St, Bolivar, MO",
+  "address": "211 W Broadway St, Bolivar, MO 65613-1565, United States, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "Back Road Relics",
+    "website": null
+  },
+  "categories": [
+    "community",
+    "family",
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/december-market-eid3a0eet3sjs",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82MTcxMGEwYTNjNmI2ODcxODM4M2NiMDViN2QwMThkMGIzMzkwOGY1MzRhMDM4NTgwNDA0YmFmYzM3ZWExNDQwLXJpbWctdzEyMDAtaDEwMDYtZGMwODA4MDgtZ21pcj92PTE3OTY0ODEwNzA.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/december-market-eid3a0eet3sjs"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "december-market-2026-12-10",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/december-market-2026-12-10/",
+  "action_type": "details"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "4ea498b6-0dc6-4015-aab0-43a52a360d16",
+  "slug": "springfield-coffee-club-foodies-new-friends",
+  "title": "Springfield Coffee Club | Foodies + New Friends",
+  "seo_title": "Springfield Coffee Club: Monthly Coffee and Brunch",
+  "description": "Springfield Coffee Club is a monthly meetup where a table of 10 or fewer people connects over coffee or brunch. You sign up and the club books the restaurant, with the aim of supporting local businesses. It suits people looking to meet others and network, including entrepreneurs and professionals.",
+  "start": "2026-12-26T18:00:00+00:00",
+  "end": "2026-12-26T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Cafe of the Month",
+  "address": "South Campbell Avenue, Springfield, MO, 65807",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "networking",
+    "entrepreneurship",
+    "professional-development"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/springfield-coffee-club-foodies-new-friends-tickets-1992164865741",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187159273%2F2645192174801%2F1%2Foriginal.20260618-010311?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.465&fp-y=0.364&s=1a585c541de926f957ab2aa949b45a93",
+  "source_urls": [
+    "https://www.eventbrite.com/e/springfield-coffee-club-foodies-new-friends-tickets-1992164865741"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "springfield-coffee-club-foodies-new-friends-2026-12-26",
+  "city_slug": "springfield",
+  "path": "/events/springfield/springfield-coffee-club-foodies-new-friends-2026-12-26/",
+  "action_type": "register"
+}

@@ -2,8 +2,8 @@
   "id": "4bc4719a-cd9f-4576-a116-ffcec146b8e1",
   "slug": "winter-jam",
   "title": "Winter Jam",
-  "seo_title": "Winter Jam 2027 Christian Music Night with Crowder",
-  "description": "Winter Jam 2027 is a night of Christian music and worship featuring Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, and NewSong, plus a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts things off for those who arrive early. Entry is a $15 donation at the door with no advance tickets required, and parking is $20 or $50 for premium.",
+  "seo_title": "Winter Jam 2027 Christian Music and Worship Night",
+  "description": "Winter Jam is a night of Christian music and worship featuring Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, and NewSong, with a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts before the main show. Entry is a $15 donation at the door with no advance tickets needed; parking is $20, premium parking is $50, and parking can be bought online in advance.",
   "start": "2027-02-20T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -19,14 +19,14 @@
     "networking",
     "live-music"
   ],
-  "price": "$15 donation at the door",
+  "price": "$15 donation at the door; parking $20, premium parking $50",
   "is_free": false,
   "registration_url": "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097",
   "image_url": null,
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "winter-jam-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/winter-jam-2027-02-19/",

@@ -2,8 +2,8 @@
   "id": "8d348fda-1df6-4566-af52-98f3fb3849ca",
   "slug": "piano-battle",
   "title": "PIANO BATTLE",
-  "seo_title": "Piano Battle with Andreas Kern and Paul Cibis in Joplin",
-  "description": "Piano Battle is a live music performance in which internationally acclaimed pianists Andreas Kern and Paul Cibis face off in a rematch. It takes place on Saturday, March 13, 2027, from 7:00 PM to 9:00 PM at Connect2Culture at the Cornell Complex, 212 West 7th Street in Joplin, MO.",
+  "seo_title": "Piano Battle: Andreas Kern vs. Paul Cibis",
+  "description": "Piano Battle is a live music show where internationally acclaimed pianists Andreas Kern and Paul Cibis face off in a rematch at Connect2Culture. The performance centers on virtuosic piano playing from both artists. It is listed under festivals, community, arts and theater, live music, and family events.",
   "start": "2027-03-14T01:00:00+00:00",
   "end": "2027-03-14T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,9 +16,12 @@
     "website": null
   },
   "categories": [
-    "live-music",
+    "festivals",
+    "community",
     "arts-and-theater",
-    "community"
+    "live-music",
+    "family",
+    "food-and-drink"
   ],
   "price": null,
   "is_free": null,
@@ -28,7 +31,7 @@
     "https://happeningnext.com/event/piano-battle-eid3a0e21irtm",
     "https://www.visitjoplinmo.com/events/piano-battle"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "piano-battle-2027-03-13",
   "city_slug": "joplin",
   "path": "/events/joplin/piano-battle-2027-03-13/",

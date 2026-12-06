@@ -1,0 +1,33 @@
+{
+  "id": "6c6c45f5-e820-4f75-821c-126da2895f3f",
+  "slug": "nrp-advanced-provider-course",
+  "title": "NRP Advanced Provider Course",
+  "seo_title": "NRP Advanced Provider Course: Newborn Resuscitation",
+  "description": "This is a course where you learn advanced newborn resuscitation skills as an NRP Advanced Provider. You can earn your AAP/AHA NRP certification by completing it. It is a professional development class for those who need this certification.",
+  "start": "2027-02-03T19:00:00+00:00",
+  "end": "2027-02-03T22:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Cox North - Education Center - K400, Classroom #1/Enter on Robberson St. side labeled Northwest Entrance",
+  "address": "1423 N Jefferson Ave, Springfield, MO, 65802",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "professional-development"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/nrp-advanced-provider-course-tickets-2001242670700",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193194887%2F42710748964%2F1%2Foriginal.20260910-190847?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.057&fp-y=0.493&s=cec68f872320692d9bc2fdb643d3a516",
+  "source_urls": [
+    "https://www.eventbrite.com/e/nrp-advanced-provider-course-tickets-2001242670700"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "nrp-advanced-provider-course-2027-02-03",
+  "city_slug": "springfield",
+  "path": "/events/springfield/nrp-advanced-provider-course-2027-02-03/",
+  "action_type": "details"
+}

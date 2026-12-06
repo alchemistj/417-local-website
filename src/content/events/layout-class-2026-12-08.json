@@ -1,0 +1,33 @@
+{
+  "id": "082ba80f-3a9c-456a-978d-66bfe2b9b281",
+  "slug": "layout-class",
+  "title": "Layout Class",
+  "seo_title": "Sunburst Layout Class with Jill",
+  "description": "This is a hands-on layout class where Jill walks you through creating a sunburst layout for fall, a good fit for Thanksgiving pictures. You can also take the technique and recreate it for any theme. The class costs $15.",
+  "start": "2026-12-09T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "301 W. Commercial Lebanon, MO 65536",
+  "address": "301 W. Commercial, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/scrapbook-layout-class32222222(3)",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/scrapbook-layout-class32222222(3)"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "layout-class-2026-12-08",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/layout-class-2026-12-08/",
+  "action_type": "details"
+}

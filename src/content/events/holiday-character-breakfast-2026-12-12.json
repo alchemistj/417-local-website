@@ -1,0 +1,34 @@
+{
+  "id": "d5e27831-816c-48c8-8188-09f949e5204c",
+  "slug": "holiday-character-breakfast",
+  "title": "Holiday Character Breakfast",
+  "seo_title": "Holiday Character Breakfast",
+  "description": "A holiday-themed breakfast event hosted by Hy-Vee, where guests can enjoy a morning meal in a seasonal setting with holiday characters. The facts available do not list a price, a guest age group, or whether reservations are needed.",
+  "start": "2026-12-12T14:00:00+00:00",
+  "end": "2026-12-12T16:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "1720 W Battlefield Rd, Springfield, MO 65807",
+  "address": "1720 W Battlefield Rd, Springfield, MO 65807-5359, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Hy-Vee (1720 W Battlefield Rd Springfield MO)",
+    "website": "https://allevents.in/org/hy-vee-1720-w-battlefield-rd-springfield-mo/10760751"
+  },
+  "categories": [
+    "networking",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/holiday-character-breakfast/200031190668557",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8zMjlhNmNlZWNiMWFlZWJjNGJjNjA4YmJlZmQxNjRmY2IzZGVkZjdlZDA2NGI3MzJiYjRlNDBmMWZlMzNiOGMwLXJpbWctdzEyMDAtaDY3MS1kY2Y4ZjhlOC1nbWlyP3Y9MTc5NjE5NTc1Nw.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/holiday-character-breakfast/200031190668557"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "holiday-character-breakfast-2026-12-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/holiday-character-breakfast-2026-12-12/",
+  "action_type": "details"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "610dc790-d24f-4f1b-82a5-4be5e0e914df",
+  "slug": "christmas-eve-at-resurrection-church",
+  "title": "Christmas Eve at Resurrection Church",
+  "seo_title": "Christmas Eve at Resurrection Church",
+  "description": "Christmas Eve at Resurrection Church is a holiday gathering held on the evening of December 24. Resurrection Church is the organizer. No further details about the program, price, or reservations are available.",
+  "start": "2026-12-25T01:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Resurrection Church.",
+  "address": "545 S Broadway Ave,Springfield, Missouri, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Resurrection Church.",
+    "website": "https://allevents.in/org/resurrection-church/24255776"
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/christmas-eve-at-resurrection-church/200031198464040",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9mNzkwYjNmNDllZTdjOTBmMTA1YTJjYThiZTM3ODRkYjBhMWJhMDU4M2EyN2Y1MDY4MmJlMjVlZWEyMzZjMTI4LXJpbWctdzEyMDAtaDYzMC1kYzE4MDg3OC1nbWlyP3Y9MTc5NjI4ODI2MA.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/christmas-eve-at-resurrection-church/200031198464040"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "christmas-eve-at-resurrection-church-2026-12-24",
+  "city_slug": "springfield",
+  "path": "/events/springfield/christmas-eve-at-resurrection-church-2026-12-24/",
+  "action_type": "details"
+}

@@ -22,11 +22,11 @@
   "price": null,
   "is_free": true,
   "registration_url": "https://www.eventbrite.com/e/stand-up-comedy-open-mic-tickets-1994606749481",
-  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188979581%2F3008134068528%2F1%2Foriginal.20260716-054738?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=10%2C657%2C1070%2C535&s=da3607fa1e9a1e90ce10a04603d72e16",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188979581%2F3008134068528%2F1%2Foriginal.20260716-054738?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=10%2C657%2C1070%2C535&s=a2e27c1389ba049136904a7372ce0d52",
   "source_urls": [
     "https://www.eventbrite.com/e/stand-up-comedy-open-mic-tickets-1994606749481"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "stand-up-comedy-open-mic-2026-12-08",
   "city_slug": "joplin",
   "path": "/events/joplin/stand-up-comedy-open-mic-2026-12-08/",

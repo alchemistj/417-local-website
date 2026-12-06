@@ -2,8 +2,8 @@
   "id": "fc42c600-8119-48f6-90c3-1fc831c0586f",
   "slug": "sip-sea-a-retro-holiday-party-at-wonders-of-wildlife",
   "title": "Sip & Sea: A Retro Holiday Party at Wonders of Wildlife",
-  "seo_title": "Sip & Sea Retro Holiday Party in Springfield, MO",
-  "description": "Sip & Sea is a one-night-only retro holiday pop-up inside the aquarium at Wonders of Wildlife, where you can sip, snack, and explore a conservation wonderland in your favorite holiday attire. It takes place Friday, December 11, 2026, from 7:00 to 10:00 PM at 500 W Sunshine St in Springfield, Missouri.",
+  "seo_title": "Sip & Sea: Retro Holiday Party at Wonders of Wildlife",
+  "description": "Sip & Sea is a one-night-only retro holiday pop-up held in the aquarium, where you can sip, snack, and celebrate the season. Guests explore a conservation wonderland and are invited to dress in their favorite holiday attire. It returns this December in a brand-new holiday theme.",
   "start": "2026-12-12T01:00:00+00:00",
   "end": "2026-12-12T04:00:00+00:00",
   "timezone": "America/Chicago",
@@ -12,8 +12,8 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Wonders of Wildlife",
+    "website": "https://allevents.in/org/wonders-of-wildlife/14224127"
   },
   "categories": [
     "holiday"
@@ -25,7 +25,7 @@
   "source_urls": [
     "https://allevents.in/springfield/sip-and-sea-a-retro-holiday-party-at-wonders-of-wildlife/200031134944513"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "sip-sea-retro-holiday-party-at-wonders-of-wildlife-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/sip-sea-retro-holiday-party-at-wonders-of-wildlife-2026-12-11/",

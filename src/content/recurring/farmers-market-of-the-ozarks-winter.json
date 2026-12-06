@@ -28,13 +28,13 @@
   "notes": "Winter hours on loveyourfarmer.com: 9:00 a.m. to 1:00 p.m. The homepage labels January-March as 9-1, and the calendar page says 9-1 during winter. The season wraps the year, approximated as the Saturday after Thanksgiving through the last Saturday before March 21 (11-22 to 03-20).",
   "active": true,
   "next_dates": [
-    "2026-12-05T09:00:00-06:00",
     "2026-12-12T09:00:00-06:00",
     "2026-12-19T09:00:00-06:00",
     "2026-12-26T09:00:00-06:00",
     "2027-01-02T09:00:00-06:00",
     "2027-01-09T09:00:00-06:00",
     "2027-01-16T09:00:00-06:00",
-    "2027-01-23T09:00:00-06:00"
+    "2027-01-23T09:00:00-06:00",
+    "2027-01-30T09:00:00-06:00"
   ]
 }

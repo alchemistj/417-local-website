@@ -2,8 +2,8 @@
   "id": "0611e286-9aa9-4348-aca1-762e8051820d",
   "slug": "mahj-mondays-at-the-gillioz",
   "title": "Mahj Mondays at the Gillioz",
-  "seo_title": "Mahj Mondays: Open Play American Mahjong Night",
-  "description": "Mahj Mondays is a free open play night for American Mahjong, where you can drop in or stay the whole time. It's for players of all skill levels who already know American Mahjong (NMJL rules) and bring their own 2026 NMJL card; several tile sets are provided, BYO food is welcome, and the Gallery Bar serves drinks including Mahjong cocktails. An RSVP is requested via the Facebook event, and new players are encouraged to take Mahjong 101 with Blooming Bams first.",
+  "seo_title": "Mahj Mondays: American Mahjong Open Play",
+  "description": "Mahj Mondays are free open play nights for American Mahjong, held in collaboration with Blooming Bams on the 1st and 3rd Mondays of the month. Drop in or stay the whole time; it's for players of all skill levels who already know American Mahjong (NMJL rules), and you should bring your own 2026 NMJL card, with several tile sets provided. Bring your own food, and the Gallery Bar will be open with alcoholic and nonalcoholic drinks. An RSVP via the Facebook event is requested.",
   "start": "2026-12-07T23:30:00+00:00",
   "end": "2026-12-08T02:30:00+00:00",
   "timezone": "America/Chicago",
@@ -12,7 +12,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "The Gallery at the Gillioz in collaboration with Blooming Bams",
+    "name": "Gillioz Center for Arts & Entertainment",
     "website": "https://gillioztheatre.com/"
   },
   "categories": [
@@ -25,7 +25,7 @@
   "source_urls": [
     "https://gillioztheatre.com/event/mahj-mondays-at-the-gillioz-5"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "mahj-mondays-at-gillioz-2026-12-07",
   "city_slug": "springfield",
   "path": "/events/springfield/mahj-mondays-at-gillioz-2026-12-07/",

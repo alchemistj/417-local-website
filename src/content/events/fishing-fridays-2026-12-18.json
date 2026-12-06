@@ -1,0 +1,33 @@
+{
+  "id": "b99ec572-57e8-4f05-aa11-86dbfe743a58",
+  "slug": "fishing-fridays",
+  "title": "Fishing Fridays",
+  "seo_title": "Fishing Fridays: $10 Rod Rentals & 25% Off Vessels",
+  "description": "Fishing Fridays is an outdoors offer where you can get rod rentals for $10 and 25% off fishing vessels every Friday. It is a simple way to spend a day out on the water with discounted gear and boat options.",
+  "start": "2026-12-18T15:00:00+00:00",
+  "end": "2026-12-18T23:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Bent Hook Marina",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/promotion/fishing-fridays",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2020/01/Boat-Fishing-landscape.jpg",
+  "source_urls": [
+    "https://bigcedar.com/promotion/fishing-fridays"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "fishing-fridays-2026-12-18",
+  "city_slug": "branson",
+  "path": "/events/branson/fishing-fridays-2026-12-18/",
+  "action_type": "details"
+}

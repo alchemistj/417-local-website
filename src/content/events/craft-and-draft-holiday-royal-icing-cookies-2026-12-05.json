@@ -12,8 +12,8 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Hold Fast Brewing and Neon Bakery",
-    "website": "https://allevents.in/org/hold-fast-brewing-and-neon-bakery/28322206"
+    "name": null,
+    "website": null
   },
   "categories": [
     "holiday"
@@ -21,12 +21,12 @@
   "price": null,
   "is_free": null,
   "registration_url": "https://www.eventbrite.com/e/craft-and-draft-holiday-royal-icing-cookies-tickets-2004853331283",
-  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198001528%2F43198408854%2F1%2Foriginal.20261115-023956?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a7cc06ff9e0549dba47440033d7cc2b3",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198001528%2F43198408854%2F1%2Foriginal.20261115-023956?crop=focalpoint&fit=crop&w=492&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3f1725e997cef108768a7b23454eaf53",
   "source_urls": [
     "https://allevents.in/springfield/craft-and-draft-holiday-royal-icing-cookies/100002004853331283",
     "https://www.eventbrite.com/e/craft-and-draft-holiday-royal-icing-cookies-tickets-2004853331283"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "craft-and-draft-holiday-royal-icing-cookies-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/craft-and-draft-holiday-royal-icing-cookies-2026-12-05/",

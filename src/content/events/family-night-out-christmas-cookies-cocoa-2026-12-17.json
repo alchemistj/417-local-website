@@ -3,7 +3,7 @@
   "slug": "family-night-out-christmas-cookies-cocoa",
   "title": "Family Night Out - Christmas Cookies & Cocoa",
   "seo_title": "Family Night Out: Christmas Cookies & Cocoa",
-  "description": "Family Night Out at Carmen's is an evening of decorating Christmas cookies and enjoying hot cocoa. It is geared toward families who want to spend a holiday night together. More details are still to come.",
+  "description": "Families can decorate Christmas cookies and enjoy hot cocoa together at Carmen's during this holiday evening. More details are still to come.",
   "start": "2026-12-17T23:00:00+00:00",
   "end": "2026-12-18T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -12,8 +12,8 @@
   "city": "Lebanon",
   "state": "MO",
   "organizer": {
-    "name": null,
-    "website": null
+    "name": "Carmens",
+    "website": "https://allevents.in/org/carmens/27099538"
   },
   "categories": [
     "holiday"
@@ -25,7 +25,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/family-night-out-christmas-cookies-and-cocoa/200031171565103"
   ],
-  "updated_at": "2026-12-03T10:29:35.344Z",
+  "updated_at": "2026-12-06T10:29:34.059Z",
   "public_slug": "family-night-out-christmas-cookies-cocoa-2026-12-17",
   "city_slug": "lebanon",
   "path": "/events/lebanon/family-night-out-christmas-cookies-cocoa-2026-12-17/",

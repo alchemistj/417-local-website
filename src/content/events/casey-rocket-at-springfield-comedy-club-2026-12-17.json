@@ -1,0 +1,34 @@
+{
+  "id": "831f0fab-ac25-431f-959d-b23bac6d096e",
+  "slug": "casey-rocket-at-springfield-comedy-club",
+  "title": "Casey Rocket at Springfield Comedy Club",
+  "seo_title": "Casey Rocket Comedy Show at Springfield Comedy Club",
+  "description": "Casey Rocket performs a live stand-up comedy show at Springfield Comedy Club. Guests can come to watch the set in the club's comedy room. The show is presented by Vivid Events.",
+  "start": "2026-12-17",
+  "end": null,
+  "timezone": "America/Chicago",
+  "time_tbd": true,
+  "venue": "Springfield Comedy Club",
+  "address": "420 W. College St, Springfield, MO 65806, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Vivid Events",
+    "website": "https://allevents.in/org/vivid-events/22309944"
+  },
+  "categories": [
+    "comedy"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/casey-rocket-at-springfield-comedy-club/2400030636113034",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy9kNzUyNjMwMC1lMTc1LTExZjEtYWI2OS1hNzYxNDVmMDVhMWMtcmltZy13MTIwMC1oNDQzLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NDgwMzE4NA.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/casey-rocket-at-springfield-comedy-club/2400030636113034"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "casey-rocket-at-springfield-comedy-club-2026-12-17",
+  "city_slug": "springfield",
+  "path": "/events/springfield/casey-rocket-at-springfield-comedy-club-2026-12-17/",
+  "action_type": "details"
+}

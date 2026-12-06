@@ -1,0 +1,35 @@
+{
+  "id": "0a11e842-d65c-4655-9c3e-474d7cb240f0",
+  "slug": "the-royal-ballet-presents-the-nutcracker-2026-at-moxie-cinema",
+  "title": "The Royal Ballet Presents The Nutcracker 2026 at Moxie Cinema",
+  "seo_title": "The Royal Ballet Presents The Nutcracker 2026",
+  "description": "This is a screening of The Royal Ballet's production of The Nutcracker, shown on the big screen as a holiday film and ballet performance. Come watch the classic holiday ballet in a cinema setting.",
+  "start": "2026-12-13T23:00:00+00:00",
+  "end": "2026-12-14T00:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Moxie Cinema",
+  "address": "305 S Campbell Ave #101, Springfield, MO 65806, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Moxie CInema",
+    "website": "https://allevents.in/org/moxie-cinema/21751791"
+  },
+  "categories": [
+    "film",
+    "arts-and-theater",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/the-royal-ballet-presents-the-nutcracker-2026-at-moxie-cinema/80002139589712",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjBiMjAzY2YwZGZmLmpwZw.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/the-royal-ballet-presents-the-nutcracker-2026-at-moxie-cinema/80002139589712"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "royal-ballet-presents-nutcracker-at-moxie-cinema-2026-12-13",
+  "city_slug": "springfield",
+  "path": "/events/springfield/royal-ballet-presents-nutcracker-at-moxie-cinema-2026-12-13/",
+  "action_type": "details"
+}

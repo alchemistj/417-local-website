@@ -1,0 +1,33 @@
+{
+  "id": "3bd5b587-ea9e-4c38-8ec6-b5d795e0fb03",
+  "slug": "christmas-at-hope-city",
+  "title": "Christmas at Hope City",
+  "seo_title": "Christmas at Hope City – Holiday Event",
+  "description": "Christmas at Hope City is a holiday event hosted by Hope City Church. It runs across two days, December 23 and 24, as a way to mark the Christmas season. No further details about the program, price, or audience have been shared.",
+  "start": "2026-12-23T23:30:00+00:00",
+  "end": "2026-12-25T01:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "1258 Jaguar Rd, Joplin, MO 64804-8198, United States",
+  "address": "1258 Jaguar Rd, Joplin, MO 64804-8198, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Hope City Church",
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/christmas-at-hope-city-eid3a0edx1k4m",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9jZWE5ZTk5MWRkOTBhYmI0MDRmMzY1MzEwNDA0NWQ0NWE0MGVkYWE2MWNkZGU4MGU1OGZjOWRmZDRlMDY5MDcxLXJpbWctdzk2MC1oNTQwLWRjMTgxODE4LWdtaXI_dj0xNzk2MDg5NjE4.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/christmas-at-hope-city-eid3a0edx1k4m"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "christmas-at-hope-city-2026-12-23",
+  "city_slug": "joplin",
+  "path": "/events/joplin/christmas-at-hope-city-2026-12-23/",
+  "action_type": "details"
+}

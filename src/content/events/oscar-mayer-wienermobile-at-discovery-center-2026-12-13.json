@@ -1,0 +1,34 @@
+{
+  "id": "2afbf995-081a-4e85-96b6-77e453f12171",
+  "slug": "oscar-mayer-wienermobile-at-the-discovery-center",
+  "title": "Oscar Mayer Wienermobile at the Discovery Center",
+  "seo_title": "Oscar Mayer Wienermobile Visit at the Discovery Center",
+  "description": "The Oscar Mayer Wienermobile, a hot dog on wheels, will be parked outside the Discovery Center for visitors to see and photograph. Look for it in front of Discovery School by the playground. This is a family and community event.",
+  "start": "2026-12-13T16:00:00+00:00",
+  "end": "2026-12-13T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Discovery Center of Springfield",
+  "address": "438 E St. Louis St.",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Discovery Center of Springfield",
+    "website": "https://www.discoverycenter.org/"
+  },
+  "categories": [
+    "family",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.discoverycenter.org/event/oscar-mayer-wienermobile-at-the-discovery-center",
+  "image_url": null,
+  "source_urls": [
+    "https://www.discoverycenter.org/event/oscar-mayer-wienermobile-at-the-discovery-center"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "oscar-mayer-wienermobile-at-discovery-center-2026-12-13",
+  "city_slug": "springfield",
+  "path": "/events/springfield/oscar-mayer-wienermobile-at-discovery-center-2026-12-13/",
+  "action_type": "details"
+}

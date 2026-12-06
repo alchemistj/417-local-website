@@ -1,0 +1,33 @@
+{
+  "id": "6c6736b3-8e34-4e3b-aa24-42cebb65b4f1",
+  "slug": "ill-be-home-for-christmas",
+  "title": "I'll Be Home for Christmas",
+  "seo_title": "I'll Be Home for Christmas Holiday Musical",
+  "description": "I'll Be Home for Christmas is a holiday musical presented by Joplin Little Theatre, filled with the music, memories, and moments of the season. Come watch the show, whether you're continuing a holiday tradition or starting a new one. Performances run December 10–12 at 7:30 PM and December 13 at 2:30 PM.",
+  "start": "2026-12-11T01:30:00+00:00",
+  "end": "2026-12-11T03:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "3009 West 1st Street, Joplin, MO, United States, Missouri 64801",
+  "address": "3009 W 1st St, Joplin, MO 64801-3361, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin Little Theatre",
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/ill-be-home-for-christmas-eid3a0ee8j09q",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85ZGY1N2QzM2MzNDA0ZGZhYjc3Y2EwYjg3MTlkNTJlNTg1NmQ5MzMzNzY5MTg4ZjExNmRlY2RmNTc3MWMwMTg5LXJpbWctdzEyMDAtaDYyOC1kYzM4NzgzOC1nbWlyP3Y9MTc5NjIxMzI4Nw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/ill-be-home-for-christmas-eid3a0ee8j09q"
+  ],
+  "updated_at": "2026-12-06T10:29:34.059Z",
+  "public_slug": "i-ll-be-home-for-christmas-2026-12-10",
+  "city_slug": "joplin",
+  "path": "/events/joplin/i-ll-be-home-for-christmas-2026-12-10/",
+  "action_type": "details"
+}
