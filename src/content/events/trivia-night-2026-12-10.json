@@ -1,0 +1,33 @@
+{
+  "id": "d322ff35-bd66-468b-b5a1-a4b62f250fac",
+  "slug": "trivia-night",
+  "title": "Trivia Night",
+  "seo_title": "Bible Trivia Night: Team Reservations Required",
+  "description": "Bible Trivia Night is a team trivia event where you gather friends and family to compete together. Entry is $20 per team, and reservations are required; play starts with just five teams. The money goes to a local nonprofit chosen by the winning team.",
+  "start": "2026-12-11T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Covéll Floral Studio & Gift Boutique",
+  "address": "123 W. Commercial Street, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/trivia-night222(2)",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/trivia-night222(2)"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "trivia-night-2026-12-10",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/trivia-night-2026-12-10/",
+  "action_type": "details"
+}

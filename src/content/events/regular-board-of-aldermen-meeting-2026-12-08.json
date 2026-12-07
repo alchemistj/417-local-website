@@ -1,0 +1,33 @@
+{
+  "id": "900d556c-d1f3-458c-9973-cd633d97d42f",
+  "slug": "regular-board-of-aldermen-meeting",
+  "title": "Regular Board of Aldermen Meeting",
+  "seo_title": "Regular Board of Aldermen Meeting",
+  "description": "This is a regular meeting of the Board of Aldermen, which is held on the 2nd and 4th Tuesday of each month. The agenda is posted on the City website the Friday before each meeting. The meeting is streamed live and can be replayed anytime online.",
+  "start": "2026-12-09T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Council Chambers",
+  "address": "Branson City Hall, Branson, MO",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bransonmo.gov/Calendar.aspx?EID=6421",
+  "image_url": null,
+  "source_urls": [
+    "https://bransonmo.gov/Calendar.aspx?EID=6421"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "regular-board-of-aldermen-meeting-2026-12-08",
+  "city_slug": "branson",
+  "path": "/events/branson/regular-board-of-aldermen-meeting-2026-12-08/",
+  "action_type": "details"
+}

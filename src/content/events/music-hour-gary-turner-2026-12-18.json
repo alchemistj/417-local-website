@@ -1,0 +1,34 @@
+{
+  "id": "29cba3e5-fe5f-441c-bfda-26b2b78f3ab4",
+  "slug": "music-hour-gary-turner",
+  "title": "Music Hour: Gary Turner",
+  "seo_title": "Music Hour with Gary Turner",
+  "description": "Music Hour is a live music session where you can listen, dance and sing along. This edition features Gary Turner. For more information, call 417-837-5808.",
+  "start": "2026-12-18T17:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Northview Center",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10005",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10005"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "music-hour-gary-turner-2026-12-18",
+  "city_slug": "springfield",
+  "path": "/events/springfield/music-hour-gary-turner-2026-12-18/",
+  "action_type": "details"
+}

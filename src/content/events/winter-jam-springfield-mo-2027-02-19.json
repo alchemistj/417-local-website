@@ -1,0 +1,33 @@
+{
+  "id": "95306563-5ec7-443d-aa23-486408e8c031",
+  "slug": "winter-jam-springfield-mo",
+  "title": "Winter Jam - Springfield, MO",
+  "seo_title": "Winter Jam in Springfield, MO",
+  "description": "Winter Jam is a live event where you can attend a concert-style show in person. The listing doesn't include details on the lineup, ticket prices, or who it is aimed at.",
+  "start": "2027-02-20T01:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Great Southern Bank Arena",
+  "address": "685 S John Q Hammons Parkway,Springfield,MO,United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "TPR",
+    "website": "https://allevents.in/org/tpr/24674482"
+  },
+  "categories": [
+    "live-music"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/winter-jam-springfield-mo/200031095862829",
+  "image_url": "https://dyn-image.allevents.in/generate-image?v=4&title=Winter+Jam+-+Springfield%2C+MO&date=Fri%2C+19+Feb+at+07%3A00+pm&bg=5",
+  "source_urls": [
+    "https://allevents.in/springfield/winter-jam-springfield-mo/200031095862829"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "winter-jam-springfield-mo-2027-02-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/winter-jam-springfield-mo-2027-02-19/",
+  "action_type": "details"
+}

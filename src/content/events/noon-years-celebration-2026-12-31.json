@@ -1,0 +1,34 @@
+{
+  "id": "b0cda52d-eb39-44c9-9dc0-e80c1c47ee56",
+  "slug": "noon-years-celebration",
+  "title": "Noon Years Celebration",
+  "seo_title": "Noon Years Celebration with Music and Lunch",
+  "description": "This is a midday New Year's celebration where guests are invited to dress in black and gold, enjoy live music from Patrick the 60's Acoustic Guy, and share a pot roast and chicken lunch from ParkBoard Catering. Registration is required, and you must register and pay for lunch by Monday, Dec. 28.",
+  "start": "2026-12-31T17:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Northview Center",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10003",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10003"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "noon-years-celebration-2026-12-31",
+  "city_slug": "springfield",
+  "path": "/events/springfield/noon-years-celebration-2026-12-31/",
+  "action_type": "register"
+}

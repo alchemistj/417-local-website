@@ -1,0 +1,34 @@
+{
+  "id": "f74b3258-dd0c-465b-ba35-849e160463a5",
+  "slug": "studio-55-guided-class",
+  "title": "Studio 55: Guided Class",
+  "seo_title": "Studio 55: Guided Art Class for Ages 55+",
+  "description": "Studio 55: Guided is a welcoming, instructor-led art class where you work on a variety of structured projects with instructor Jordan Murdock-Thompson. It is designed for adults ages 55 and up and meets every other Friday. Cost is $10 per session, or $65 for the entire Fall/Winter series.",
+  "start": "2026-12-18T20:00:00+00:00",
+  "end": "2026-12-18T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Art Studio | Classroom #1",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": "Spiva Center for the Arts",
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://spivaarts.org/event/studio-55-guided-class-4",
+  "image_url": "https://spivaarts.org/wp-content/uploads/2026/01/Guided-55.png",
+  "source_urls": [
+    "https://spivaarts.org/event/studio-55-guided-class-4",
+    "https://spivaarts.org/event/studio-55-guided-class-4-2"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "studio-55-guided-class-2026-12-18",
+  "city_slug": "joplin",
+  "path": "/events/joplin/studio-55-guided-class-2026-12-18/",
+  "action_type": "details"
+}

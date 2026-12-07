@@ -1,0 +1,33 @@
+{
+  "id": "3a461f99-9d45-4687-8642-17576d3bebd5",
+  "slug": "acc-rec-groovin-abilities",
+  "title": "Acc Rec Groovin' Abilities",
+  "seo_title": "Acc Rec Groovin' Abilities",
+  "description": "Acc Rec Groovin' Abilities is a community program for people with disabilities. It is for ages 16 and older with a disability, and caregivers, staff, or guardians are welcome to attend with the individual.",
+  "start": "2026-12-29T21:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "305 E Talmage",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9848",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9848"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "acc-rec-groovin-abilities-2026-12-29",
+  "city_slug": "springfield",
+  "path": "/events/springfield/acc-rec-groovin-abilities-2026-12-29/",
+  "action_type": "details"
+}

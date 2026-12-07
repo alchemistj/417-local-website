@@ -1,0 +1,33 @@
+{
+  "id": "b0573a1e-b7a1-41ba-aa5b-b1647eff4ca2",
+  "slug": "regular-board-of-aldermen-meeting",
+  "title": "Regular Board of Aldermen Meeting",
+  "seo_title": "Regular Board of Aldermen Meeting",
+  "description": "This is a regular meeting of the Branson Board of Aldermen, held in the Council Chambers at City Hall on the 2nd and 4th Tuesday of each month. The agenda is posted on the City's website the Friday before each meeting. Meetings are streamed live and can be replayed anytime.",
+  "start": "2026-12-23T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Council Chambers",
+  "address": "110 W Maddux St, Branson, MO",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bransonmo.gov/Calendar.aspx?EID=6456",
+  "image_url": null,
+  "source_urls": [
+    "https://bransonmo.gov/Calendar.aspx?EID=6456"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "regular-board-of-aldermen-meeting-2026-12-22",
+  "city_slug": "branson",
+  "path": "/events/branson/regular-board-of-aldermen-meeting-2026-12-22/",
+  "action_type": "details"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "7b62d565-5816-4fe3-8f47-469a40e921c6",
+  "slug": "honky-tonk-renovators",
+  "title": "Honky Tonk Renovators",
+  "seo_title": "Honky Tonk Renovators Live Music, All Ages",
+  "description": "Honky Tonk Renovators is a live music event where you can come out and enjoy a performance. It is a family-friendly show that is for all ages.",
+  "start": "2026-12-13T01:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Northview Center",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "family"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9783",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9783"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "honky-tonk-renovators-2026-12-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/honky-tonk-renovators-2026-12-12/",
+  "action_type": "details"
+}

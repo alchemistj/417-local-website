@@ -1,0 +1,34 @@
+{
+  "id": "ced97862-e78d-4bf3-a953-113bb046b845",
+  "slug": "the-tipsy-tile-open-play-mahjong",
+  "title": "The Tipsy Tile | Open Play Mahjong",
+  "seo_title": "The Tipsy Tile: Open Play Mahjong",
+  "description": "The Tipsy Tile is an open play Mahjong afternoon where you join friendly competition and time around the table with fellow players. It is for experienced players who already know how to play, and entry is free. Food and drinks are available for purchase, and reservations are available by calling (417) 882-0399 or reserving online.",
+  "start": "2026-12-16T20:00:00+00:00",
+  "end": "2026-12-16T23:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Vineyard Market",
+  "address": "1759 W State Hwy J",
+  "city": "Ozark",
+  "state": "MO",
+  "organizer": {
+    "name": "Vineyard Market",
+    "website": "https://thevineyardmarket.com/"
+  },
+  "categories": [
+    "sports",
+    "community"
+  ],
+  "price": "FREE",
+  "is_free": true,
+  "registration_url": "https://thevineyardmarket.com/events/the-tipsy-tile-open-play-mahjong-december-2026",
+  "image_url": null,
+  "source_urls": [
+    "https://thevineyardmarket.com/events/the-tipsy-tile-open-play-mahjong-december-2026"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "tipsy-tile-open-play-mahjong-2026-12-16",
+  "city_slug": "ozark",
+  "path": "/events/ozark/tipsy-tile-open-play-mahjong-2026-12-16/",
+  "action_type": "show_up"
+}

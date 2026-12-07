@@ -1,0 +1,35 @@
+{
+  "id": "9c3340ca-c7ad-4098-84c6-1af4ffe45f56",
+  "slug": "the-bindlestiff-family-cirkus",
+  "title": "The Bindlestiff Family Cirkus",
+  "seo_title": "The Bindlestiff Family Cirkus | Family Circus Show",
+  "description": "The Bindlestiff Family Cirkus is a live show that celebrates the traditions of American circus, vaudeville, and sideshow entertainment with a contemporary twist. Come watch the performance, which is listed as a family event in the arts and theater category.",
+  "start": "2027-02-06T20:00:00+00:00",
+  "end": "2027-02-06T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Connect2Culture at the Cornell Complex",
+  "address": "212 West 7th Street, Joplin, MO 64801",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "family",
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitjoplinmo.com/events/the-bindlestiff-family-cirkus",
+  "image_url": "https://www.visitjoplinmo.com/imager/cmsimages/721429/Bindlestiff-VJ_91852798b59be8b28fc00edfe4aec23a.jpg",
+  "source_urls": [
+    "https://www.visitjoplinmo.com/events/the-bindlestiff-family-cirkus",
+    "https://happeningnext.com/event/the-bindlestiff-family-cirkus-eid3a0e5fm958"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "bindlestiff-family-cirkus-2027-02-06",
+  "city_slug": "joplin",
+  "path": "/events/joplin/bindlestiff-family-cirkus-2027-02-06/",
+  "action_type": "details"
+}

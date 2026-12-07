@@ -1,0 +1,33 @@
+{
+  "id": "9d055539-6317-4b30-92ca-8ca7404f3360",
+  "slug": "four-roses-bourbon-dinner",
+  "title": "Four Roses Bourbon Dinner",
+  "seo_title": "Four Roses Bourbon Dinner",
+  "description": "This is a four-course dinner where each course is paired with Four Roses bourbons. The evening is hosted by Tucker Carper, National Brand Ambassador for Four Roses, and is a fit for anyone interested in food and bourbon pairings.",
+  "start": "2026-12-12T00:00:00+00:00",
+  "end": "2026-12-12T03:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Worman House",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/event/four-roses-bourbon-dinner",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2026/06/Web-JPG-2025_BCL_Dining_Events_MasterofBourbon-5.jpg",
+  "source_urls": [
+    "https://bigcedar.com/event/four-roses-bourbon-dinner"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "four-roses-bourbon-dinner-2026-12-11",
+  "city_slug": "branson",
+  "path": "/events/branson/four-roses-bourbon-dinner-2026-12-11/",
+  "action_type": "details"
+}

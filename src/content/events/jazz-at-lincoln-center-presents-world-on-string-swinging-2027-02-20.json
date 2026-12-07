@@ -2,8 +2,8 @@
   "id": "eed913c9-711f-4eeb-9fa6-7caa4d25d07f",
   "slug": "jazz-at-lincoln-center-presents-world-on-a-string-swinging-songs-of-broadway",
   "title": "Jazz at Lincoln Center PRESENTS: “World on a String: Swinging Songs of Broadway”",
-  "seo_title": "World on a String: Swinging Songs of Broadway in Joplin",
-  "description": "Jazz at Lincoln Center presents \"World on a String: Swinging Songs of Broadway,\" a live jazz concert featuring vocalists Kate Kortum and David. It takes place Saturday, February 20, 2027, from 7:00 PM to 9:00 PM at Connect2Culture at the Cornell Complex, 212 West 7th Street in Joplin, MO.",
+  "seo_title": "World on a String: Swinging Songs of Broadway Concert",
+  "description": "Jazz at Lincoln Center presents \"World on a String: Swinging Songs of Broadway,\" a live concert of Broadway songs performed in a jazz style. The program features jazz vocalists Kate Kortum and David. Attendees come to listen to the music in a live concert setting.",
   "start": "2027-02-21T01:00:00+00:00",
   "end": "2027-02-21T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,7 +16,8 @@
     "website": null
   },
   "categories": [
-    "live-music"
+    "live-music",
+    "arts-and-theater"
   ],
   "price": null,
   "is_free": null,
@@ -25,7 +26,7 @@
   "source_urls": [
     "https://www.visitjoplinmo.com/events/jazz-at-lincoln-center-presents-world-on-a-string-swinging-songs-of-broadway"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "jazz-at-lincoln-center-presents-world-on-string-swinging-2027-02-20",
   "city_slug": "joplin",
   "path": "/events/joplin/jazz-at-lincoln-center-presents-world-on-string-swinging-2027-02-20/",

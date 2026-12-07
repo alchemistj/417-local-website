@@ -1,0 +1,39 @@
+{
+  "id": "16495053-785c-4ada-83a7-be62fc3ddad2",
+  "slug": "2nd-annual-yuletide-market",
+  "title": "2nd Annual Yuletide Market",
+  "seo_title": "2nd Annual Yuletide Market",
+  "description": "The 2nd Annual Yuletide Market is a community holiday festival that brings together arts, food and drink, and live music. It is organized by Mandalors Dreams and is set up as a family-friendly outing.",
+  "start": "2026-12-12T16:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "annual": true,
+  "venue": "2002 S Tyler Ave., Joplin, MO",
+  "address": "2002 S Tyler Ave, Joplin, MO 64804-0245, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Mandalors Dreams",
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/2nd-annual-yuletide-market-eid3a0ebh3qft",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy85Yzc2YzUwMWYwMjc0MjZiYzU0OWMzYjM1OTZhMGU2MmJiNWJmMGM3NDE5MTkzN2E4YWYxNDdmYzY4NGRkODhkLXJpbWctdzEwODAtaDE5MzUtZGMxODI4NDgtZ21pcj92PTE3OTQ5NDk3Mzk.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/2nd-annual-yuletide-market-eid3a0ebh3qft"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "2nd-annual-yuletide-market-2026-12-12",
+  "city_slug": "joplin",
+  "path": "/events/joplin/2nd-annual-yuletide-market-2026-12-12/",
+  "action_type": "details"
+}

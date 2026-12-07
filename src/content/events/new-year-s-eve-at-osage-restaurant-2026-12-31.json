@@ -1,0 +1,35 @@
+{
+  "id": "131160b6-7e8e-441b-b116-d2ea731bd248",
+  "slug": "new-years-eve-at-osage-restaurant",
+  "title": "New Year’s Eve at Osage Restaurant",
+  "seo_title": "New Year’s Eve Dinner at Osage Restaurant",
+  "description": "Ring in the New Year with a dinner at Osage Restaurant, with views over the Ozarks and an optional four-course prix fixe dining experience. It is a food and holiday celebration for anyone who wants to toast the occasion over a good meal.",
+  "start": "2026-12-31T22:00:00+00:00",
+  "end": "2027-01-01T04:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Osage Restaurant",
+  "address": "150 Top of the Rock, Ridgedale, MO, 65739",
+  "city": "Ridgedale",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "food-and-drink",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/event/new-years-eve-at-osage-restaurant",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2019/03/osage-rotunda-room-dining.jpg",
+  "source_urls": [
+    "https://bigcedar.com/event/new-years-eve-at-osage-restaurant",
+    "https://bigcedar.com/event/new-years-eve-at-devils-pool-restaurant"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "new-year-s-eve-at-osage-restaurant-2026-12-31",
+  "city_slug": "ridgedale",
+  "path": "/events/ridgedale/new-year-s-eve-at-osage-restaurant-2026-12-31/",
+  "action_type": "details"
+}

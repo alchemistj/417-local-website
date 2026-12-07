@@ -2,8 +2,8 @@
   "id": "f0a497a8-1424-43c9-b0ac-7788bf13adf3",
   "slug": "joplin-disco",
   "title": "Joplin Disco",
-  "seo_title": "Joplin Disco: Dancing and Nightlife",
-  "description": "Joplin Disco is a night out built around dancing, drinking, and photo ops, aiming to bring nightlife back to Joplin. Come ready to hit the dance floor and enjoy the social scene with friends.",
+  "seo_title": "Joplin Disco: Dancing, Drinks and Photo Ops",
+  "description": "Joplin Disco is a nightlife event with dancing, drinking, photo ops and more, aimed at bringing nightlife back to Joplin. Come out for a night of music and fun with friends.",
   "start": "2026-12-13T03:00:00+00:00",
   "end": "2026-12-13T06:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,16 +16,17 @@
     "website": null
   },
   "categories": [
-    "film"
+    "film",
+    "arts-and-theater"
   ],
   "price": null,
   "is_free": null,
   "registration_url": "https://www.eventbrite.com/e/joplin-disco-tickets-2005734877010",
-  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199030382%2F3022758738591%2F1%2Foriginal.20261202-004911?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1880%2C940&s=204479e7cbf1be97374572a31ebb6a38",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199030382%2F3022758738591%2F1%2Foriginal.20261202-004911?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1880%2C940&s=2d14ce00e3048d22d9f0da37d4f607af",
   "source_urls": [
     "https://www.eventbrite.com/e/joplin-disco-tickets-2005734877010"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "joplin-disco-2026-12-12",
   "city_slug": "joplin",
   "path": "/events/joplin/joplin-disco-2026-12-12/",

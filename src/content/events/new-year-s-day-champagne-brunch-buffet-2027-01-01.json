@@ -2,8 +2,8 @@
   "id": "dd057e69-a8bf-40c6-8a21-0b513a74da1b",
   "slug": "new-years-day-champagne-brunch-buffet",
   "title": "New Year’s Day Champagne Brunch Buffet",
-  "seo_title": "New Year’s Day Champagne Brunch Buffet",
-  "description": "This New Year’s Day brunch buffet at Osage Restaurant features upscale regional cuisine, with sweeping views of the Ozark Mountains and Table Rock Lake. Guests can start the new year with an elevated, champagne-themed meal.",
+  "seo_title": "New Year's Day Champagne Brunch Buffet",
+  "description": "This New Year's Day brunch buffet at Osage Restaurant features upscale regional cuisine, with sweeping views of the Ozark Mountains and Table Rock Lake. The summary mentions unlimited offerings, though the full details are not provided. It's a relaxed way to start the new year over a meal.",
   "start": "2027-01-01T16:00:00+00:00",
   "end": "2027-01-01T20:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,6 +16,7 @@
     "website": null
   },
   "categories": [
+    "food-and-drink",
     "outdoors"
   ],
   "price": null,
@@ -25,7 +26,7 @@
   "source_urls": [
     "https://bigcedar.com/event/champagne-brunch-buffet"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "new-year-s-day-champagne-brunch-buffet-2027-01-01",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/new-year-s-day-champagne-brunch-buffet-2027-01-01/",

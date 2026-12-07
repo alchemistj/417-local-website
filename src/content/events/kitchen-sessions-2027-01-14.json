@@ -1,0 +1,34 @@
+{
+  "id": "bf9a6fd5-bf25-4d4f-b94d-db387037a6b3",
+  "slug": "the-kitchen-sessions",
+  "title": "The Kitchen Sessions",
+  "seo_title": "The Kitchen Sessions: Hands-On Cooking with Chef Matt Starne",
+  "description": "The Kitchen Sessions is a hands-on culinary class led by Chef Matt Starnes at The State Room, where you cook, pick up new skills, and share good food with others. The January session focuses on the flavors of winter. Tickets are required.",
+  "start": "2027-01-14T23:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The State Room Parlor",
+  "address": "116B W Commercial Street, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "food-and-drink",
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/the-kitchen-sessions2",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/the-kitchen-sessions2"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "kitchen-sessions-2027-01-14",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/kitchen-sessions-2027-01-14/",
+  "action_type": "details"
+}

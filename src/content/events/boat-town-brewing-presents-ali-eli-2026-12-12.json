@@ -1,0 +1,34 @@
+{
+  "id": "7f780864-cea7-44dc-93e2-586de183ab32",
+  "slug": "boat-town-brewing-presents-ali-eli",
+  "title": "Boat Town Brewing Presents: Ali & Eli",
+  "seo_title": "Ali & Eli Live at Boat Town Brewing",
+  "description": "Boat Town Brewing hosts a live music performance by Ali & Eli. Stop in to catch the show while enjoying drinks and pizza.",
+  "start": "2026-12-13T01:00:00+00:00",
+  "end": "2026-12-13T03:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Boat Town Brewing",
+  "address": "214 West Commercial Street, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/boat-town-brewing-presents-jake-clark23232222322342323",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/boat-town-brewing-presents-jake-clark23232222322342323"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "boat-town-brewing-presents-ali-eli-2026-12-12",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/boat-town-brewing-presents-ali-eli-2026-12-12/",
+  "action_type": "details"
+}

@@ -2,8 +2,8 @@
   "id": "0899d8e0-5622-4575-ac55-1e6dc7b7546d",
   "slug": "december-market",
   "title": "December Market",
-  "seo_title": "December Market by Back Road Relics",
-  "description": "December Market is a multi-day community market where you can browse and shop during a festive seasonal event. Hosted by Back Road Relics, it is set up as a family-friendly festival and runs from Thursday afternoon through Saturday.",
+  "seo_title": "December Market: Vintage Finds and Home Decor",
+  "description": "This is a three-day vintage market where you can browse silver-plate display pedestals, urns, weathered terra cotta, rustic baskets, and a tramp art cabinet. It is the final market of the year, hosted by Back Road Relics. Hours are Thursday 3-7, Friday 9-6, and Saturday 9-4.",
   "start": "2026-12-10T21:00:00+00:00",
   "end": "2026-12-12T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,9 +16,7 @@
     "website": null
   },
   "categories": [
-    "community",
-    "family",
-    "festivals"
+    "arts-and-theater"
   ],
   "price": null,
   "is_free": null,
@@ -27,7 +25,7 @@
   "source_urls": [
     "https://happeningnext.com/event/december-market-eid3a0eet3sjs"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "december-market-2026-12-10",
   "city_slug": "bolivar",
   "path": "/events/bolivar/december-market-2026-12-10/",

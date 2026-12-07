@@ -3,7 +3,7 @@
   "slug": "its-a-wonderful-life-2026",
   "title": "It's A Wonderful Life 2026",
   "seo_title": "It's A Wonderful Life 2026 Free Holiday Film Showing",
-  "description": "This is the annual free showing of the classic film It's A Wonderful Life, presented by Multipli Credit Union. Doors open at 1:00 PM and the movie starts at 2:00 PM, with free hot chocolate from Mudhouse Coffee while supplies last and free photo ops with Mr. & Mrs. Claus. Admission is free, but reservations are required by phone at 417-863-9491 or in person at the Gillioz Box Office, with a limit of 4 tickets per order. Seating is general admission, and reserved tickets must be redeemed at least 15 minutes before showtime.",
+  "description": "This is the annual free showing of the classic film It's A Wonderful Life, presented by Multipli Credit Union. Admission is free and seating is general admission. Visitors can enjoy free hot chocolate while supplies last and free photo ops with Mr. & Mrs. Claus, making it a good fit for families. Reservations are required and can only be made by phone at 417-863-9491; tickets are e-tickets only and must be redeemed at least 15 minutes before showtime.",
   "start": "2026-12-13T20:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -17,7 +17,9 @@
   },
   "categories": [
     "film",
-    "arts-and-theater"
+    "arts-and-theater",
+    "holiday",
+    "family"
   ],
   "price": "Free",
   "is_free": true,
@@ -27,7 +29,7 @@
     "https://gillioztheatre.com/event/its-a-wonderful-life-2026",
     "https://allevents.in/springfield/free-screening-its-a-wonderful-life-2026/200031059612908"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "it-s-wonderful-life-2026-12-13",
   "city_slug": "springfield",
   "path": "/events/springfield/it-s-wonderful-life-2026-12-13/",

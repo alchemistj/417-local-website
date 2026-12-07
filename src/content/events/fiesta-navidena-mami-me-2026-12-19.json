@@ -1,0 +1,34 @@
+{
+  "id": "412f2045-7a60-409b-894b-540641a6c7e1",
+  "slug": "fiesta-naviden-a-mami-me",
+  "title": "Fiesta Navideña - Mami & Me",
+  "seo_title": "Fiesta Navideña - Mami & Me in Springfield, MO",
+  "description": "Fiesta Navideña is a Christmas party where you can hear a story with Santa, make holiday crafts, learn about Christmas in Latin America, enjoy snacks, and sign up for giveaways. Admission is free. It takes place Saturday, December 19, 2026, from 11:00 AM to 1:00 PM at the Library Center, 4653 S Campbell Ave in Springfield, MO.",
+  "start": "2026-12-19T17:00:00+00:00",
+  "end": "2026-12-19T19:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "4653 S Campbell Ave, Springfield, MO 65810-1723, United States",
+  "address": "4653 S Campbell Ave, Springfield, MO 65810-1723, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Mami & Me",
+    "website": "https://allevents.in/org/mami-and-me/28151038"
+  },
+  "categories": [
+    "classes-and-workshops",
+    "holiday"
+  ],
+  "price": "Free",
+  "is_free": true,
+  "registration_url": "https://allevents.in/springfield/fiesta-navide%C3%B1a-mami-and-me/200031128759658",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8xMmJlOWVlMTMyMzc1YjE1YWZhZDBmZjc5NmY3ZWU2YTFiMDBjZjQ4MmQ4MzQ4YmIzMGM1ZTc0YWIzMWI0ODRkLXJpbWctdzk2MC1oNTAyLWRjNDg0ODQ4LWdtaXI_dj0xNzk1NjAwNDM4.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/fiesta-navide%C3%B1a-mami-and-me/200031128759658"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "fiesta-navidena-mami-me-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/fiesta-navidena-mami-me-2026-12-19/",
+  "action_type": "signup"
+}

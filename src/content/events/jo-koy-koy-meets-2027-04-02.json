@@ -3,7 +3,7 @@
   "slug": "jo-koy-koy-meets-world-tour",
   "title": "JO KOY – Koy Meets World Tour",
   "seo_title": "Jo Koy – Koy Meets World Tour Stand-Up Comedy",
-  "description": "Catch stand-up comedian Jo Koy live on his Koy Meets World Tour, with storytelling about family, culture and everyday life. Koy has sold out venues such as Madison Square Garden and The Forum, and has seven specials on Comedy Central and Netflix. Tickets are $42.50–$128, and only tickets sold through HammonsHall.com or MissouriStateTix.com are official.",
+  "description": "A stand-up comedy show with Jo Koy, known for energetic storytelling and humorous takes on family, culture and everyday life. His seven specials on Comedy Central and Netflix include Jo Koy: Live From Brooklyn, and he has also appeared in Easter Sunday, Haunted Mansion, Leo and The Tiger's Apprentice. Tickets range from $42.50 to $128 and are sold through HammonsHall.com and MissouriStateTix.com.",
   "start": "2027-04-03T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -16,16 +16,18 @@
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
-    "comedy"
+    "live-music",
+    "comedy",
+    "arts-and-theater"
   ],
-  "price": "$42.50–$128",
+  "price": "$42.50–$128 (all tickets plus applicable fees)",
   "is_free": false,
   "registration_url": "https://www.hammonshall.com/viewshow.aspx?ID=4088",
   "image_url": null,
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4088"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "jo-koy-koy-meets-2027-04-02",
   "city_slug": "springfield",
   "path": "/events/springfield/jo-koy-koy-meets-2027-04-02/",

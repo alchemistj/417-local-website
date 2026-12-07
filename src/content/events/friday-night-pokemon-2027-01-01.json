@@ -1,0 +1,36 @@
+{
+  "id": "e4624621-4c8b-438c-bcf0-a1b78ed06eba",
+  "slug": "friday-night-pokemon",
+  "title": "Friday Night Pokemon",
+  "seo_title": "Friday Night Pokemon Play Night",
+  "description": "Friday Night Pokemon is a game night where players come to play Pokemon. Entry is $6, and each player receives a pack while supplies last. Bring your player ID to play; new players are welcome and will be helped.",
+  "start": "2027-01-02T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "1536 W elm St Lebanon, MO 65536-3242, United States, Lebanon, MO",
+  "address": "1518 W Elm St, Lebanon, MO 65536-3925, United States, Lebanon, MO",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community",
+    "family",
+    "live-music",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/lebanon/friday-night-pokemon/200031212297747",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9kZDA2NDRlZWM1ZTM3NDZhOWFhNzE1OWVkOWFlYWI0ZjA4NmM5ZGY4NTM0YzVhM2VjOWQ1MzQwYTkzYjNlN2NhLXJpbWctdzEyMDAtaDUwNC1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NjQyNzE2Ng.avif",
+  "source_urls": [
+    "https://allevents.in/lebanon/friday-night-pokemon/200031212297747"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "friday-night-pokemon-2027-01-01",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/friday-night-pokemon-2027-01-01/",
+  "action_type": "details"
+}

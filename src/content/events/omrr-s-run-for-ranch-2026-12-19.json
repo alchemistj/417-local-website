@@ -1,0 +1,34 @@
+{
+  "id": "07e4038c-3ab9-4336-8ceb-31bae7f3e6cb",
+  "slug": "omrrs-run-for-the-ranch",
+  "title": "OMRR's Run for the Ranch",
+  "seo_title": "OMRR's Run for the Ranch in Springfield, MO – Dec 19",
+  "description": "OMRR's Run for the Ranch is an event hosted by the Ozark Mountain Ridge Runners (OMRR). It takes place on December 19, 2026, with the time to be determined, at MSU Parking Lot #22, 806 E Grand St in Springfield, Missouri.",
+  "start": "2026-12-19",
+  "end": null,
+  "timezone": "America/Chicago",
+  "time_tbd": true,
+  "venue": "MSU Parking Lot #22, 806 E Grand St Springfield MO 67807",
+  "address": "806 E Grand St, Springfield, MO 65807-1719, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Ozark Mountain Ridge Runners (OMRR)",
+    "website": "https://allevents.in/org/ozark-mountain-ridge-runners-omrr/3957092"
+  },
+  "categories": [
+    "sports"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/omrrs-run-for-the-ranch/200030664239823",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82N2M1NzJkNzJiNWM5ZDBhYjA4ZDMxYjZiZGYyYTRlNDhiYjlmZDdiZTlhZmQyMDY1NmU1NGVhMjliMTk3NGNiLXJpbWctdzEyMDAtaDExNjItZGNmOGY4ZjgtZ21pcj92PTE3ODg2NTMwMDM.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/omrrs-run-for-the-ranch/200030664239823"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "omrr-s-run-for-ranch-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/omrr-s-run-for-ranch-2026-12-19/",
+  "action_type": "details"
+}

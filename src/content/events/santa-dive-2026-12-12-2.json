@@ -1,0 +1,35 @@
+{
+  "id": "13418325-0df8-40d9-af49-32500ed42e9d",
+  "slug": "santa-dive",
+  "title": "Santa Dive",
+  "seo_title": "Santa Dive: Holiday Family Event for Kids",
+  "description": "Santa Dive is a holiday event for families and kids, with activities centered on a visit from Santa. It is designed for children ages 6 months to 12 years and their families.",
+  "start": "2026-12-12T23:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Chesterfield Family Center",
+  "address": "2511 W. Republic Road, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday",
+    "family",
+    "kids"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=9941",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=9941"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "santa-dive-2026-12-12-2",
+  "city_slug": "springfield",
+  "path": "/events/springfield/santa-dive-2026-12-12-2/",
+  "action_type": "details"
+}

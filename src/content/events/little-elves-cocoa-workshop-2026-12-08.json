@@ -2,8 +2,8 @@
   "id": "79328dec-f41a-4bad-ae1a-cb95f243b6db",
   "slug": "little-elves-cocoa-workshop",
   "title": "Little Elves Cocoa Workshop",
-  "seo_title": "Little Elves Cocoa Workshop",
-  "description": "Little Elves Cocoa Workshop is a holiday-themed session hosted by B&B Theatres Joplin 7 & B-Roll Bowling. The facts provided do not say what activities are included, who it is intended for, or what it costs.",
+  "seo_title": "Little Elves Cocoa Workshop for Kids",
+  "description": "The 2nd Annual Little Elves Cocoa Workshop is a holiday workshop where children decorate their own Christmas ornaments, enjoy a cup of cocoa from the Hot Cocoa Bar, and take a picture with Santa. It is made for little ones and their families and friends who want to share a festive holiday activity together.",
   "start": "2026-12-08T22:00:00+00:00",
   "end": "2026-12-09T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -17,7 +17,8 @@
   },
   "categories": [
     "professional-development",
-    "sports"
+    "sports",
+    "holiday"
   ],
   "price": null,
   "is_free": null,
@@ -26,7 +27,7 @@
   "source_urls": [
     "https://happeningnext.com/event/little-elves-cocoa-workshop-eid3a0eemcn1v"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "little-elves-cocoa-workshop-2026-12-08",
   "city_slug": "joplin",
   "path": "/events/joplin/little-elves-cocoa-workshop-2026-12-08/",

@@ -1,0 +1,33 @@
+{
+  "id": "a10a4680-5e02-437b-b51f-f3ffd89eb838",
+  "slug": "lancaster-station-at-schultz-dooleys",
+  "title": "Lancaster Station at Schultz & Dooley's!",
+  "seo_title": "Lancaster Station Live at Schultz & Dooley's",
+  "description": "Lancaster Station is a live show by the Lancaster Station Band at Schultz and Dooleys Pub, where you can come out for an evening of live music. The facts provided don't include details on the music style, ticket price, or reservations.",
+  "start": "2026-12-12T02:00:00+00:00",
+  "end": "2026-12-12T05:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Schultz and Dooleys Pub",
+  "address": "2210 W Chesterfield Blvd, Springfield, MO 65807-8683, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Lancaster Station Band",
+    "website": "https://allevents.in/org/lancaster-station-band/14301905"
+  },
+  "categories": [
+    "live-music"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/lancaster-station-at-schultz-and-dooleys/200031111805605",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy8zMTk2ODExZjk3YzA1NDE3NDVmZDg4NzlkMmIxODRmMWIwNjU3MzkzOWJlNWVmYTY2YWE2OGQ5MGYxOWVmY2UwLXJpbWctdzk2MC1oNDk5LWRjMDgwODA4LWdtaXI_dj0xNzk1NDgxNDA1.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/lancaster-station-at-schultz-and-dooleys/200031111805605"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "lancaster-station-at-schultz-dooley-s-2026-12-11",
+  "city_slug": "springfield",
+  "path": "/events/springfield/lancaster-station-at-schultz-dooley-s-2026-12-11/",
+  "action_type": "details"
+}

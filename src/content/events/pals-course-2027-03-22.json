@@ -1,0 +1,35 @@
+{
+  "id": "aca0cf7f-d96f-4613-bd7c-4717d41a7211",
+  "slug": "pals-course",
+  "title": "PALS Course",
+  "seo_title": "PALS Course in Springfield, MO on March 22, 2027",
+  "description": "This is a 2-day PALS Provider course where you learn pediatric advanced life support and team resuscitation skills, and you can earn your AHA certification. It takes place on March 22, 2027, Time TBD, at Cox North - Education Center - K400, Classroom #1, 1423 N Jefferson Ave in Springfield, MO. Enter on the Robberson St. side labeled Northwest Entrance.",
+  "start": "2027-03-22",
+  "end": null,
+  "timezone": "America/Chicago",
+  "time_tbd": true,
+  "venue": "Cox North - Education Center - K400, Classroom #1/Enter on Robberson St. side labeled Northwest Entrance",
+  "address": "1423 N Jefferson Ave, Springfield, MO, 65802",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "professional-development",
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/pals-course-tickets-2002304614001",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190924251%2F42710748964%2F1%2Foriginal.20260812-201309?w=400&auto=format%2Ccompress&q=75&sharp=10&s=b72e20ecf66b3a4fb4305e75ffc94081",
+  "source_urls": [
+    "https://www.eventbrite.com/e/pals-course-tickets-2002304614001"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "pals-course-2027-03-22",
+  "city_slug": "springfield",
+  "path": "/events/springfield/pals-course-2027-03-22/",
+  "action_type": "signup"
+}

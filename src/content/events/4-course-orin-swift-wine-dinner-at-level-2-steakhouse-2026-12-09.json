@@ -1,0 +1,33 @@
+{
+  "id": "e81640ca-5d1f-4ea9-8fd6-8e061cc7ed9e",
+  "slug": "4-course-orin-swift-wine-dinner-at-level-2-steakhouse",
+  "title": "4-Course Orin Swift Wine Dinner at Level 2 Steakhouse",
+  "seo_title": "4-Course Orin Swift Wine Dinner at Level 2 Steakhouse",
+  "description": "This is a four-course dinner at Level 2 Steakhouse paired with wines from Orin Swift. Guests sit down for the multi-course meal and taste the wines served alongside each course. It suits food and wine lovers looking for a guided dining experience.",
+  "start": "2026-12-10T00:30:00+00:00",
+  "end": "2026-12-10T03:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Level 2 Steakhouse",
+  "address": "200 East Main Street Branson, Missouri, 65616 United States",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.experience-branson.com/calendar/4-course-orin-swift-wine-dinner-at-level-2-steakhouse",
+  "image_url": null,
+  "source_urls": [
+    "https://www.experience-branson.com/calendar/4-course-orin-swift-wine-dinner-at-level-2-steakhouse"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "4-course-orin-swift-wine-dinner-at-level-2-steakhouse-2026-12-09",
+  "city_slug": "branson",
+  "path": "/events/branson/4-course-orin-swift-wine-dinner-at-level-2-steakhouse-2026-12-09/",
+  "action_type": "details"
+}

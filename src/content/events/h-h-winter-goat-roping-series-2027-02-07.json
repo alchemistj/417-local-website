@@ -1,0 +1,34 @@
+{
+  "id": "edeb441b-e735-44be-a60d-3973c00e1d0e",
+  "slug": "h-h-winter-goat-roping-series",
+  "title": "H/H Winter Goat Roping Series",
+  "seo_title": "H/H Winter Goat Roping Series for Kids",
+  "description": "The H/H Winter Goat Roping Series is a roping series for young ropers, with events running from October through March. Kids-only roping makes it a fun winter activity for children who want to take part in the sport.",
+  "start": "2027-02-07T07:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Rafter S Arena",
+  "address": "30695 N Hwy 5, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "sports",
+    "kids"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/hh-winter-goat-roping-series3",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/hh-winter-goat-roping-series3"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "h-h-winter-goat-roping-series-2027-02-07",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/h-h-winter-goat-roping-series-2027-02-07/",
+  "action_type": "details"
+}

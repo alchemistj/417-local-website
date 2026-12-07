@@ -2,8 +2,8 @@
   "id": "13c2983c-492a-4eff-862a-cc559f2977a1",
   "slug": "noon-years-eve",
   "title": "Noon Year's Eve",
-  "seo_title": "Noon Year's Eve Family Party and Balloon Drop",
-  "description": "Noon Year's Eve is a family New Year's celebration with a dance party that starts at 10 AM and a balloon drop of over 4,000 balloons at 12 Noon. You can also explore the Center, including the new Fire Station 3.14, created in partnership with the Springfield Fire Department. It is meant for the whole family, and it is included with admission and free for Discovery Center Members.",
+  "seo_title": "Noon Year's Eve Family Dance Party & Balloon Drop",
+  "description": "Noon Year's Eve is a family-friendly New Year celebration with a dance party and a balloon drop of over 4,000 balloons at noon. Visitors can also explore the Center, including the new Fire Station 3.14, created in partnership with the Springfield Fire Department. It is included with admission and free for Discovery Center Members, and it is aimed at the whole family.",
   "start": "2026-12-31T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -17,17 +17,16 @@
   },
   "categories": [
     "arts-and-theater",
-    "family",
-    "holiday"
+    "family"
   ],
-  "price": "Included with admission",
+  "price": null,
   "is_free": null,
   "registration_url": "https://www.discoverycenter.org/event/noon",
   "image_url": null,
   "source_urls": [
     "https://www.discoverycenter.org/event/noon"
   ],
-  "updated_at": "2026-12-06T10:29:34.059Z",
+  "updated_at": "2026-12-07T10:37:45.669Z",
   "public_slug": "noon-year-s-eve-2026-12-31",
   "city_slug": "springfield",
   "path": "/events/springfield/noon-year-s-eve-2026-12-31/",

@@ -1,0 +1,34 @@
+{
+  "id": "dded3f10-f3a1-4c0e-bfbf-aa134d240366",
+  "slug": "next-to-normal-a-reunion-benefit",
+  "title": "Next to Normal: A Reunion Benefit",
+  "seo_title": "Next to Normal: A Reunion Benefit",
+  "description": "Next to Normal: A Reunion Benefit is a themed theatrical benefit presented by High Tide Theatrical, with events running from December 9 through December 12. Details beyond the title and organizer have not been provided, so check with High Tide Theatrical for specifics on the program.",
+  "start": "2026-12-10T01:00:00+00:00",
+  "end": "2026-12-13T01:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "High Tide Theatrical",
+  "address": "215 W Olive St, Springfield, MO 65806-1301, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "High Tide Theatrical",
+    "website": "https://allevents.in/org/high-tide-theatrical/22105906"
+  },
+  "categories": [
+    "arts-and-theater",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/next-to-normal-a-reunion-benefit/200030994707205",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvODg2MWM4YzRkN2QyOTYxMzNiZDZjMTRkMDc1ZGZiMWZkZTAxZThkNmVmZjkyZjFiOTE5YzdlMjI4NTAwZmUxMS1yaW1nLXcxMjAwLWg2NzUtZGM5ODg4YTgtZ21pcj92PTE3OTQwNzQ1ODE.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/next-to-normal-a-reunion-benefit/200030994707205"
+  ],
+  "updated_at": "2026-12-07T10:37:45.669Z",
+  "public_slug": "next-to-normal-reunion-benefit-2026-12-09",
+  "city_slug": "springfield",
+  "path": "/events/springfield/next-to-normal-reunion-benefit-2026-12-09/",
+  "action_type": "details"
+}
