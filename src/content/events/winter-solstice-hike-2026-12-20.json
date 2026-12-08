@@ -1,0 +1,33 @@
+{
+  "id": "6ffe4c21-6c1a-44ed-b9dc-af722fe3aca0",
+  "slug": "winter-solstice-hike",
+  "title": "Winter Solstice Hike",
+  "seo_title": "Winter Solstice Hike at Wildcat Glades",
+  "description": "This is a guided-style outdoor hike held to mark the winter solstice, where you walk the trails at Wildcat Glades. It is an outdoors event hosted by Wildcat Glades.",
+  "start": "2026-12-20T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Wildcat Glades",
+  "address": "280 Riviera Dr, Joplin, MO 64804-5637, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Wildcat Glades",
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/winter-solstice-hike-eid3a0ee8iwqb",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9mMTEyNDdjYWZlYzQ1YjJiNzkzYTEyZDgzMGQ5ZGI4N2FiZDNjOWY3ZGM4ZDUxYjM3Nzg3ZmZhOThiMzU4YTdkLXJpbWctdzUwMC1oNTAwLWRjZjhmOGY4LWdtaXI_dj0xNzk2MjEzMjc4.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/winter-solstice-hike-eid3a0ee8iwqb"
+  ],
+  "updated_at": "2026-12-08T10:35:20.877Z",
+  "public_slug": "winter-solstice-hike-2026-12-20",
+  "city_slug": "joplin",
+  "path": "/events/joplin/winter-solstice-hike-2026-12-20/",
+  "action_type": "details"
+}

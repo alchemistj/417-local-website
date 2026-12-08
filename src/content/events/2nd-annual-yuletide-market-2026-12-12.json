@@ -2,8 +2,8 @@
   "id": "16495053-785c-4ada-83a7-be62fc3ddad2",
   "slug": "2nd-annual-yuletide-market",
   "title": "2nd Annual Yuletide Market",
-  "seo_title": "2nd Annual Yuletide Market",
-  "description": "The 2nd Annual Yuletide Market is a community holiday festival that brings together arts, food and drink, and live music. It is organized by Mandalors Dreams and is set up as a family-friendly outing.",
+  "seo_title": "2nd Annual Yuletide Market at Mandalors Dreams",
+  "description": "This holiday market lets you shop one-of-a-kind gifts, handcrafted items, and tabletop and hobby favorites from local vendors and artisans. Hot apple cider is available while you browse, and family-friendly activities run throughout the event. It's welcoming to all ages, and admission is free.",
   "start": "2026-12-12T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -17,12 +17,7 @@
     "website": null
   },
   "categories": [
-    "festivals",
-    "community",
-    "arts-and-theater",
-    "live-music",
-    "family",
-    "food-and-drink"
+    "holiday"
   ],
   "price": null,
   "is_free": null,
@@ -31,7 +26,7 @@
   "source_urls": [
     "https://happeningnext.com/event/2nd-annual-yuletide-market-eid3a0ebh3qft"
   ],
-  "updated_at": "2026-12-07T10:37:45.669Z",
+  "updated_at": "2026-12-08T10:35:20.877Z",
   "public_slug": "2nd-annual-yuletide-market-2026-12-12",
   "city_slug": "joplin",
   "path": "/events/joplin/2nd-annual-yuletide-market-2026-12-12/",

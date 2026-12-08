@@ -1,0 +1,35 @@
+{
+  "id": "f2763527-5135-4dda-a2a1-1dfa3f726e3d",
+  "slug": "vegan-dinner-club",
+  "title": "Vegan Dinner Club",
+  "seo_title": "Vegan Dinner Club and Planning Pod: Compassion Crew",
+  "description": "Compassion Crew is a vegan dinner club and planning pod where you share a meal, meet fellow animal advocates, and work together on ways to grow veganism and animal rights in Springfield. It is aimed at people who care about animals in factory farms and slaughterhouses and want community, good food, and meaningful action. Vegan pancakes and dinners are half off on Thursdays, and the event is brought to you by Project Animal Freedom.",
+  "start": "2026-12-18T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Van Gogh's Eeterie",
+  "address": "334 East Commercial St, Springfield, MO, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Veg Club of the Ozarks",
+    "website": "https://www.meetup.com/vegetarian-vegan-club-of-the-ozarks"
+  },
+  "categories": [
+    "networking",
+    "entrepreneurship",
+    "professional-development"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.meetup.com/vegetarian-vegan-club-of-the-ozarks/events/317725671",
+  "image_url": "/images/fallbacks/redesign/group-cover-4-square.webp",
+  "source_urls": [
+    "https://www.meetup.com/vegetarian-vegan-club-of-the-ozarks/events/317725671"
+  ],
+  "updated_at": "2026-12-08T10:35:20.877Z",
+  "public_slug": "vegan-dinner-club-2026-12-17",
+  "city_slug": "springfield",
+  "path": "/events/springfield/vegan-dinner-club-2026-12-17/",
+  "action_type": "details"
+}

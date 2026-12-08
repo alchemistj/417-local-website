@@ -1,0 +1,34 @@
+{
+  "id": "5b3b55b9-6a3d-4e64-8e81-c8ba9b188de2",
+  "slug": "holiday-party",
+  "title": "Holiday Party",
+  "seo_title": "Open SGF Yearly Holiday Party",
+  "description": "This is Open SGF's yearly holiday party, where you can play group games, share holiday snacks potluck-style, and compete for prizes. Bring your Switch and some group games for everyone to join, plus a favorite holiday snack to add to the table, and check Discord for the potluck signup. Prizes go to the ugliest sweater, the best potluck item, and the game tournament winner.",
+  "start": "2026-12-16T00:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "efactory",
+  "address": "405 N Jefferson Ave, Springfield, MO, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Open SGF",
+    "website": "https://www.meetup.com/open-sgf"
+  },
+  "categories": [
+    "sports",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.meetup.com/open-sgf/events/317682130",
+  "image_url": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "source_urls": [
+    "https://www.meetup.com/open-sgf/events/317682130"
+  ],
+  "updated_at": "2026-12-08T10:35:20.877Z",
+  "public_slug": "holiday-party-2026-12-15",
+  "city_slug": "springfield",
+  "path": "/events/springfield/holiday-party-2026-12-15/",
+  "action_type": "register"
+}

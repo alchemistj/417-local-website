@@ -1,0 +1,38 @@
+{
+  "id": "efb6baf8-fd2f-4f40-bc0b-e419bc8a6cc9",
+  "slug": "pajamas-with-santa",
+  "title": "Pajamas with Santa",
+  "seo_title": "Pajamas with Santa from Joplin High School Bands",
+  "description": "Pajamas with Santa is a holiday community event hosted by Joplin High School Bands, with a family-friendly mix of festival activities, live music, and food and drink. Guests can come in their pajamas to enjoy the seasonal celebration and the arts and theater touches on offer.",
+  "start": "2026-12-11T23:30:00+00:00",
+  "end": "2026-12-12T01:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Joplin High School",
+  "address": "2104 Indiana Ave,Joplin, Missouri, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin High School Bands",
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/pajamas-with-santa-eid3a0ed7q6mg",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy85NjdhM2IxMmIxMjhiNDg1NmU4OWVmMTdiNjRkZTUyYzEyOWQ3NGMxZmY0MmY0MzI4MWQyZWVmZTczYWQzNWExLXJpbWctdzc0Mi1oOTYwLWRjYzhlOGY4LWdtaXI_dj0xNzk1NzQxODQ0.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/pajamas-with-santa-eid3a0ed7q6mg"
+  ],
+  "updated_at": "2026-12-08T10:35:20.877Z",
+  "public_slug": "pajamas-with-santa-2026-12-11",
+  "city_slug": "joplin",
+  "path": "/events/joplin/pajamas-with-santa-2026-12-11/",
+  "action_type": "details"
+}

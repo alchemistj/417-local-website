@@ -16,8 +16,8 @@
     "website": null
   },
   "categories": [
-    "festivals",
-    "community"
+    "community",
+    "festivals"
   ],
   "price": null,
   "is_free": null,
@@ -26,7 +26,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/market-steer-weigh-in22"
   ],
-  "updated_at": "2026-12-07T10:37:45.669Z",
+  "updated_at": "2026-12-08T10:35:20.877Z",
   "public_slug": "market-steer-weigh-in-2027-02-13",
   "city_slug": "lebanon",
   "path": "/events/lebanon/market-steer-weigh-in-2027-02-13/",

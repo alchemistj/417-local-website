@@ -1,0 +1,33 @@
+{
+  "id": "f40ff992-f926-436e-bff0-4448f5c68ca4",
+  "slug": "acc-rec-art-c-painting",
+  "title": "Acc Rec Art-C Painting",
+  "seo_title": "Accessible Recreation Art-C Painting Class",
+  "description": "This is a painting class where participants follow simple step-by-step instructions to create their own artwork. It is for individuals ages 16 and older with a disability. Participants should be able to follow the instructions independently or with help from support staff or a guardian.",
+  "start": "2026-12-22T21:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Northview Center",
+  "address": "305 E Talmage, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.parkboard.org/Calendar.aspx?EID=10032",
+  "image_url": null,
+  "source_urls": [
+    "https://www.parkboard.org/Calendar.aspx?EID=10032"
+  ],
+  "updated_at": "2026-12-08T10:35:20.877Z",
+  "public_slug": "acc-rec-art-c-painting-2026-12-22",
+  "city_slug": "springfield",
+  "path": "/events/springfield/acc-rec-art-c-painting-2026-12-22/",
+  "action_type": "details"
+}
