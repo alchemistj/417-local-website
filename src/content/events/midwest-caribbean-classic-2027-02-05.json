@@ -2,8 +2,8 @@
   "id": "b39efd20-eff7-4a33-8235-2965915ea340",
   "slug": "midwest-caribbean-classic",
   "title": "Midwest Caribbean Classic",
-  "seo_title": "Midwest Caribbean Classic Weekend Festival",
-  "description": "The Midwest Caribbean Classic is a three-day, pirate-and-mermaid-themed event with high-flying performances and treasure-worthy routines, hosted by Helix.Gymnastics. It is listed as a festival with community, arts and theater, live music, family, and food and drink elements. More details are still to come from the organizer.",
+  "seo_title": "Midwest Caribbean Classic: Pirate-Themed Weekend",
+  "description": "The Midwest Caribbean Classic is a three-day, pirate- and mermaid-themed event with high-flying fun, sparkling performances, and treasure-worthy routines. It is hosted by Helix.Gymnastics and covers live music, arts and theater, and community activities. More details are still to come.",
   "start": "2027-02-05T16:00:00+00:00",
   "end": "2027-02-08T05:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,12 +16,9 @@
     "website": null
   },
   "categories": [
-    "festivals",
-    "community",
-    "arts-and-theater",
     "live-music",
-    "family",
-    "food-and-drink"
+    "arts-and-theater",
+    "community"
   ],
   "price": null,
   "is_free": null,
@@ -30,7 +27,7 @@
   "source_urls": [
     "https://happeningnext.com/event/midwest-caribbean-classic-eid3a0dwats4e"
   ],
-  "updated_at": "2026-12-08T10:35:20.877Z",
+  "updated_at": "2026-12-09T10:31:43.675Z",
   "public_slug": "midwest-caribbean-classic-2027-02-05",
   "city_slug": "joplin",
   "path": "/events/joplin/midwest-caribbean-classic-2027-02-05/",

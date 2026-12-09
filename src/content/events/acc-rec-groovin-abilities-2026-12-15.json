@@ -2,8 +2,8 @@
   "id": "031bce65-0ec5-4c64-a45a-6b5903702675",
   "slug": "acc-rec-groovin-abilities",
   "title": "Acc Rec Groovin' Abilities",
-  "seo_title": "Acc Rec Groovin' Abilities for Adults With Disabilities",
-  "description": "Acc Rec Groovin' Abilities is a community class where participants take part in group activities. It is for people ages 16 and older with a disability, and caregivers, staff, or guardians are welcome to attend with the individual.",
+  "seo_title": "Acc Rec Groovin' Abilities",
+  "description": "Acc Rec Groovin' Abilities is a community program in Springfield for people with disabilities. It is for ages 16 and older with a disability, and caregivers, staff, or guardians are welcome to attend with the individual they support.",
   "start": "2026-12-15T21:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -16,8 +16,7 @@
     "website": null
   },
   "categories": [
-    "community",
-    "classes-and-workshops"
+    "community"
   ],
   "price": null,
   "is_free": null,
@@ -26,7 +25,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9846"
   ],
-  "updated_at": "2026-12-08T10:35:20.877Z",
+  "updated_at": "2026-12-09T10:31:43.675Z",
   "public_slug": "acc-rec-groovin-abilities-2026-12-15",
   "city_slug": "springfield",
   "path": "/events/springfield/acc-rec-groovin-abilities-2026-12-15/",

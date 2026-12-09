@@ -1,0 +1,33 @@
+{
+  "id": "67c85d45-5b01-48de-aacb-db6e9ef292cc",
+  "slug": "christmas-caroling",
+  "title": "Christmas Caroling",
+  "seo_title": "Christmas Caroling in Historical Costumes",
+  "description": "This is a Christmas caroling outing downtown where participants sing holiday songs while wearing historical costumes. Anyone who would like to take part is welcome to join in.",
+  "start": "2026-12-11T23:00:00+00:00",
+  "end": "2026-12-12T01:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "101 West Commercial Lebanon Missouri",
+  "address": "101 W Commercial St, Lebanon, MO 65536-3143, United States, Lebanon, MO",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/lebanon/christmas-caroling/200031252349215",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy80N2I0ODBkZTVlMmU4MTlkYzI0NTc2YTFhMWEzMGY5Yjg4YmYyMDdmZTE0MzQ1OTg2ZWE1YzE1YzAxMTdkZWY3LXJpbWctdzEyMDAtaDkwMC1kYzk4OTg5OC1nbWlyP3Y9MTc5NjgwOTg3NQ.avif",
+  "source_urls": [
+    "https://allevents.in/lebanon/christmas-caroling/200031252349215"
+  ],
+  "updated_at": "2026-12-09T10:31:43.675Z",
+  "public_slug": "christmas-caroling-2026-12-11",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/christmas-caroling-2026-12-11/",
+  "action_type": "details"
+}

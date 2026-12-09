@@ -16,8 +16,8 @@
     "website": null
   },
   "categories": [
-    "arts-and-theater",
-    "family"
+    "family",
+    "arts-and-theater"
   ],
   "price": null,
   "is_free": null,
@@ -27,7 +27,7 @@
     "https://www.visitjoplinmo.com/events/the-bindlestiff-family-cirkus",
     "https://happeningnext.com/event/the-bindlestiff-family-cirkus-eid3a0e5fm958"
   ],
-  "updated_at": "2026-12-08T10:35:20.877Z",
+  "updated_at": "2026-12-09T10:31:43.675Z",
   "public_slug": "bindlestiff-family-cirkus-2027-02-06",
   "city_slug": "joplin",
   "path": "/events/joplin/bindlestiff-family-cirkus-2027-02-06/",

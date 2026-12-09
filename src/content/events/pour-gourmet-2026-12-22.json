@@ -1,0 +1,33 @@
+{
+  "id": "030755d2-eeda-49a9-a4a6-0bbf24ff8890",
+  "slug": "pour-gourmet-tour",
+  "title": "Pour & Gourmet Tour",
+  "seo_title": "Pour & Gourmet Tour at Big Cedar Lodge",
+  "description": "The Pour & Gourmet Tour is a progressive tasting experience that moves through five iconic locations at Big Cedar Lodge, with food and drink to sample along the way. It is a guided culinary journey for anyone who enjoys tasting their way through a resort.",
+  "start": "2026-12-22T22:30:00+00:00",
+  "end": "2026-12-23T01:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Worman House",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/pour-gourmet-tour",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2026/02/Web-PNG-2026_BCL_Events_Dining_PourAndGourmet-41.png",
+  "source_urls": [
+    "https://bigcedar.com/activity/pour-gourmet-tour"
+  ],
+  "updated_at": "2026-12-09T10:31:43.675Z",
+  "public_slug": "pour-gourmet-2026-12-22",
+  "city_slug": "branson",
+  "path": "/events/branson/pour-gourmet-2026-12-22/",
+  "action_type": "details"
+}

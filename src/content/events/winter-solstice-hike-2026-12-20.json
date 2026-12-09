@@ -3,7 +3,7 @@
   "slug": "winter-solstice-hike",
   "title": "Winter Solstice Hike",
   "seo_title": "Winter Solstice Hike at Wildcat Glades",
-  "description": "This is a guided-style outdoor hike held to mark the winter solstice, where you walk the trails at Wildcat Glades. It is an outdoors event hosted by Wildcat Glades.",
+  "description": "This is a four-mile guided-style trail hike to mark the winter solstice, the shortest day and longest night of the year. Participants meet at the Wildcat Education Cottage to begin. Registration is required, and the first 20 people to register receive a special Wildcat Solstice Hike beanie.",
   "start": "2026-12-20T20:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,9 +25,9 @@
   "source_urls": [
     "https://happeningnext.com/event/winter-solstice-hike-eid3a0ee8iwqb"
   ],
-  "updated_at": "2026-12-08T10:35:20.877Z",
+  "updated_at": "2026-12-09T10:31:43.675Z",
   "public_slug": "winter-solstice-hike-2026-12-20",
   "city_slug": "joplin",
   "path": "/events/joplin/winter-solstice-hike-2026-12-20/",
-  "action_type": "details"
+  "action_type": "register"
 }

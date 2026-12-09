@@ -1,0 +1,38 @@
+{
+  "id": "b8bc2ac7-aa8c-4580-a56c-bb41d4d86668",
+  "slug": "paris-week",
+  "title": "Paris Week",
+  "seo_title": "Paris Week at Joplin Empire Market",
+  "description": "Paris Week is a festival at Joplin Empire Market with a French-inspired theme. The listing places it across community, arts and theater, live music, and food and drink, so visitors can expect a mix of those activities. It is listed as a family-friendly event.",
+  "start": "2027-02-13T16:00:00+00:00",
+  "end": "2027-02-13T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Joplin Empire Market",
+  "address": "998 E 3rd St, Joplin, MO 64801, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin Empire Market",
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/paris-week-eid3a0efaoo8i",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wY2E4MTAxNTYxN2JiZTkxM2EwMWMwYTg0NzVlYWEzNTcxYTI0ZGUyMTlkZDYzMjk0ZWViZTk5NzZkYjEwNmIwLXJpbWctdzEyMDAtaDY3NS1kY2Y4YzgzOC1nbWlyP3Y9MTc5NjY4MjE0Ng.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/paris-week-eid3a0efaoo8i"
+  ],
+  "updated_at": "2026-12-09T10:31:43.675Z",
+  "public_slug": "paris-week-2027-02-13",
+  "city_slug": "joplin",
+  "path": "/events/joplin/paris-week-2027-02-13/",
+  "action_type": "details"
+}

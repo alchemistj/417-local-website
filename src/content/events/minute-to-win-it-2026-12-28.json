@@ -3,7 +3,7 @@
   "slug": "minute-to-win-it",
   "title": "Minute to Win it",
   "seo_title": "Minute to Win It Game Night at Fun Mountain",
-  "description": "Minute to Win It is an hour of silly and challenging games where you try to complete each challenge within a minute. Winning teams will be awarded prizes. It is listed under sports and family activities.",
+  "description": "Minute to Win It is an hour of silly and challenging games where you try to complete each challenge in just one minute. Teams compete against each other, and winning teams are awarded prizes.",
   "start": "2026-12-29T02:00:00+00:00",
   "end": "2026-12-29T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,8 +16,7 @@
     "website": null
   },
   "categories": [
-    "sports",
-    "family"
+    "sports"
   ],
   "price": null,
   "is_free": null,
@@ -26,7 +25,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/minute-to-win-it"
   ],
-  "updated_at": "2026-12-08T10:35:20.877Z",
+  "updated_at": "2026-12-09T10:31:43.675Z",
   "public_slug": "minute-to-win-it-2026-12-28",
   "city_slug": "branson",
   "path": "/events/branson/minute-to-win-it-2026-12-28/",
