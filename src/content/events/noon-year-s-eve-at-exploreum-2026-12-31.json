@@ -1,0 +1,35 @@
+{
+  "id": "049a128e-f902-4faa-9340-a067ff1a4361",
+  "slug": "noon-years-eve-at-the-exploreum",
+  "title": "Noon Year's Eve at the Exploreum",
+  "seo_title": "Noon Year's Eve at the Exploreum",
+  "description": "Noon Year's Eve at the Exploreum is a daytime New Year's celebration hosted by Schroeder Family Exploreum, with live music and community activities. It is a way to ring in the new year at midday instead of at midnight.",
+  "start": "2026-12-31T16:30:00+00:00",
+  "end": "2026-12-31T18:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "300 Main St., Joplin, MO, United States, Missouri 64801",
+  "address": "304 N Main St Rd, Joplin, MO 64801-2172, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Schroeder Family Exploreum",
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "arts-and-theater",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/noon-years-eve-at-the-exploreum-eid3a0efd2bw4",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy82MzkwODdjYjBkY2VjZmRlZjhhMDM0NGYzNzA3YWFhMTM3YzkwM2Q4NDg2NDMyMTUyNzhmNjdjMGI4MDgyMDJjLXJpbWctdzg1MS1oMzE1LWRjZjhmOGY4LWdtaXI_dj0xNzk2NzI3MjYw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/noon-years-eve-at-the-exploreum-eid3a0efd2bw4"
+  ],
+  "updated_at": "2026-12-10T10:32:59.696Z",
+  "public_slug": "noon-year-s-eve-at-exploreum-2026-12-31",
+  "city_slug": "joplin",
+  "path": "/events/joplin/noon-year-s-eve-at-exploreum-2026-12-31/",
+  "action_type": "details"
+}

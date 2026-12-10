@@ -1,0 +1,35 @@
+{
+  "id": "ff09095f-a859-4bc2-bca9-c11f77164eda",
+  "slug": "a-very-grinchy-christmas-at-the-discovery-center",
+  "title": "A Very Grinchy Christmas at the Discovery Center",
+  "seo_title": "A Very Grinchy Christmas at the Discovery Center",
+  "description": "Visit Santa and the Grinch at this holiday event, which runs on Saturdays Dec. 5, 12 and 19, and take a family holiday photo before exploring the museum. On Dec. 5, you can also meet Sassy the Christmas pony. It's a good fit for families, and holiday activities are included with museum admission.",
+  "start": "2026-12-12T16:00:00+00:00",
+  "end": "2026-12-12T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Discovery Center of Springfield",
+  "address": "438 E St. Louis St.",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Discovery Center of Springfield",
+    "website": "https://www.discoverycenter.org/"
+  },
+  "categories": [
+    "arts-and-theater",
+    "holiday",
+    "family"
+  ],
+  "price": "Holiday activities included with museum admission",
+  "is_free": null,
+  "registration_url": "https://www.discoverycenter.org/event/a-very-grinchy-christmas-at-the-discovery-center-2",
+  "image_url": null,
+  "source_urls": [
+    "https://www.discoverycenter.org/event/a-very-grinchy-christmas-at-the-discovery-center-2"
+  ],
+  "updated_at": "2026-12-10T10:32:59.696Z",
+  "public_slug": "very-grinchy-christmas-at-discovery-center-2026-12-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/very-grinchy-christmas-at-discovery-center-2026-12-12/",
+  "action_type": "details"
+}

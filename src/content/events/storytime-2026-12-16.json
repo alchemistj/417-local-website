@@ -1,0 +1,33 @@
+{
+  "id": "2008b608-6b91-4286-95a9-cfe18aba2786",
+  "slug": "storytime",
+  "title": "Storytime",
+  "seo_title": "Storytime for Ages 2-6 with Songs, Books and Crafts",
+  "description": "Storytime is a kids' program where children sing songs, listen to a few books, make a craft and have a snack. It is typically geared toward 2-6 year olds. Wednesday and Thursday sessions cover the same material, and each week has a different theme.",
+  "start": "2026-12-16T16:00:00+00:00",
+  "end": "2026-12-16T17:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Lebanon-Laclede County Library",
+  "address": "915 South Jefferson Ave, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "kids"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223223",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223223"
+  ],
+  "updated_at": "2026-12-10T10:32:59.696Z",
+  "public_slug": "storytime-2026-12-16",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/storytime-2026-12-16/",
+  "action_type": "details"
+}

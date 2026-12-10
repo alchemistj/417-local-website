@@ -3,7 +3,7 @@
   "slug": "christmas-eve-brunch",
   "title": "Christmas Eve Brunch",
   "seo_title": "Christmas Eve Brunch at Vineyard Market",
-  "description": "A Christmas Eve brunch where you can enjoy holiday food, specials, and good company without dishes to wash, whether you're starting a full day of festivities or just want one less meal to plan. The market is open only Christmas Eve morning and is then closed for the rest of the holiday and all of Christmas Day. Reservations are advised; you can reserve by calling (417) 882-0399 or online.",
+  "description": "This is a Christmas Eve brunch where you can enjoy holiday-themed food and special menu items prepared by the kitchen, with no dishes to wash afterward. It is a chance to share a meal with good company before the holiday festivities begin. Reservations are recommended; call (417) 882-0399 or reserve online. The market will be closed for the rest of the holiday and all of Christmas Day.",
   "start": "2026-12-24T16:30:00+00:00",
   "end": "2026-12-24T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,8 +16,8 @@
     "website": "https://thevineyardmarket.com/"
   },
   "categories": [
-    "holiday",
-    "food-and-drink"
+    "food-and-drink",
+    "holiday"
   ],
   "price": null,
   "is_free": null,
@@ -26,7 +26,7 @@
   "source_urls": [
     "https://thevineyardmarket.com/events/christmas-eve-brunch-december-2026"
   ],
-  "updated_at": "2026-12-09T10:31:43.675Z",
+  "updated_at": "2026-12-10T10:32:59.696Z",
   "public_slug": "christmas-eve-brunch-2026-12-24",
   "city_slug": "ozark",
   "path": "/events/ozark/christmas-eve-brunch-2026-12-24/",

@@ -1,0 +1,35 @@
+{
+  "id": "94bcb254-9021-49d0-880e-ad49556f7bea",
+  "slug": "first-responders-day",
+  "title": "First Responders Day",
+  "seo_title": "First Responders Day at Shoe Sensation of Bolivar",
+  "description": "First Responders Day is a community event hosted by Shoe Sensation of Bolivar that honors local first responders. It is listed as a family-friendly festival-style gathering, so families are welcome to take part. No other details about activities or pricing are available.",
+  "start": "2026-12-12T15:00:00+00:00",
+  "end": "2026-12-13T02:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "2520S Springfield Ave, Bolivar, MO",
+  "address": "2520 S Springfield Ave, Bolivar, MO 65613-4501, United States, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "Shoe Sensation of Bolivar",
+    "website": null
+  },
+  "categories": [
+    "community",
+    "family",
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/first-responders-day-eid3a0efjqgrc",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8xZGU3NTM2NDZiNTZmZWQ4N2MyZTRiMzRmYTc5YmRiYzQ3ZjE3ZDMwNzljNTcwY2ZmNTdiZWFlZjVjMDZiMTcwLXJpbWctdzEyMDAtaDEyMDAtZGMxODI4NDgtZ21pcj92PTE3OTY4MTE5NTA.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/first-responders-day-eid3a0efjqgrc"
+  ],
+  "updated_at": "2026-12-10T10:32:59.696Z",
+  "public_slug": "first-responders-day-2026-12-12",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/first-responders-day-2026-12-12/",
+  "action_type": "details"
+}

@@ -16,9 +16,9 @@
     "website": null
   },
   "categories": [
+    "holiday",
     "family",
-    "kids",
-    "holiday"
+    "kids"
   ],
   "price": null,
   "is_free": null,
@@ -27,7 +27,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9941"
   ],
-  "updated_at": "2026-12-09T10:31:43.675Z",
+  "updated_at": "2026-12-10T10:32:59.696Z",
   "public_slug": "santa-dive-2026-12-12-2",
   "city_slug": "springfield",
   "path": "/events/springfield/santa-dive-2026-12-12-2/",

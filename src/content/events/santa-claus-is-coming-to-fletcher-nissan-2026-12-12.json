@@ -2,8 +2,8 @@
   "id": "caf240c8-3daf-4781-a97f-d2f11d2e3530",
   "slug": "santa-claus-is-coming-to-fletcher-nissan",
   "title": "🎅 Santa Claus is Coming to Fletcher Nissan! 🎄",
-  "seo_title": "Santa Claus Visit at Fletcher Nissan",
-  "description": "Santa Claus is stopping by Fletcher Nissan for a holiday community event hosted by Frank Fletcher Nissan. The listing places it among festival, family, live music, and food and drink events, with arts and theater touches as well. It suits families looking for a seasonal outing.",
+  "seo_title": "Santa Claus Visit at Fletcher Nissan: Free Photos",
+  "description": "Santa makes a special stop for an afternoon of Christmas cheer, where you can visit with Saint Nick, share your Christmas wish list, and enjoy snacks and cookies. Complimentary pictures with Santa are included. It's meant for the whole family, so bring the kids along.",
   "start": "2026-12-12T17:00:00+00:00",
   "end": "2026-12-12T20:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,12 +16,7 @@
     "website": null
   },
   "categories": [
-    "festivals",
-    "community",
-    "arts-and-theater",
-    "live-music",
-    "family",
-    "food-and-drink"
+    "holiday"
   ],
   "price": null,
   "is_free": null,
@@ -30,7 +25,7 @@
   "source_urls": [
     "https://happeningnext.com/event/santa-claus-is-coming-to-fletcher-nissan-eid3a0eeeiv8k"
   ],
-  "updated_at": "2026-12-09T10:31:43.675Z",
+  "updated_at": "2026-12-10T10:32:59.696Z",
   "public_slug": "santa-claus-is-coming-to-fletcher-nissan-2026-12-12",
   "city_slug": "joplin",
   "path": "/events/joplin/santa-claus-is-coming-to-fletcher-nissan-2026-12-12/",

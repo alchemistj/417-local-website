@@ -12,7 +12,7 @@
   "city": "Joplin",
   "state": "MO",
   "organizer": {
-    "name": null,
+    "name": "Joplin Disco",
     "website": null
   },
   "categories": [
@@ -22,11 +22,12 @@
   "price": null,
   "is_free": null,
   "registration_url": "https://www.eventbrite.com/e/joplin-disco-tickets-2005734877010",
-  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199030382%2F3022758738591%2F1%2Foriginal.20261202-004911?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1880%2C940&s=2d14ce00e3048d22d9f0da37d4f607af",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199030382%2F3022758738591%2F1%2Foriginal.20261202-004911?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1880%2C940&s=204479e7cbf1be97374572a31ebb6a38",
   "source_urls": [
-    "https://www.eventbrite.com/e/joplin-disco-tickets-2005734877010"
+    "https://www.eventbrite.com/e/joplin-disco-tickets-2005734877010",
+    "https://happeningnext.com/event/joplin-disco-eid1ef0la4l7t6a"
   ],
-  "updated_at": "2026-12-09T10:31:43.675Z",
+  "updated_at": "2026-12-10T10:32:59.696Z",
   "public_slug": "joplin-disco-2026-12-12",
   "city_slug": "joplin",
   "path": "/events/joplin/joplin-disco-2026-12-12/",
