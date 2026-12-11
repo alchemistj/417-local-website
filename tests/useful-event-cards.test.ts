@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { listCardAction, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../src/lib/eventListCard";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
+import { eventHookText } from "../src/lib/eventPage";
 
 function ev(partial: Partial<EventData> & Pick<EventData, "id" | "title">): EventData {
   return eventSchema.parse({
@@ -143,5 +144,22 @@ describe("useful event list cards", () => {
     expect(list).toContain("eventHookText");
     expect(list).toContain("event-place");
     expect(list).toContain("listScanLine");
+  });
+});
+
+describe("eventHookText cut-off hooks", () => {
+  const base = { title: "Santa Dive" } as never as Parameters<typeof eventHookText>[0];
+  it("ends a hook cut mid-phrase on its last whole sentence", () => {
+    const hook =
+      "Swim with Santa and get underwater photos, plus a craft kit and free pool pass. $20 for members, $30 non-members; ages 6 mos.–12 yrs; register by";
+    expect(eventHookText({ ...base, hook })).toBe(
+      "Swim with Santa and get underwater photos, plus a craft kit and free pool pass.",
+    );
+  });
+  it("hides a cut-off hook with no whole sentence", () => {
+    expect(eventHookText({ ...base, hook: "Swim with Santa and get photos; register by" })).toBe("");
+  });
+  it("keeps a finished hook", () => {
+    expect(eventHookText({ ...base, hook: "Dance to hip hop until 1:30 AM." })).toBe("Dance to hip hop until 1:30 AM.");
   });
 });
