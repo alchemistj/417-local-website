@@ -37,7 +37,7 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
     </div>
   )}
   {!current && fallback.length > 0 && (
-    <EventList events={fallback} headings={false} onDate={fridayDate} idPrefix="friday" />
+    <EventList events={fallback} headings={false} onDate={fridayDate} idPrefix="friday" pageCity="springfield" />
   )}
   {current && (<>
   <div class="btn-row share-row">

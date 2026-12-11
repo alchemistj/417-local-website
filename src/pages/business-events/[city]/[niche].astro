@@ -49,6 +49,7 @@ const subnav = city.niches.map((item) => ({
       showAudience
       events={page.events}
       idPrefix={page.niche}
+      pageCity={city.citySlug}
       emptyMessage={page.groups.length > 0
         ? "No events in this topic are listed right now. The groups below meet on a regular schedule."
         : "No events in this topic are listed right now. Check back soon."}

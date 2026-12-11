@@ -46,6 +46,7 @@ const siteUrl = lead.url;
       showAudience
       events={group.events}
       idPrefix={group.slug}
+      pageCity={city.citySlug}
       emptyMessage={hasSchedule
         ? `No ${group.name} events are listed right now. The group meets on a regular schedule, so check its site for the next one.`
         : `No ${group.name} events are listed right now. Check the group's site for the next one.`}

@@ -2,7 +2,7 @@
 import type { EventData } from "../lib/eventSchema";
 import { eventRun, groupEventsByDay, eventListTime, isKidsEvent, runRangeLabel, showsFreeTag } from "../lib/calendarView";
 import { cardPaletteForCategory, eventCardDate, eventCardHasTime, eventShownDate } from "../lib/eventCard";
-import { eventDisplayTags } from "../lib/eventDisplayTags";
+import { listCardAction, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../lib/eventListCard";
 import { eventDisplayTitle, eventHookText, eventWhoChip, listRowPlace } from "../lib/eventPage";
 import { eventChicagoDate, multiDayRangeLabel, primaryCategory } from "../lib/events";
 import { eventCityName, eventPath } from "../lib/eventPaths";
@@ -18,12 +18,14 @@ interface Props {
   headings?: boolean;
   /** Every site event, used to find each row's run. Defaults to the loaded export. */
   allEvents?: EventData[];
-  /** B2B pages lead each row with a "Business" chip. */
+  /** B2B pages still pass this. List rows no longer show category chips. */
   showAudience?: boolean;
   /** The day this list is for. A multi-day run shows this day, not only its opening date. */
   onDate?: string;
+  /** Page city slug. A row in another city adds "about N min" to the scan line. */
+  pageCity?: string;
 }
-const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, showAudience = false, onDate } = Astro.props;
+const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, onDate, pageCity } = Astro.props;
 const now = new Date();
 const pool = allEvents ?? (await getSiteEvents());
 const groups = groupEventsByDay(events);
@@ -62,8 +64,6 @@ function rowVenue(event: EventData): string {
           const run = eventRun(event, pool, now);
           const href = run ? eventPath(run.canonical) : eventPath(event);
           const range = runRangeLabel(run) ?? multiDayRangeLabel(event);
-          const tags = eventDisplayTags(event, { showAudience });
-          const free = tags.some((tag) => tag.label === "Free");
           const shown = onDate ? eventShownDate(event, { onDate, now }) : null;
           const date = shown ?? eventCardDate(event);
           // A later day of a run has no listed show time. Show the weekday, not the opening clock time.
@@ -75,6 +75,11 @@ function rowVenue(event: EventData): string {
           const title = eventDisplayTitle(event);
           const hook = eventHookText(event);
           const who = eventWhoChip(event);
+          const price = listScanPrice(event);
+          const time = listScanTime(when);
+          const drive = listScanDrive(pageCity, event);
+          const action = listCardAction(event);
+          const free = price === "Free";
           const tile = cardPaletteForCategory(primaryCategory(event)).solid;
           return (
             <li
@@ -83,28 +88,29 @@ function rowVenue(event: EventData): string {
               data-free={showsFreeTag(event) ? "true" : undefined}
               data-kids={isKidsEvent(event) ? "true" : undefined}
             >
-              <a class="event-row-link" href={href}>
+              <div class="event-row-link">
                 <span class="date-tile" style={`background:${tile}`}>
                   <span class:list={["date-tile-day", date.day.includes("–") && "is-range"]}>{date.day}</span>
                   <span class="date-tile-month">{date.month}</span>
                 </span>
-                <span class:list={["event-when", when === "Time TBA" && "is-tba"]}>{when === "Time TBA" ? "Time\u00A0TBA" : when}</span>
                 <span class="event-row-text">
-                  <span class="event-line">
-                    <span class="event-title">{title}</span>
-                    {place && <span class="event-place">{place}</span>}
-                    {range && <span class="event-runs">Runs {range}</span>}
-                  </span>
+                  <a class="event-title" href={href}>{title}</a>
+                  <span class="event-scan event-when">{listScanLine(price, time, drive)}</span>
                   {hook && <span class="event-hook">{hook}</span>}
-                  {(who || free || tags.length > 0) && (
+                  {(who || free) && (
                     <span class="event-tags">
                       {who && <span class="event-who">{who}</span>}
                       {free && <span class="event-free">Free</span>}
-                      {tags.filter((tag) => tag.label !== "Free").map((tag) => <span class="event-tag">{tag.label}</span>)}
                     </span>
                   )}
+                  {place && <span class="event-place">{place}</span>}
+                  {range && <span class="event-runs">Runs {range}</span>}
+                  <span class="btn-row event-go">
+                    <a class="btn" href={href}>View event</a>
+                    {action && <a class="btn" href={action.href} rel="noopener" target="_blank">{action.label}</a>}
+                  </span>
                 </span>
-              </a>
+              </div>
             </li>
           );
         })}
@@ -114,32 +120,26 @@ function rowVenue(event: EventData): string {
 )}
 
 <style>
-  .event-hook { display: block; margin: 0.15rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.35; }
+  .event-row-link { grid-template-columns: 72px minmax(0, 1fr); align-items: start; }
+  .event-title { display: block; }
+  .event-title:hover { text-decoration: underline; }
+  .event-scan { display: block; margin: 0.1rem 0 0; font-weight: 700; line-height: 1.3; text-align: start; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .event-hook { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 0.15rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.35; }
   .event-who { display: inline-block; margin: 0.15rem 0.35rem 0 0; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); font-size: 0.72rem; font-weight: 700; }
   .date-tile-day.is-range { font-size: 0.95rem; letter-spacing: -0.03em; }
-  /* Tags read as separate chips, never one run-on line ("Arts & CultureConcert or Show"). */
-  .event-tag { display: inline-block; white-space: nowrap; margin: 0.15rem 0.35rem 0 0; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); }
-  /* Rows at phone width (Sonnet Design Architect, Dec 11): two columns, the time under the date tile,
-     the text gets the full width, venue and "Runs" on their own lines, title clamped to 3 lines. */
+  .event-place, .event-runs { display: block; }
   .event-runs { color: var(--muted); }
+  .event-go { flex-wrap: nowrap; margin-top: 8px; }
+  .event-go .btn { flex: 1 1 0; min-width: 0; padding-inline: 0.5rem; line-height: 1.15; text-align: center; white-space: normal; }
+  /* Phone (390): date tile stays in the left column. Title clamps to 3 lines, hook to 2, buttons sit side by side. */
   @media (max-width: 600px) {
-    .event-row-link {
-      grid-template-columns: 56px minmax(0, 1fr);
-      grid-template-rows: auto 1fr;
-      grid-template-areas: "tile text" "when text";
-      gap: 4px 12px;
-      align-items: start;
-    }
+    .event-row-link { grid-template-columns: 56px minmax(0, 1fr); grid-template-areas: "tile text"; gap: 4px 12px; }
     .date-tile { grid-area: tile; width: 56px; }
-    .event-when { grid-area: when; padding: 0; background: none; font-size: 12px; line-height: 1.2; white-space: nowrap; }
     .event-row-text { grid-area: text; min-width: 0; }
     .event-title { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-    .event-place { display: block; margin-top: 2px; font-size: 14px; }
-    .event-runs { display: block; margin-top: 2px; font-size: 13px; }
+    .event-place { margin-top: 2px; font-size: 14px; }
+    .event-runs { margin-top: 2px; font-size: 13px; }
     .event-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .event-tags > * { margin: 0; font-size: 12px; white-space: nowrap; }
-  }
-  @media (min-width: 601px) {
-    .event-place::before, .event-runs::before { content: " · "; }
   }
 </style>

@@ -165,8 +165,22 @@ export function cleanScrapedTitle(title: string): string {
 }
 
 /** The hook line, or blank when the export has not written one yet. */
+const HOOK_ABBREVIATION = /^(?:jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|mr|mrs|ms|dr|st|ave|mt|no|vs|approx|mos?|yrs?|hrs?|min|[a-z])$/i;
+
+/**
+ * The robot's one-line hook. A hook the 150-character cap cut mid-phrase
+ * ("...register by") ends on its last whole sentence, or is hidden.
+ */
 export function eventHookText(event: EventData): string {
-  return event.hook?.replace(/\s+/g, " ").trim() ?? "";
+  const hook = event.hook?.replace(/\s+/g, " ").trim() ?? "";
+  if (!hook || /[.!?)"”’]$/.test(hook)) return hook;
+  let end = -1;
+  for (const match of hook.matchAll(/([A-Za-z0-9)'"’]+)([.!?])\s+(?=[A-Z$0-9"“])/g)) {
+    const word = match[1] ?? "";
+    if (match[2] === "." && HOOK_ABBREVIATION.test(word)) continue;
+    end = (match.index ?? 0) + word.length;
+  }
+  return end >= 40 ? hook.slice(0, end + 1) : "";
 }
 
 /** "Who: Whole family", or blank when `suits` is missing. */
