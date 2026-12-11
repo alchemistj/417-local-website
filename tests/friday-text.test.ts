@@ -1,8 +1,6 @@
-import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { eventListTime } from "../src/lib/calendarView";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
-import { eventSectionRoutes } from "../src/lib/eventRoutes";
 import { eventPath } from "../src/lib/eventPaths";
 import { listRowPlace } from "../src/lib/eventPage";
 import {
@@ -244,36 +242,8 @@ describe("exported Springfield events for Friday, November 20, 2026", () => {
     const titles = page.events.map((item) => item.title).join("\n");
     expect(titles).not.toMatch(/rave|wine|series|S\.T\.A\.B\.L\.E|Caving/i);
   });
-
-  it("adds the page to the route registry", () => {
-    const route = eventSectionRoutes(events, NOW, recurring).find((item) => item.path === "/this-friday-in-springfield/");
-    expect(route?.indexable).toBe(true);
-    expect(route?.title).toBe(page.title);
-    expect(route?.description).toBe(page.description);
-  });
 });
 
 function isWeeklySeries(first: EventData, second: EventData): boolean {
   return isSeriesOrRecurringClass(first, [first, second], []);
 }
-
-const builtPage = `${ROOT}dist/this-friday-in-springfield/index.html`;
-
-describe.skipIf(!existsSync(builtPage))("built Friday text page", () => {
-  it("ships one h1, the copy button, inlined CSS, and no external font", () => {
-    const html = readFileSync(builtPage, "utf8");
-    expect((html.match(/<h1[\s>]/g) ?? []).length).toBe(1);
-    expect(html).toContain(">This Friday in Springfield<");
-    expect(html).toContain(">Copy text<");
-    expect(html).toContain("navigator.clipboard");
-    expect(html).toContain("selectNodeContents");
-    expect(html).toContain("Copied");
-    expect(html).toContain('id="friday-text"');
-    expect(html).toContain('href="/events/springfield/this-weekend/"');
-    expect(html).toContain('href="/events/springfield/"');
-    const css = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].reduce((total, match) => total + (match[1]?.length ?? 0), 0);
-    expect(css).toBeLessThan(30 * 1024);
-    expect(html).not.toMatch(/fonts\.googleapis\.com|rel="stylesheet"/);
-    expect(html).toMatch(/min-height:\s*48px/);
-  });
-});

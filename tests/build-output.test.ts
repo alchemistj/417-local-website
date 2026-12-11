@@ -284,13 +284,12 @@ describe.skipIf(!built)("built site", () => {
     const eventsShell = (route: string) =>
       route.startsWith("/events/")
       || route.startsWith("/business-events/")
-      || route === "/this-friday-in-springfield/"
       || route === "/friday-night/";
     for (const p of pages) {
       if (listPaths.has(p.route) || eventsShell(p.route)) continue;
       expect(p.html, p.route).not.toMatch(/aria-label="Breadcrumb"|class="breadcrumbs"/);
     }
-    for (const route of ["/events/", "/events/springfield/", "/events/springfield/this-weekend/", "/this-friday-in-springfield/"]) {
+    for (const route of ["/events/", "/events/springfield/", "/events/springfield/this-weekend/", "/friday-night/"]) {
       const html = pages.find((p) => p.route === route)?.html ?? "";
       expect(html, route).toMatch(/<nav class="crumbs" aria-label="Breadcrumb"/);
       expect(html, route).toContain(">Home<");
