@@ -32,7 +32,7 @@ const icon180 = await getImage({ src: favicon, width: 180, height: 180, format: 
 const processed = ogImage
   ? await getImage({ src: ogImage, width: 1200, height: 630, format: "jpg", fit: "cover" })
   : null;
-const socialUrl = ogImagePath ? absoluteUrl(ogImagePath) : absoluteUrl((processed ?? icon180).src);
+const socialUrl = ogImagePath ? (/^https?:\/\//.test(ogImagePath) ? ogImagePath : absoluteUrl(ogImagePath)) : absoluteUrl((processed ?? icon180).src);
 const largeCard = Boolean(ogImage || ogImagePath);
 
 const organization = {

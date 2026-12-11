@@ -4,10 +4,13 @@ import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, fridayNightMeta } from "../data/friday
 
 const list = FRIDAY_NIGHT;
 const meta = fridayNightMeta(list);
+// Absolute on the Vercel host until 417local.com points here (DNS cutover): then use "/share/friday-night.png".
+const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png";
 ---
 
 <EventsLayout
   meta={meta}
+  ogImagePath={SHARE_IMAGE}
   h1="What should we do Friday night?"
   intro={`${list.dateLabel}. ${list.picks.length} picks in and near Springfield, best first. Checked ${list.checked}.`}
   crumbs={[
@@ -24,6 +27,7 @@ const meta = fridayNightMeta(list);
     {list.picks.map((pick, index) => (
       <li class="pick">
         <h2><span class="pick-num">{index + 1}</span> {pick.title}</h2>
+        <p class="pick-quick">{pick.quick}</p>
         <p class="pick-why">{pick.why}</p>
         <dl class="pick-facts">
           <div><dt>Who</dt><dd>{pick.who}</dd></div>
@@ -33,12 +37,11 @@ const meta = fridayNightMeta(list);
         </dl>
         <div class="pick-links">
           <a class="btn" href={pick.officialUrl}>{pick.officialLabel}</a>
-          {pick.detailsPath && <a class="more" href={pick.detailsPath}>More details</a>}
         </div>
       </li>
     ))}
   </ol>
-  <p class="left-out">Left off on purpose: 21+ shows, bar nights and listings with no real details.</p>
+  <p class="left-out">Left off on purpose: 21+ shows, bar nights, and listings with no price, time or real details.</p>
   <script is:inline>
     (function () {
       const button = document.getElementById("share-friday");
@@ -81,6 +84,6 @@ const meta = fridayNightMeta(list);
   .pick-facts dd { margin: 0; }
   .drive { color: var(--muted); }
   .pick-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; }
-  .more { display: inline-flex; align-items: center; min-height: 44px; }
+  .pick-quick { margin: 0 0 0.5rem; font-weight: 700; color: var(--blue-deep); }
   .left-out { color: var(--muted); font-size: 0.95rem; }
 </style>
