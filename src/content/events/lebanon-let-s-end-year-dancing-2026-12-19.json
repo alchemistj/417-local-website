@@ -4,6 +4,9 @@
   "title": "🎄💃 **Lebanon, let's end the year dancing!** 🕺❤️",
   "seo_title": "Last Salsa Class of the Year at 610 Fitness",
   "description": "This is the last salsa class of the year, where you dance to Latin rhythms, have fun, and meet new people in a welcoming atmosphere. No partner is needed, so you can come on your own and just bring your energy.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-19T20:00:00+00:00",
   "end": "2026-12-19T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/lebanon-lets-end-the-year-dancing/200031255664507"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "lebanon-let-s-end-year-dancing-2026-12-19",
   "city_slug": "lebanon",
   "path": "/events/lebanon/lebanon-let-s-end-year-dancing-2026-12-19/",

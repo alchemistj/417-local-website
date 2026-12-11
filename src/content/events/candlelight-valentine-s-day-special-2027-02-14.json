@@ -4,6 +4,9 @@
   "title": "Candlelight: Valentine’s Day Special",
   "seo_title": "Candlelight: Valentine's Day Special in Springfield, MO",
   "description": "Candlelight: Valentine's Day Special is an event held at the Stone Chapel at Drury University in Springfield, Missouri. It takes place on February 14, 2027, with the time to be determined. The venue is at 900 N Benton Ave.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-02-14",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/candlelight-valentines-day-special/2700030036628846"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "candlelight-valentine-s-day-special-2027-02-14",
   "city_slug": "springfield",
   "path": "/events/springfield/candlelight-valentine-s-day-special-2027-02-14/",

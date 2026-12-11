@@ -2,8 +2,11 @@
   "id": "a43a6a10-80e9-4ede-9723-7234ae50a3d8",
   "slug": "decorate-a-stocking",
   "title": "Decorate a Stocking",
-  "seo_title": "Decorate a Stocking Workshop | The Creative Root",
-  "description": "Join The Creative Root for a hands-on evening of decorating your own stocking, with all supplies provided. The ticket is $20, and it works well for a date night, a family outing, or a night out with friends.",
+  "seo_title": "Decorate a Stocking Workshop, $20 Ticket",
+  "description": "Decorate a stocking in a relaxed, hands-on session, with all supplies provided. It works for a date night, a family night, or a night out with friends. The $20 ticket covers everything you need.",
+  "display_title": "Decorate a Stocking",
+  "hook": "Decorate your own stocking with supplies provided. The $20 ticket covers everything, and it suits families, friends or date night.",
+  "suits": null,
   "start": "2026-12-12T22:30:00+00:00",
   "end": "2026-12-13T00:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://happeningnext.com/event/decorate-a-stocking-eid3a0edjxefm"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "decorate-stocking-2026-12-12",
   "city_slug": "bolivar",
   "path": "/events/bolivar/decorate-stocking-2026-12-12/",

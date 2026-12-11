@@ -4,6 +4,9 @@
   "title": "Adult Event: Holiday Bingo for Books",
   "seo_title": "Holiday Bingo for Books at Lebanon-Laclede County Library",
   "description": "This is a holiday edition of Bingo for Books, where attendees play as many games of bingo as they can before 7 PM, with a free book of their choice as the prize. It is an adult event at the Lebanon-Laclede County Library, and admission is free. It takes place on Monday, December 7, 2026, from 5:00 PM to 7:00 PM at 915 South Jefferson Ave in Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-07T23:00:00+00:00",
   "end": "2026-12-08T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
     "https://www.visitlebanonmo.org/events/2020/adult-event-holiday-bingo-for-books",
     "https://allevents.in/lebanon/adult-event-holiday-bingo-for-books/200031061455609"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "adult-event-holiday-bingo-for-books-2026-12-07",
   "city_slug": "lebanon",
   "path": "/events/lebanon/adult-event-holiday-bingo-for-books-2026-12-07/",

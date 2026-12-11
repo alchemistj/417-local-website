@@ -2,8 +2,11 @@
   "id": "a19ed060-a19a-4399-b084-32c7a726831a",
   "slug": "rest-restore-a-winter-sound-bath",
   "title": "Rest & Restore: A Winter Sound Bath",
-  "seo_title": "Rest & Restore: A Winter Sound Bath at The Farmstead",
-  "description": "Rest & Restore is a winter sound healing session led by Certified Sound Healer, Yoga Teacher & Transformational Coach Leslie Smith, featuring crystal bowls, gongs, drums, chimes, and other instruments to help you slow down, breathe deeply, and release stress. Attendees are invited to bring a yoga mat, blanket, or anything else that helps them get comfortable. It takes place Saturday, December 12, 2026, from 10:00 AM to 11:00 AM at The Farmstead.",
+  "seo_title": "Rest & Restore: Winter Sound Bath with Leslie Smith",
+  "description": "Settle in for a sound healing session led by Certified Sound Healer and Yoga Teacher Leslie Smith, using crystal bowls, gongs, drums, and chimes. It suits grown-ups looking to slow down, breathe deeply, and unwind during the busy holiday season. Bring a yoga mat, blanket, or anything else that helps you get comfortable and cozy.",
+  "display_title": "Rest & Restore: A Winter Sound Bath",
+  "hook": "Lie back and listen to crystal bowls, gongs, drums, and chimes led by sound healer Leslie Smith. Bring a yoga mat or blanket to get comfortable.",
+  "suits": "adults",
   "start": "2026-12-12T16:00:00+00:00",
   "end": "2026-12-12T17:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/rest-restore-a-winter-yoga-sound-bath"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "rest-restore-winter-sound-bath-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/rest-restore-winter-sound-bath-2026-12-12/",

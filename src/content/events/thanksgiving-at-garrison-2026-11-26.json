@@ -4,6 +4,9 @@
   "title": "Thanksgiving at The Garrison",
   "seo_title": "Thanksgiving Buffet at The Garrison, Nov 26, 2026",
   "description": "Thanksgiving at The Garrison is a holiday dining event beneath The Ozark Mill, featuring a chef-curated buffet with smoked prime rib, citrus-brined turkey, fresh seafood, artisan cheeses, seasonal sides, and desserts. Guests are served buffet-style in the Riverside Room, then seated in The Garrison, with drinks and cocktails available for purchase. It runs Thursday, November 26, 2026 from 12:00 PM to 8:00 PM; reservations are required and open October 12 at 10:00 AM.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-26T18:00:00+00:00",
   "end": "2026-11-27T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/thanksgiving-at-the-garrison"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "thanksgiving-at-garrison-2026-11-26",
   "city_slug": "springfield",
   "path": "/events/springfield/thanksgiving-at-garrison-2026-11-26/",

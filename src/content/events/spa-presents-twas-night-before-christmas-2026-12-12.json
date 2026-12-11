@@ -2,8 +2,11 @@
   "id": "b87bb610-03d4-4d95-855b-8f10608d1e87",
   "slug": "spa-presents-twas-the-night-before-christmas",
   "title": "SPA Presents: 'Twas the Night Before Christmas",
-  "seo_title": "SPA Presents: 'Twas the Night Before Christmas Recital",
-  "description": "This is the School of Performing Arts Christmas dance recital, 'Twas the Night Before Christmas, where you can watch students perform in a holiday-themed show. It is a seasonal community performance combining dance, music, and theater.",
+  "seo_title": "'Twas the Night Before Christmas Dance Recital",
+  "description": "Watch students from the School of Performing Arts perform in their Christmas dance recital, 'Twas the Night Before Christmas. It's a holiday show built around dance, so it can be a seasonal outing for families and friends cheering on the performers.",
+  "display_title": "'Twas the Night Before Christmas Dance Recital",
+  "hook": "Watch School of Performing Arts students dance in a Christmas recital based on 'Twas the Night Before Christmas.",
+  "suits": null,
   "start": "2026-12-12T20:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/twas-the-night-before-christmas"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "spa-presents-twas-night-before-christmas-2026-12-12",
   "city_slug": "lebanon",
   "path": "/events/lebanon/spa-presents-twas-night-before-christmas-2026-12-12/",

@@ -4,6 +4,9 @@
   "title": "Code & Demo Night",
   "seo_title": "Code & Demo Night at eFactory in Springfield, MO",
   "description": "Code & Demo Night is a monthly meetup where groups demo what they have worked on during the month, then split up to keep working on their projects. Pizza is provided, and newcomers can learn about projects to contribute to, with organizers available to help place them one-on-one. It takes place Tuesday, November 24, 2026 at 6:30 PM at eFactory in the Perch, 405 N Jefferson Ave, Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-25T00:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://www.meetup.com/open-sgf/events/317292696"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "code-demo-night-2026-11-24",
   "city_slug": "springfield",
   "path": "/events/springfield/code-demo-night-2026-11-24/",

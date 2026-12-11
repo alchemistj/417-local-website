@@ -4,6 +4,9 @@
   "title": "Holiday Shopping Bazaar",
   "seo_title": "Holiday Shopping Bazaar in Lebanon, MO on Nov 14",
   "description": "This is the Annual Holiday Shopping Bazaar, where you can browse items from local makers, and there are door prizes and treats. It takes place on Saturday, November 14, 2026, from 10:00 AM to 3:00 PM at 399 Hoover in Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-14T16:00:00+00:00",
   "end": "2026-11-14T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
     "https://www.visitlebanonmo.org/events/2020/holiday-shopping-bazaar",
     "https://allevents.in/lebanon/holiday-shopping-bazaar/200031033466643"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "holiday-shopping-bazaar-2026-11-14",
   "city_slug": "lebanon",
   "path": "/events/lebanon/holiday-shopping-bazaar-2026-11-14/",

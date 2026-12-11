@@ -4,6 +4,9 @@
   "title": "Little Farmers",
   "seo_title": "Little Farmers: Farm Park Program for Ages 2-5",
   "description": "Little Farmers is an outdoors program at a farm park where young children take part alongside an adult. It is designed for kids ages 2 to 5, and each child should come with an adult.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-02T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9989"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "little-farmers-2026-12-02",
   "city_slug": "springfield",
   "path": "/events/springfield/little-farmers-2026-12-02/",

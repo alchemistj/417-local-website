@@ -4,6 +4,9 @@
   "title": "The Tipsy Tile | Open Play Mahjong",
   "seo_title": "The Tipsy Tile: Open Play Mahjong",
   "description": "The Tipsy Tile is a free open play Mahjong gathering where players settle in around the table for friendly competition and conversation. It is for experienced players who already know how to play, and food and drinks are available to buy. Reservations are available by calling (417) 882-0399 or reserving online.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-16T20:00:00+00:00",
   "end": "2026-12-16T23:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://thevineyardmarket.com/events/the-tipsy-tile-open-play-mahjong-december-2026"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "tipsy-tile-open-play-mahjong-2026-12-16",
   "city_slug": "ozark",
   "path": "/events/ozark/tipsy-tile-open-play-mahjong-2026-12-16/",

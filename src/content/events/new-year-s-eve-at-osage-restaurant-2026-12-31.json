@@ -4,6 +4,9 @@
   "title": "New Year’s Eve at Osage Restaurant",
   "seo_title": "New Year’s Eve Dinner at Osage Restaurant",
   "description": "Ring in the New Year with a dinner at Osage Restaurant, with views over the Ozarks and an optional four-course prix fixe dining experience. It is a food and holiday celebration for anyone who wants to toast the occasion over a good meal.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-31T22:00:00+00:00",
   "end": "2027-01-01T04:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
     "https://bigcedar.com/event/new-years-eve-at-osage-restaurant",
     "https://bigcedar.com/event/new-years-eve-at-devils-pool-restaurant"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "new-year-s-eve-at-osage-restaurant-2026-12-31",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/new-year-s-eve-at-osage-restaurant-2026-12-31/",

@@ -4,6 +4,9 @@
   "title": "AWHONN Advanced Fetal Monitoring",
   "seo_title": "AWHONN Advanced Fetal Monitoring Course",
   "description": "This is a one-day professional development course on advanced fetal monitoring, covering perinatal education and fetal heart rate. It is intended for registered nurses and healthcare providers who already have fetal monitoring experience.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-03-30T12:30:00+00:00",
   "end": "2027-03-30T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/awhonn-advanced-fetal-monitoring-tickets-2002301852742"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "awhonn-advanced-fetal-monitoring-2027-03-30",
   "city_slug": "springfield",
   "path": "/events/springfield/awhonn-advanced-fetal-monitoring-2027-03-30/",

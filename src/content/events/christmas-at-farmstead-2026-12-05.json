@@ -4,6 +4,9 @@
   "title": "Christmas At the Farmstead",
   "seo_title": "Christmas at the Farmstead in Springfield, MO",
   "description": "Christmas at the Farmstead is an old-fashioned holiday event with hot cocoa, cookies, tree trimming, music, and a visit with Santa. You can also shop at Santa's Workshop for craft kits that work as stocking stuffers. It takes place Saturday, December 5, 2026, from 1 to 3 PM and again from 5 to 8 PM at 2400 S Scenic Ave in Springfield, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-05T19:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/christmas-at-the-farmstead/200031080741403"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-at-farmstead-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/christmas-at-farmstead-2026-12-05/",

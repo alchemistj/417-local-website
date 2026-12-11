@@ -4,6 +4,9 @@
   "title": "Holiday Family Bingo",
   "seo_title": "Holiday Family Bingo at Fun Mountain, Nov 24",
   "description": "Holiday Family Bingo is a festive bingo night with holiday cheer, seasonal music, and chances to win prizes. It is meant for families to enjoy together. It takes place Tuesday, November 24, 2026, from 8:00 to 9:00 PM in the Table Rock Event Room at Fun Mountain.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-25T02:00:00+00:00",
   "end": "2026-11-25T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/holiday-family-bingo"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "holiday-family-bingo-2026-11-24",
   "city_slug": "branson",
   "path": "/events/branson/holiday-family-bingo-2026-11-24/",

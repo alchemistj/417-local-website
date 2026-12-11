@@ -4,6 +4,9 @@
   "title": "Giving Tuesday Pop Up",
   "seo_title": "Giving Tuesday Pop Up Shop with Rapha International",
   "description": "This is a Giving Tuesday pop-up shop hosted by Rapha International, where you can stop by to say hi and get some Christmas shopping done. Drinks and snacks are available while supplies last.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-01T21:00:00+00:00",
   "end": "2026-12-02T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -30,7 +33,7 @@
   "source_urls": [
     "https://happeningnext.com/event/giving-tuesday-pop-up-eid3a0eco8od9"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "giving-tuesday-pop-up-2026-12-01",
   "city_slug": "joplin",
   "path": "/events/joplin/giving-tuesday-pop-up-2026-12-01/",

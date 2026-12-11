@@ -4,6 +4,9 @@
   "title": "Casey Rocket at Springfield Comedy Club",
   "seo_title": "Casey Rocket Live Comedy Show",
   "description": "Casey Rocket performs a live comedy show, with a night of stand-up to watch from your seat. The event is presented by Vivid Events. Other comedy events are also listed for the area if you want to plan more nights out.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-17",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/casey-rocket-at-springfield-comedy-club/2400030636113034"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "casey-rocket-at-springfield-comedy-club-2026-12-17",
   "city_slug": "springfield",
   "path": "/events/springfield/casey-rocket-at-springfield-comedy-club-2026-12-17/",

@@ -4,6 +4,9 @@
   "title": "Stand-up Comedy Open Mic",
   "seo_title": "Stand-up Comedy Open Mic in Joplin, MO – Free",
   "description": "This is a stand-up comedy open mic where comedians sign up for at least 5 minutes of stage time to try out new jokes, and the crowd gets a free show. It takes place on November 24, 2026, Time TBD, at 110 North Rangeline Road in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-24",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/stand-up-comedy-open-mic-tickets-1994606747475"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "stand-up-comedy-open-mic-2026-11-24",
   "city_slug": "joplin",
   "path": "/events/joplin/stand-up-comedy-open-mic-2026-11-24/",

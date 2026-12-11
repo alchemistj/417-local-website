@@ -4,6 +4,9 @@
   "title": "At The Movies",
   "seo_title": "At The Movies in Bolivar, MO on November 15, 2026",
   "description": "At The Movies is a community and family event hosted by The Heights Church. It takes place on November 15, 2026, at 4787 S. 135th Rd in Bolivar, Missouri. The start time is TBD.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-15",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://happeningnext.com/event/at-the-movies-eid3a0eb0aio4"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "at-movies-2026-11-15",
   "city_slug": "bolivar",
   "path": "/events/bolivar/at-movies-2026-11-15/",

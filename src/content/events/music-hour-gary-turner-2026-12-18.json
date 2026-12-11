@@ -4,6 +4,9 @@
   "title": "Music Hour: Gary Turner",
   "seo_title": "Music Hour with Gary Turner",
   "description": "Music Hour is a live music session where you can listen, dance and sing along. This edition features Gary Turner. For more information, call 417-837-5808.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-18T17:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=10005"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "music-hour-gary-turner-2026-12-18",
   "city_slug": "springfield",
   "path": "/events/springfield/music-hour-gary-turner-2026-12-18/",

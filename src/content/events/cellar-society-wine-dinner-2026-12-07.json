@@ -4,6 +4,9 @@
   "title": "Cellar Society Wine Dinner",
   "seo_title": "Cellar Society Wine Dinner with Holiday Pairings",
   "description": "This holiday wine dinner features a meal with thoughtfully selected wine pairings, plus an optional ugly Christmas sweater contest and karaoke with holiday hits after dinner. Guests can join in, cheer others on, or simply sit back and sip. The price is $75, and reservations are required by calling (417) 882-0399.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-08T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://thevineyardmarket.com/events/cellar-society-wine-dinner-december-2026"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "cellar-society-wine-dinner-2026-12-07",
   "city_slug": "ozark",
   "path": "/events/ozark/cellar-society-wine-dinner-2026-12-07/",

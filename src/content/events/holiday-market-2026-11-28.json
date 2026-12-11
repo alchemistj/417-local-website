@@ -4,6 +4,9 @@
   "title": "Holiday Market",
   "seo_title": "Holiday Market in Lebanon, MO on Nov 28, 2026",
   "description": "The Holiday Market is a day of seasonal shopping where you can browse local vendors, support small businesses, and look for unique gifts. It takes place on Saturday, November 28, 2026, from 10:00 AM to 8:00 PM at 143 W Elm Street in Lebanon, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-28T16:00:00+00:00",
   "end": "2026-11-29T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
     "https://www.visitlebanonmo.org/events/2020/holiday-market",
     "https://allevents.in/lebanon/holiday-market/200031127556001"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "holiday-market-2026-11-28",
   "city_slug": "lebanon",
   "path": "/events/lebanon/holiday-market-2026-11-28/",

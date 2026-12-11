@@ -4,6 +4,9 @@
   "title": "NRP Advanced Provider Course",
   "seo_title": "NRP Advanced Provider Course",
   "description": "This is a class on advanced newborn resuscitation skills, where you work toward your AAP/AHA Neonatal Resuscitation Program (NRP) certification. It is a professional development course for those who need to earn or maintain that certification.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-02-03T19:00:00+00:00",
   "end": "2027-02-03T22:30:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/nrp-advanced-provider-course-tickets-2001242670700"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "nrp-advanced-provider-course-2027-02-03",
   "city_slug": "springfield",
   "path": "/events/springfield/nrp-advanced-provider-course-2027-02-03/",

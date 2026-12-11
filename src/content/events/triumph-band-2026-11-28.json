@@ -4,6 +4,9 @@
   "title": "Triumph - Band",
   "seo_title": "Triumph Band Live at Great Southern Bank Arena, Springfield",
   "description": "This is a live music event featuring the band Triumph, where you can attend a concert in person. It takes place on November 28, 2026, at Great Southern Bank Arena, 901 S. National Ave. in Springfield, MO. Time TBD.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-28",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/triumph-band/2300030623032442"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "triumph-band-2026-11-28",
   "city_slug": "springfield",
   "path": "/events/springfield/triumph-band-2026-11-28/",

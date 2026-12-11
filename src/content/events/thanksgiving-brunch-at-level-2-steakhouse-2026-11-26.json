@@ -4,6 +4,9 @@
   "title": "Thanksgiving Brunch at Level 2 Steakhouse",
   "seo_title": "Thanksgiving Brunch at Level 2 Steakhouse in Branson",
   "description": "This is a Thanksgiving brunch held at Level 2 Steakhouse, where guests can come for a holiday meal. It takes place on Thursday, November 26, 2026, from 10:00 AM to 3:00 PM at 200 East Main Street in Branson, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-26T16:00:00+00:00",
   "end": "2026-11-26T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.experience-branson.com/calendar/thanksgiving-brunch-at-level-2-steakhouse"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "thanksgiving-brunch-at-level-2-steakhouse-2026-11-26",
   "city_slug": "branson",
   "path": "/events/branson/thanksgiving-brunch-at-level-2-steakhouse-2026-11-26/",

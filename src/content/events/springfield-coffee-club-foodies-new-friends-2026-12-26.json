@@ -4,6 +4,9 @@
   "title": "Springfield Coffee Club | Foodies + New Friends",
   "seo_title": "Springfield Coffee Club: Monthly Coffee and Brunch",
   "description": "Springfield Coffee Club is a monthly meetup where a table of 10 or fewer people connects over coffee or brunch. You sign up and the club books the restaurant, with the aim of supporting local businesses. It suits people looking to meet others and network, including entrepreneurs and professionals.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-26T18:00:00+00:00",
   "end": "2026-12-26T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/springfield-coffee-club-foodies-new-friends-tickets-1992164865741"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "springfield-coffee-club-foodies-new-friends-2026-12-26",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-coffee-club-foodies-new-friends-2026-12-26/",

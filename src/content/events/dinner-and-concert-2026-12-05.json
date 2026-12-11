@@ -4,6 +4,9 @@
   "title": "Dinner and concert",
   "seo_title": "Dinner and concert",
   "description": "Dinner and concert is scheduled for December 5, 2026, Time TBD at South Street Christian Church (Disciples of Christ), 500 South Ave,Springfield, Missouri, Springfield, MO, Springfield. Hy-Vee (2150 E. Sunshine St Springfield MO) is the organizer.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-05",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/dinner-and-concert/200030877994935"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "dinner-and-concert-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/dinner-and-concert-2026-12-05/",

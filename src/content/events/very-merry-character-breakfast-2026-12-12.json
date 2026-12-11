@@ -2,8 +2,11 @@
   "id": "0b894c7e-4747-42e3-b59f-ec8e03c2cace",
   "slug": "a-very-merry-character-breakfast",
   "title": "A Very Merry Character Breakfast",
-  "seo_title": "A Very Merry Character Breakfast with Mrs. Claus",
-  "description": "This is a holiday breakfast where you eat with Mrs. Claus and her merry holiday friends. The festive spread is curated by the Big Cedar Lodge Culinary Team, and the event also includes a making activity.",
+  "seo_title": "A Very Merry Character Breakfast",
+  "description": "This is a holiday character breakfast hosted at a conference center. The source does not say who it is aimed at, so check with the organizer about age fit, price, and whether reservations are needed.",
+  "display_title": "A Very Merry Character Breakfast",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-12T14:00:00+00:00",
   "end": "2026-12-12T16:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/a-very-merry-character-breakfast"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "very-merry-character-breakfast-2026-12-12",
   "city_slug": "branson",
   "path": "/events/branson/very-merry-character-breakfast-2026-12-12/",

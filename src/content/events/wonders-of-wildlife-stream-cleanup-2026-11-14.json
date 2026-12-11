@@ -4,6 +4,9 @@
   "title": "Wonders of Wildlife Stream Cleanup",
   "seo_title": "Wonders of Wildlife Stream Cleanup in Springfield, MO",
   "description": "This is a volunteer stream cleanup with Wonders of Wildlife and the Springfield Art Museum, where volunteers help clean Fassnight Creek and protect local wildlife habitat. Volunteers are invited to take part in the hands-on cleanup. It takes place Saturday, November 14, 2026 at 9:00 AM at the Springfield Art Museum Hatch Lawn, 1111 E Brookside Dr, Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-14T15:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://sgfmuseum.org/Calendar.aspx?EID=10966"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "wonders-of-wildlife-stream-cleanup-2026-11-14",
   "city_slug": "springfield",
   "path": "/events/springfield/wonders-of-wildlife-stream-cleanup-2026-11-14/",

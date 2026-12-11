@@ -3,7 +3,10 @@
   "slug": "rock-the-boat-open-jam-night",
   "title": "Rock the Boat- Open Jam Night",
   "seo_title": "Rock the Boat Open Jam Night at Boat Town Brewing",
-  "description": "Rock the Boat is an open jam night where local musicians hang out and play music together. Come to listen to the live music or bring your instrument and join in with the other players. It's held at the brewery, so food and drink are part of the evening.",
+  "description": "Local musicians hang out and play together at an open jam night held at a brewery. It suits adults and music fans who like a relaxed, live-music evening, since the setting is a brewery taproom. The jam runs for about two hours.",
+  "display_title": "Rock the Boat Open Jam Night",
+  "hook": "Watch local musicians jam together at a brewery, or play along. The session runs about two hours.",
+  "suits": "21_plus",
   "start": "2026-12-18T00:00:00+00:00",
   "end": "2026-12-18T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/rock-the-boat-jam-night2222222222222"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "rock-boat-open-jam-night-2026-12-17",
   "city_slug": "lebanon",
   "path": "/events/lebanon/rock-boat-open-jam-night-2026-12-17/",

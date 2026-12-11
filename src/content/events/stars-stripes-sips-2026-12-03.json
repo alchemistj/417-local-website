@@ -4,6 +4,9 @@
   "title": "Stars, Stripes & Sips",
   "seo_title": "Stars, Stripes & Sips Coffee Gathering in Lebanon, MO",
   "description": "Stars, Stripes & Sips is a coffee and fellowship gathering hosted by 4 Pawz 4 Heroes and Bramble Spring Bakery, with complimentary coffee and breakfast and bakery treats available for purchase. It is for military members, veterans, and first responders. It takes place Thursday, December 3, 2026, from 8:00 to 10:00 AM at Bramble Springs Bakery, 410 S Jackson Ave in Lebanon, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-03T14:00:00+00:00",
   "end": "2026-12-03T16:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/stars-stripes--sips"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "stars-stripes-sips-2026-12-03",
   "city_slug": "lebanon",
   "path": "/events/lebanon/stars-stripes-sips-2026-12-03/",

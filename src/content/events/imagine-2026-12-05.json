@@ -4,6 +4,9 @@
   "title": "IMAGINE 2026",
   "seo_title": "IMAGINE 2026: Lennon & Beatles Tribute in Springfield",
   "description": "IMAGINE is a Springfield tradition where local and regional musicians reimagine songs by John Lennon and The Beatles in their own styles, with a lineup including Big Beat Club, Guinevere Goodwin, Truett & The Traitors, The Mixtapes, little jones, and Jake Wesley Rogers. It is the Gillioz Theatre's largest annual fundraiser, supporting preservation of the 1926 theatre and its year-round programming. It takes place Saturday, December 5, 2026 at 7:30 PM at the Gillioz Theatre, 325 Park Central, E Springfield, Missouri, with doors at 6:30 PM.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-06T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://gillioztheatre.com/event/imagine-2026/gillioz-theatre/e-springfield-missouri"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "imagine-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/imagine-2026-12-05/",

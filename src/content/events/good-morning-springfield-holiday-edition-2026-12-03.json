@@ -4,6 +4,9 @@
   "title": "Good Morning, Springfield!: Holiday Edition",
   "seo_title": "Good Morning, Springfield!: Holiday Edition Networking",
   "description": "Good Morning, Springfield! is a monthly business networking event hosted by the Springfield Area Chamber of Commerce and presented by Forvis Mazars Private Client. This Holiday Edition is the December gathering. It runs from 7:30 to 8:30 a.m. on Thursday, December 3, 2026, at the Chamber, 202 S. John Q Hammons Parkway in Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-03T13:30:00+00:00",
   "end": "2026-12-03T14:30:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.springfieldchamber.com/events-for-2026?date=2026-12-03&event=good-morning-springfield-holiday-edition"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "good-morning-springfield-holiday-edition-2026-12-03",
   "city_slug": "springfield",
   "path": "/events/springfield/good-morning-springfield-holiday-edition-2026-12-03/",

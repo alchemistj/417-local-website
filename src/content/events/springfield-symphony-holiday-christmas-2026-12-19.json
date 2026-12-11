@@ -4,6 +4,9 @@
   "title": "SPRINGFIELD SYMPHONY: A Holiday Christmas",
   "seo_title": "Springfield Symphony: A Holiday Christmas Concert",
   "description": "This Springfield Symphony Orchestra holiday concert features music from beloved Christmas movies, including A Charlie Brown Christmas, Irving Berlin's White Christmas, the Elf soundtrack, and a medley from Disney's Frozen. The program ends with the Symphony's annual sing-along, a favorite holiday tradition. It is suitable for all ages.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-20T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
     "https://www.hammonshall.com/viewshow.aspx?ID=4075",
     "https://allevents.in/springfield/springfield-symphony-a-hollywood-christmas/200031011423027"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "springfield-symphony-holiday-christmas-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-holiday-christmas-2026-12-19/",

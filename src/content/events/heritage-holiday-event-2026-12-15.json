@@ -3,7 +3,10 @@
   "slug": "heritage-holiday-event",
   "title": "Heritage Holiday Event",
   "seo_title": "Heritage Holiday Event with Santa and Hot Cocoa",
-  "description": "This holiday evening at Heritage Tractor offers photos with Santa, hot cocoa and sweet treats, and 10% off toys, tools and apparel. It is meant for the whole family. The discount is valid during event hours only and excludes battery-operated riding toys.",
+  "description": "Visit Heritage Tractor for photos with Santa, hot cocoa and sweet treats, plus 10% off toys, tools and apparel. It suits the whole family, with Christmas cheer for kids and parents alike. The discount is valid during event hours only and excludes battery-operated riding toys.",
+  "display_title": "Heritage Holiday Event with Santa",
+  "hook": "Get your photo with Santa, sip hot cocoa and shop 10% off toys, tools and apparel; the discount excludes battery-operated riding toys.",
+  "suits": "whole_family",
   "start": "2026-12-15T22:00:00+00:00",
   "end": "2026-12-16T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/heritage-holiday-event-eid3a0edx1k1o"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "heritage-holiday-event-2026-12-15",
   "city_slug": "joplin",
   "path": "/events/joplin/heritage-holiday-event-2026-12-15/",

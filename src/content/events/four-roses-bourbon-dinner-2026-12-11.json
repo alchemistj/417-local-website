@@ -2,8 +2,11 @@
   "id": "9d055539-6317-4b30-92ca-8ca7404f3360",
   "slug": "four-roses-bourbon-dinner",
   "title": "Four Roses Bourbon Dinner",
-  "seo_title": "Four Roses Bourbon Dinner",
-  "description": "This is a four-course dinner where each course is paired with a Four Roses bourbon. It is hosted by Tucker Carper, National Brand Ambassador for Four Roses, who guides the pairings through the meal. It suits food and bourbon fans looking for a sit-down tasting dinner.",
+  "seo_title": "Four Roses Bourbon Dinner with Four Courses",
+  "description": "Sit down to a four-course dinner where each course is paired with Four Roses bourbons. The evening is hosted by Tucker Carper, National Brand Ambassador for Four Roses. It suits adults who enjoy bourbon and a seated, paired meal.",
+  "display_title": "Four Roses Bourbon Dinner",
+  "hook": "Eat a four-course dinner with each course paired to a Four Roses bourbon, hosted by the brand's National Brand Ambassador. Runs about three hours.",
+  "suits": "21_plus",
   "start": "2026-12-12T00:00:00+00:00",
   "end": "2026-12-12T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/event/four-roses-bourbon-dinner"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "four-roses-bourbon-dinner-2026-12-11",
   "city_slug": "branson",
   "path": "/events/branson/four-roses-bourbon-dinner-2026-12-11/",

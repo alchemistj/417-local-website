@@ -4,6 +4,9 @@
   "title": "Mrs. Claus Welcome Table – Wilderness Club",
   "seo_title": "Mrs. Claus Welcome Table at Wilderness Club",
   "description": "Mrs. Claus and the elves host a Holiday Welcome Table in the Brushy Creek Clubhouse, where you can enjoy holiday cookies and have your photo taken with them. It is set up for families to stop by and celebrate the season together.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-06T21:00:00+00:00",
   "end": "2026-12-06T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/mrs-claus-welcome-table-wilderness-club"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "mrs-claus-welcome-table-wilderness-club-2026-12-06",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/mrs-claus-welcome-table-wilderness-club-2026-12-06/",

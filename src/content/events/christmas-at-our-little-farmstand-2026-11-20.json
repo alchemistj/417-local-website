@@ -4,6 +4,9 @@
   "title": "Christmas at Our Little Farmstand",
   "seo_title": "Christmas at Our Little Farmstand in Lebanon, MO",
   "description": "Christmas at Our Little Farmstand is a vintage-style holiday event where you can shop baked goods, curated vintage Christmas decor, antique finds, and handmade items while supporting local makers. It takes place on November 20, 2026 (Time TBD) at 17995 Normandy Dr in Lebanon, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-20",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/christmas-at-our-little-farmstand/200031072989700"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-at-our-little-farmstand-2026-11-20",
   "city_slug": "lebanon",
   "path": "/events/lebanon/christmas-at-our-little-farmstand-2026-11-20/",

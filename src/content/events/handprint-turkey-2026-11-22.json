@@ -4,6 +4,9 @@
   "title": "Handprint Turkey",
   "seo_title": "Handprint Turkey in Joplin, MO on November 22, 2026",
   "description": "Handprint Turkey is a community arts event where you can make a turkey craft from a handprint. It takes place on November 22, 2026, at 415 S Geneva Ave in Joplin, MO, with the time still to be determined.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-22",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://happeningnext.com/event/handprint-turkey-eid3a0ebxdokf"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "handprint-turkey-2026-11-22",
   "city_slug": "joplin",
   "path": "/events/joplin/handprint-turkey-2026-11-22/",

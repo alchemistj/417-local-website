@@ -4,6 +4,9 @@
   "title": "Skerryvore",
   "seo_title": "Skerryvore Live in Joplin, MO – January 23, 2027",
   "description": "Skerryvore is a live concert by one of Scotland's leading contemporary folk bands, known for blending traditional Scottish music with rock, pop, and Celtic influences. It takes place on Saturday, January 23, 2027, from 7:00 PM to 9:00 PM at Connect2Culture at the Cornell Complex, 212 West 7th Street in Joplin, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-24T01:00:00+00:00",
   "end": "2027-01-24T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
     "https://www.visitjoplinmo.com/events/skerryvore",
     "https://happeningnext.com/event/skerryvore-eid3a0dxbando"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "skerryvore-2027-01-23",
   "city_slug": "joplin",
   "path": "/events/joplin/skerryvore-2027-01-23/",

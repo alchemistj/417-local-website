@@ -4,6 +4,9 @@
   "title": "Once Upon A Mattress at The Landers Theatre",
   "seo_title": "Once Upon A Mattress at The Landers Theatre",
   "description": "Once Upon A Mattress is a theater production where you can watch a live stage performance. It falls under arts and theater and is presented by Vivid Events.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-30",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/once-upon-a-mattress-at-the-landers-theatre/2400031241795508"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "once-upon-mattress-at-landers-theatre-2027-01-30",
   "city_slug": "springfield",
   "path": "/events/springfield/once-upon-mattress-at-landers-theatre-2027-01-30/",

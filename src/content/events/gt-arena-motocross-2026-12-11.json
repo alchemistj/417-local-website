@@ -2,8 +2,11 @@
   "id": "6f54c7bd-b1a3-445b-81c3-a2fec6f78436",
   "slug": "gt-arena-motocross",
   "title": "GT Arena Motocross",
-  "seo_title": "GT Arena Motocross at Cowan Civic Center, Lebanon MO",
-  "description": "GT Arena Motocross is the General Tire Arenacross, an indoor racing event with head-to-head races and both professional and amateur riders. It takes place Friday, December 11, 2026, from 7:00 PM to 11:45 PM at the Cowan Civic Center, 500 East Elm Street in Lebanon, MO, and is also listed for December 12.",
+  "seo_title": "GT Arena Motocross Race Night",
+  "description": "Watch motocross racing indoors at an arena event. It is listed under sports and community events, but the source does not give an age range, so it is not clear who it suits best.",
+  "display_title": "GT Arena Motocross",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-12T01:00:00+00:00",
   "end": "2026-12-12T05:45:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/hoosier-tire-arena-cross-nationals22222"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "gt-arena-motocross-2026-12-11",
   "city_slug": "lebanon",
   "path": "/events/lebanon/gt-arena-motocross-2026-12-11/",

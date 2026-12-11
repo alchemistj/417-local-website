@@ -3,7 +3,10 @@
   "slug": "holiday-lights-and-campfire-nights-kids-club",
   "title": "Holiday Lights and Campfire Nights: Kids’ Club",
   "seo_title": "Holiday Lights and Campfire Nights Kids' Club",
-  "description": "Holiday Lights and Campfire Nights is a Christmas camping party for the Kids' Club, with glowing tents, twinkling lights, and campfire favorites to explore. It is set up as a festive, camp-style evening for kids.",
+  "description": "This is a holiday-themed kids' club evening built around holiday lights and campfire nights. It is set up as a kids' program at a nature discovery center, so it fits children best. The event runs about three hours.",
+  "display_title": "Holiday Lights and Campfire Nights: Kids' Club",
+  "hook": null,
+  "suits": "young_kids",
   "start": "2026-12-20T00:00:00+00:00",
   "end": "2026-12-20T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/holiday-lights-and-campfire-nights-kids-club"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "holiday-lights-and-campfire-nights-kids-club-2026-12-19",
   "city_slug": "branson",
   "path": "/events/branson/holiday-lights-and-campfire-nights-kids-club-2026-12-19/",

@@ -4,6 +4,9 @@
   "title": "David Osborne Duo",
   "seo_title": "David Osborne Duo at Connect2Culture in Joplin, MO",
   "description": "The David Osborne Duo is a live music performance featuring David Osborne, an internationally known pianist billed as the \"Pianist to the Presidents,\" who has performed at the White House for six presidential administrations. It takes place Tuesday, January 12, 2027, from 7:00 PM to 9:00 PM at Connect2Culture at the Cornell Complex, 212 West 7th Street in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-13T01:00:00+00:00",
   "end": "2027-01-13T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
     "https://www.visitjoplinmo.com/events/david-osborne-duo",
     "https://happeningnext.com/event/david-osborne-duo-eid3a0e1a0vfr"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "david-osborne-duo-2027-01-12",
   "city_slug": "joplin",
   "path": "/events/joplin/david-osborne-duo-2027-01-12/",

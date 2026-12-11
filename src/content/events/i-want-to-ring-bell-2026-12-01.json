@@ -4,6 +4,9 @@
   "title": "I Want to Ring the Bell! 🔔",
   "seo_title": "I Want to Ring the Bell! Salvation Army Bell Ringing",
   "description": "This is a community bell-ringing event hosted by the Salvation Army of Lebanon Mo., where participants take part in ringing the bell. It is listed under community, family, live music, and food and drink categories, so it may suit families and neighbors looking to join in locally.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-01T15:00:00+00:00",
   "end": "2026-12-02T15:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/i-want-to-ring-the-bell/200031131135918"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "i-want-to-ring-bell-2026-12-01",
   "city_slug": "lebanon",
   "path": "/events/lebanon/i-want-to-ring-bell-2026-12-01/",

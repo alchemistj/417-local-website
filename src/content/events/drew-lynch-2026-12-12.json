@@ -4,6 +4,9 @@
   "title": "Drew Lynch",
   "seo_title": "Drew Lynch at Springfield Comedy Club, Dec 12, 2026",
   "description": "Drew Lynch is a comedy show where you can watch live stand-up. It takes place on Saturday, December 12, 2026, from 8:45 PM to 10:45 PM at Springfield Comedy Club, 420 W College Street in Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-13T02:45:00+00:00",
   "end": "2026-12-13T04:45:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/drew-lynch/2300030729831857"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "drew-lynch-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/drew-lynch-2026-12-12/",

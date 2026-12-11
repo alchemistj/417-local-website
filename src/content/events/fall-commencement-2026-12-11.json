@@ -4,6 +4,9 @@
   "title": "Fall Commencement",
   "seo_title": "Missouri State University Fall Commencement 2026",
   "description": "Missouri State University's Fall Commencement is a graduation ceremony held in two sessions: the morning ceremony honors graduates of the Darr College of Agriculture, College of Business, College of Natural and Applied Sciences, and Interdisciplinary Academic Programs, and the afternoon ceremony honors the McQueary College of Health and Human Services, Reynolds College of Arts, Social Sciences, and Humanities, and College of Education. It is meant for graduates and their guests; no ticket is required, there is no limit on guests per graduate, and doors open 90 minutes before each ceremony. Parking is available in several campus lots without permits, and non-reserved seating is offered for guests with permanent or temporary disabilities.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-11T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4093"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "fall-commencement-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/fall-commencement-2026-12-11/",

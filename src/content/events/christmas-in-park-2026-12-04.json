@@ -4,6 +4,9 @@
   "title": "Christmas in the Park",
   "seo_title": "Christmas in the Park at Boswell Park in Lebanon, MO",
   "description": "Christmas in the Park is a free holiday evening with hot chocolate, hay rides, inflatables, Santa photos, live choir performances, hot dogs, and food trucks. The first 200 kids also get a special mystery squishy dumpling, and the event is presented by the Lebanon Parks Department. It takes place Friday, December 4, 2026, from 5:00 PM to 8:00 PM at Boswell Park on Drury Lane in Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-04T23:00:00+00:00",
   "end": "2026-12-05T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/christmas-in-the-park22(2)"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-in-park-2026-12-04",
   "city_slug": "lebanon",
   "path": "/events/lebanon/christmas-in-park-2026-12-04/",

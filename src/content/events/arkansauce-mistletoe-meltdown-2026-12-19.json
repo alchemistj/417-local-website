@@ -4,6 +4,9 @@
   "title": "Arkansauce: The Mistletoe Meltdown Tour",
   "seo_title": "Arkansauce: The Mistletoe Meltdown Tour",
   "description": "The Mistletoe Meltdown Tour is a holiday-themed comedy show featuring Arkansauce. Come out for an evening of seasonal laughs and live entertainment.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-20T02:00:00+00:00",
   "end": "2026-12-20T04:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/arkansauce-the-mistletoe-meltdown-tour/210001934001214"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "arkansauce-mistletoe-meltdown-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/arkansauce-mistletoe-meltdown-2026-12-19/",

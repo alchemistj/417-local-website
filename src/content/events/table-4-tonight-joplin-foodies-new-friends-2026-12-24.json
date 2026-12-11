@@ -4,6 +4,9 @@
   "title": "Table 4 Tonight: Joplin | Foodies + New Friends",
   "seo_title": "Table 4 Tonight: Group Dinner for Foodies",
   "description": "Table 4 Tonight is a group dinner where you sit down with people you haven't met and get to know them over a meal. It is meant for foodies and anyone who is too busy to make new connections on their own, with the goal of turning strangers into friends.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-25T01:00:00+00:00",
   "end": "2026-12-25T04:00:00+00:00",
   "timezone": "America/Chicago",
@@ -29,7 +32,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/table-4-tonight-joplin-foodies-new-friends-tickets-1826681947879"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "table-4-tonight-joplin-foodies-new-friends-2026-12-24",
   "city_slug": "joplin",
   "path": "/events/joplin/table-4-tonight-joplin-foodies-new-friends-2026-12-24/",

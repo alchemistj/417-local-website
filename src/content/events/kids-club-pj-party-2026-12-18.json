@@ -2,8 +2,11 @@
   "id": "0b07b7dd-d967-4d2e-9399-88a70a25e42e",
   "slug": "kids-club-pj-party",
   "title": "Kids’ Club PJ Party",
-  "seo_title": "Kids’ Club PJ Party with Santa’s Elves",
-  "description": "This is a Christmas-themed evening for kids, who join Santa’s elves for a night of holiday adventure and a pajama party. Parents can enjoy an evening out at one of the award-winning dining locations while their kids take part.",
+  "seo_title": "Kids' Club PJ Party at Kids' Nature Discovery Center",
+  "description": "This is a holiday-season pajama party for kids at the Kids' Nature Discovery Center. It is a Kids' Club event and runs for about three hours in the evening. Kids' Club suits children, though the source does not give an age range, price, or whether reservations are needed.",
+  "display_title": "Kids' Club PJ Party",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-18T23:00:00+00:00",
   "end": "2026-12-19T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/kids-club-pj-party"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "kids-club-pj-party-2026-12-18",
   "city_slug": "branson",
   "path": "/events/branson/kids-club-pj-party-2026-12-18/",

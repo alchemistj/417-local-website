@@ -4,6 +4,9 @@
   "title": "Springfield Symphony: Route 66 – An American Roadtrip",
   "seo_title": "Springfield Symphony: Route 66 – An American Roadtrip",
   "description": "The Springfield Symphony Orchestra presents an orchestral concert themed around an American road trip, with music depicting sights from the Mississippi to the Grand Tetons and the Grand Canyon. The program includes Daugherty's Route 66, Xavier Foley's Soul Bass Concerto with Foley as soloist, and A Melody of Route 66, with music by Jennifer Higdon, Grofe, W.C. Handy, Rodgers, and Bobby Troup. It takes place Saturday, November 14, 2026 at 7:30 PM at Juanita K. Hammons Hall for the Performing Arts, 901 S. National Ave., Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-15T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
     "https://www.hammonshall.com/viewshow.aspx?ID=4074",
     "https://allevents.in/springfield/springfield-symphony-route-66-an-american-road-trip/200030699239416"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "springfield-symphony-route-66-american-roadtrip-2026-11-14",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-route-66-american-roadtrip-2026-11-14/",

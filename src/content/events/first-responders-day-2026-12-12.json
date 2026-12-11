@@ -3,7 +3,10 @@
   "slug": "first-responders-day",
   "title": "First Responders Day",
   "seo_title": "First Responders Day: 25% Off at Shoe Sensation",
-  "description": "First Responders Day is a one-day shopping offer where Shoe Sensation thanks its hometown heroes with 25% off any one item. It is for firefighters, law enforcement, and EMS and paramedics. Exclusions may apply.",
+  "description": "Shoe Sensation honors local firefighters, law enforcement, EMS and paramedics with 25% off any one item, for one day only. It suits first responders, who are the ones eligible for the discount. Exclusions may apply.",
+  "display_title": "First Responders Day at Shoe Sensation",
+  "hook": "Shop Shoe Sensation for 25% off any one item if you're a firefighter, law enforcement officer, EMS or paramedic. One day only; exclusions may apply.",
+  "suits": "adults",
   "start": "2026-12-12T15:00:00+00:00",
   "end": "2026-12-13T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://happeningnext.com/event/first-responders-day-eid3a0efjqgrc"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "first-responders-day-2026-12-12",
   "city_slug": "bolivar",
   "path": "/events/bolivar/first-responders-day-2026-12-12/",

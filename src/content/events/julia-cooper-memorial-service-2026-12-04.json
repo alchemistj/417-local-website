@@ -4,6 +4,9 @@
   "title": "Julia Cooper memorial service",
   "seo_title": "Julia Cooper Memorial Service",
   "description": "This is a memorial service held in remembrance of Julia Cooper, where family, friends, and community members can gather to honor her. The listing is tagged under community and family, and no further program details are provided.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-04T22:00:00+00:00",
   "end": "2026-12-05T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -29,7 +32,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/julia-cooper-memorial-service-tickets-2005563914657"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "julia-cooper-memorial-service-2026-12-04",
   "city_slug": "carthage",
   "path": "/events/carthage/julia-cooper-memorial-service-2026-12-04/",

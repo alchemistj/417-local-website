@@ -4,6 +4,9 @@
   "title": "2026 Christmas Party",
   "seo_title": "2026 Christmas Party in Springfield, MO",
   "description": "This is a holiday-themed Christmas party hosted by Ozarks JeepThing. It takes place on December 5, 2026, at 603 W Plainview Rd in Springfield, Missouri, with the time still to be determined (Time TBD).",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-05",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/2026-christmas-party/200030953299319"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-party-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/christmas-party-2026-12-05/",

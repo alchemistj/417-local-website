@@ -2,8 +2,11 @@
   "id": "92ec2d66-b236-4d35-813d-4659554dd978",
   "slug": "candlelight-the-lord-of-the-rings-springfield",
   "title": "Candlelight: The Lord of the Rings | Springfield",
-  "seo_title": "Candlelight: The Lord of the Rings in Springfield, MO",
-  "description": "This is a tribute concert where a string quartet performs music from The Lord of the Rings film trilogy, marking the 25th anniversary of the films. It takes place on Saturday, December 12, 2026 at 4:30 PM at Drury University, 900 N Benton Ave, Springfield, Missouri.",
+  "seo_title": "Candlelight: The Lord of the Rings String Quartet Concert",
+  "description": "A string quartet performs music from The Lord of the Rings trilogy in a candlelight tribute concert marking the films' 25th anniversary. It suits fans of the films and anyone who enjoys live instrumental music, though the source does not give an age range.",
+  "display_title": "Candlelight: The Lord of the Rings",
+  "hook": "Hear a string quartet play music from The Lord of the Rings films in a candlelight tribute for the trilogy's 25th anniversary.",
+  "suits": null,
   "start": "2026-12-12T22:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/candlelight-the-lord-of-the-rings-springfield/200030989917043"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "candlelight-lord-of-rings-springfield-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/candlelight-lord-of-rings-springfield-2026-12-12/",

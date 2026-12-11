@@ -4,6 +4,9 @@
   "title": "Scotch Dinner at The Garrison",
   "seo_title": "Scotch Dinner at The Garrison – Dec 1, 2026",
   "description": "This is a curated Scotch dinner at The Garrison featuring four pours and a specialty cocktail, led by a mixologist who guides a tasting tour of the Highlands, Lowlands, Islay, and Speyside. The pours are paired with a seven-course dinner inspired by traditional Scottish fare with a Garrison/Ozarks twist. It takes place Tuesday, December 1, 2026, from 5:30 PM to 8:00 PM at The Garrison.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-01T23:30:00+00:00",
   "end": "2026-12-02T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/scotch-dinner-at-the-garrison"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "scotch-dinner-at-garrison-2026-12-01",
   "city_slug": "springfield",
   "path": "/events/springfield/scotch-dinner-at-garrison-2026-12-01/",

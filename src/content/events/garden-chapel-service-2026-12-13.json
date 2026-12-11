@@ -2,8 +2,11 @@
   "id": "dc5b24f3-7035-4c09-bafe-30a391ee4aa9",
   "slug": "the-garden-chapel-service",
   "title": "The Garden Chapel Service",
-  "seo_title": "Garden Chapel Service with Pastor Al",
-  "description": "This is a weekly Sunday gathering at the Garden Chapel, led by Pastor Al. The chapel sits against a hillside and has traditional church pews and floor-to-ceiling windows with handcrafted details.",
+  "seo_title": "The Garden Chapel Service, Sunday Morning Outdoors",
+  "description": "This is a 45-minute morning service held at the Garden Chapel, listed under outdoors events. The source does not say who it is meant for, so check with the organizers about age fit before you go.",
+  "display_title": "The Garden Chapel Service",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-13T15:00:00+00:00",
   "end": "2026-12-13T15:45:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/the-garden-chapel"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "garden-chapel-service-2026-12-13",
   "city_slug": "branson",
   "path": "/events/branson/garden-chapel-service-2026-12-13/",

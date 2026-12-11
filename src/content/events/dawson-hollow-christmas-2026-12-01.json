@@ -4,6 +4,9 @@
   "title": "Dawson Hollow Christmas",
   "seo_title": "Dawson Hollow Christmas at Cowan Civic Center, Lebanon MO",
   "description": "Dawson Hollow Christmas is a free community holiday show featuring performances from Dawson Hollow. All are welcome, and doors open at 5:00 PM. It takes place Tuesday, December 1, 2026 at 6:00 PM at the Cowan Civic Center, 500 East Elm Street in Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-02T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/a-very-merry-dawson-hollow-christmas2"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "dawson-hollow-christmas-2026-12-01",
   "city_slug": "lebanon",
   "path": "/events/lebanon/dawson-hollow-christmas-2026-12-01/",

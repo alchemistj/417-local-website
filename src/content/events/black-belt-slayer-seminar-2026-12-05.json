@@ -4,6 +4,9 @@
   "title": "Black Belt Slayer Seminar",
   "seo_title": "Black Belt Slayer Seminar in Springfield, MO",
   "description": "This is a two-hour seminar at Team Fusion Jiu-Jitsu & MMA covering wrestling, body lock passing, and submissions. It takes place Saturday, December 5, 2026, from 10:00 AM to 12:00 PM at 2400 East Bennett Street in Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-05T16:00:00+00:00",
   "end": "2026-12-05T18:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/black-belt-slayer-seminar-tickets-2003177183881"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "black-belt-slayer-seminar-2026-12-05",
   "city_slug": "springfield",
   "path": "/events/springfield/black-belt-slayer-seminar-2026-12-05/",

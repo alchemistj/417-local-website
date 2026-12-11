@@ -4,6 +4,9 @@
   "title": "Chick-fil-A Branson Food Truck in Bolivar, Missouri",
   "seo_title": "Chick-fil-A Branson Food Truck in Bolivar",
   "description": "The Chick-fil-A Branson Food Truck is making a stop in Bolivar, serving Chick-fil-A favorites from the truck. You can look over the menu and order ahead through the food truck's mobile order page.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-02T17:00:00+00:00",
   "end": "2026-12-03T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/chick-fil-a-branson-food-truck-in-bolivar-missouri-eid3a0edoldss"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "chick-fil-branson-food-truck-in-bolivar-missouri-2026-12-02",
   "city_slug": "bolivar",
   "path": "/events/bolivar/chick-fil-branson-food-truck-in-bolivar-missouri-2026-12-02/",

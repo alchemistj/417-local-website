@@ -4,6 +4,9 @@
   "title": "Joplin Thanksgiving Pop-Up",
   "seo_title": "Joplin Thanksgiving Pop-Up on November 19, 2026",
   "description": "The Joplin Thanksgiving Pop-Up is a monthly employee appreciation event where attendees can pick up a bag of sides and a dessert for their Thanksgiving meal. It is hosted by Phoenix Home Care & Hospice as an employee appreciation event. It takes place on November 19, 2026 (time TBD) at 2613 S Main, Ste. C in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-19",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://happeningnext.com/event/joplin-thanksgiving-pop-up-eid3a0e6v2bh9"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "joplin-thanksgiving-pop-up-2026-11-19",
   "city_slug": "joplin",
   "path": "/events/joplin/joplin-thanksgiving-pop-up-2026-11-19/",

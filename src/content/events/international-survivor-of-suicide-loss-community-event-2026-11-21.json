@@ -4,6 +4,9 @@
   "title": "International Survivor of Suicide Loss Community Event",
   "seo_title": "Survivor of Suicide Loss Community Event in Republic, MO",
   "description": "This is an in-person community event where people share stories and support others in the suicide loss survivor community. It is co-sponsored by the nonprofit Project Chelsie. It takes place on November 21, 2026 (Time TBD) at Republic Branch Library, 921 North Lindsey Avenue in Republic, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-21",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/international-survivor-of-suicide-loss-community-event-tickets-2004827385679"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "international-survivor-of-suicide-loss-community-event-2026-11-21",
   "city_slug": "republic",
   "path": "/events/republic/international-survivor-of-suicide-loss-community-event-2026-11-21/",

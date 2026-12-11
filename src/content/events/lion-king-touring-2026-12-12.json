@@ -4,6 +4,9 @@
   "title": "The Lion King (Touring)",
   "seo_title": "The Lion King Touring Production",
   "description": "This is a touring stage production of Disney's The Lion King, which you attend as a live theater performance. The facts provided don't include ticket prices or other details about the show.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-13T01:30:00+00:00",
   "end": "2026-12-13T03:30:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/the-lion-king-touring/210003710337457"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "lion-king-touring-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/lion-king-touring-2026-12-12/",

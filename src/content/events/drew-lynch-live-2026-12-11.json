@@ -2,8 +2,11 @@
   "id": "1addddf8-dea6-40af-83d5-4acee7f40494",
   "slug": "drew-lynch-live",
   "title": "Drew Lynch Live",
-  "seo_title": "Drew Lynch Live at Springfield Comedy Club, Dec 11",
-  "description": "Drew Lynch Live is a stand-up comedy show featuring personal stories and stutter humor with an uplifting, self-aware tone. It takes place Friday, December 11, 2026 at 7:00 PM at Springfield Comedy Club, 420 W College St in Springfield, MO.",
+  "seo_title": "Drew Lynch Live Stand-Up Comedy in Springfield, MO",
+  "description": "Watch Drew Lynch perform a live stand-up set of personal stories and self-aware humor, including jokes about his stutter. The tone is uplifting and heartfelt, so it suits grown-up comedy fans looking for an inspirational night out.",
+  "display_title": "Drew Lynch Live",
+  "hook": "Watch stand-up built on personal stories and stutter humor, with an uplifting, heartfelt tone from comedian Drew Lynch.",
+  "suits": "adults",
   "start": "2026-12-12T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/drew-lynch-live/200030691274932"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "drew-lynch-live-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/drew-lynch-live-2026-12-11/",
