@@ -2,8 +2,8 @@
   "id": "0a11e842-d65c-4655-9c3e-474d7cb240f0",
   "slug": "the-royal-ballet-presents-the-nutcracker-2026-at-moxie-cinema",
   "title": "The Royal Ballet Presents The Nutcracker 2026 at Moxie Cinema",
-  "seo_title": "The Royal Ballet Presents The Nutcracker 2026",
-  "description": "This is a screening of The Royal Ballet's production of The Nutcracker, shown on the big screen as a holiday film and ballet performance. Come watch the classic holiday ballet in a cinema setting.",
+  "seo_title": "The Royal Ballet's The Nutcracker 2026 Screening",
+  "description": "This is a cinema screening of The Royal Ballet's The Nutcracker, Peter Wright's classic holiday production set to Tchaikovsky's orchestral score with period designs by Julia Trevelyan Oman. It is part of the Moxie: On Stage series, which shows performances from stages around the world, and a second screening is scheduled for Tuesday, December 22 at 7pm. Tickets are $20 for adults and $15 for students and Moxie Members, and the program runs about 2 hours 10 minutes with one interval.",
   "start": "2026-12-13T23:00:00+00:00",
   "end": "2026-12-14T00:00:00+00:00",
   "timezone": "America/Chicago",
@@ -20,14 +20,14 @@
     "arts-and-theater",
     "holiday"
   ],
-  "price": null,
-  "is_free": null,
+  "price": "$20 adults, $15 students and Moxie Members",
+  "is_free": false,
   "registration_url": "https://allevents.in/springfield/the-royal-ballet-presents-the-nutcracker-2026-at-moxie-cinema/80002139589712",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4yLmFsbGV2ZW50cy5pbi90aHVtYnMvdGh1bWI2YjBiMjAzY2YwZGZmLmpwZw.avif",
   "source_urls": [
     "https://allevents.in/springfield/the-royal-ballet-presents-the-nutcracker-2026-at-moxie-cinema/80002139589712"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "royal-ballet-presents-nutcracker-at-moxie-cinema-2026-12-13",
   "city_slug": "springfield",
   "path": "/events/springfield/royal-ballet-presents-nutcracker-at-moxie-cinema-2026-12-13/",

@@ -1,0 +1,33 @@
+{
+  "id": "0ae6f2e8-646a-429f-bfac-43935154a5c2",
+  "slug": "ctrl-muscle-saturday-dec-19-springfield",
+  "title": "CTRL MUSCLE · Saturday Dec 19 · Springfield",
+  "seo_title": "CTRL MUSCLE Night at CTRL Nightclub",
+  "description": "CTRL MUSCLE is a late-night live music event hosted by CTRL Nightclub, running from the evening into the early hours of the next morning. Guests can come out for a night of live music in a nightclub setting. No further details about the lineup or tickets are listed.",
+  "start": "2026-12-20T03:00:00+00:00",
+  "end": "2026-12-20T07:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "CTRL Nightclub",
+  "address": "311 S Patton Ave, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "CTRL Nightclub",
+    "website": "https://allevents.in/org/ctrl-nightclub/28263591"
+  },
+  "categories": [
+    "live-music"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/ctrl-muscle-%C2%B7-saturday-dec-19-%C2%B7-springfield/100002004931248335",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80MTUwZjlkNDdmYWQ3ODM0ZTY0MzkzZWY0NjIyODdlNTNlOWYxZjUzODhkMDI4Yzg0MjYxYTA2ZWYxMTM1MDVmLXJpbWctdzEyMDAtaDYwMC1kYzE4MDgxOC1nbWlyLmpwZz92PTE3OTUwMDYwMjQ.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/ctrl-muscle-%C2%B7-saturday-dec-19-%C2%B7-springfield/100002004931248335"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "ctrl-muscle-saturday-dec-19-springfield-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/ctrl-muscle-saturday-dec-19-springfield-2026-12-19/",
+  "action_type": "details"
+}

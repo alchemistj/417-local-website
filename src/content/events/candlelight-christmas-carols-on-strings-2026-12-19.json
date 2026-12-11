@@ -1,14 +1,14 @@
 {
   "id": "01525a87-3e0d-4be3-8d44-c53406511a5d",
-  "slug": "candlelight-christmas-carols-on-strings-in-springfield-tickets",
-  "title": "Candlelight: Christmas Carols on Strings in Springfield - Tickets",
-  "seo_title": "Candlelight: Christmas Carols on Strings Concert",
-  "description": "This is a 60-minute live concert of Christmas carols performed on strings under candlelight, presented as a tribute concert experience that is not affiliated with or endorsed by any artist or their representatives. It is for ages 8 and older, and anyone under 16 must be accompanied by an adult. Doors open 30 minutes before the show with no entry once it starts, and seating is assigned first come, first served in each zone.",
+  "slug": "candlelight-christmas-carols-on-strings",
+  "title": "Candlelight: Christmas Carols on Strings",
+  "seo_title": "Candlelight: Christmas Carols on Strings",
+  "description": "A candlelit live concert featuring Christmas carols performed on strings, part of the Candlelight series of multi-sensory musical experiences in unique locations. It is for ages 8 and older, and anyone under 16 must be accompanied by an adult. Doors open 30 minutes before the show and there is no entry once it starts; seating is assigned first come, first served within each zone, and the venue is ADA compliant.",
   "start": "2026-12-20T02:45:00+00:00",
-  "end": "2026-12-20T03:45:00+00:00",
+  "end": "2026-12-21T00:30:00+00:00",
   "timezone": "America/Chicago",
   "venue": "Stone Chapel at Drury University, Drury University, 900 N Benton Ave, Springfield, MO 65802, Springfield, 65802, Springfield, US",
-  "address": "900 N Benton Ave, Springfield, MO 65802-3712, United States, Springfield, MO",
+  "address": "Drury University, 900 N Benton Ave, Springfield, MO 65802, Springfield// 65802, Springfield, MO",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
@@ -16,19 +16,19 @@
     "website": "https://allevents.in/org/fever/8974057"
   },
   "categories": [
-    "holiday",
     "live-music",
-    "arts-and-theater"
+    "arts-and-theater",
+    "holiday"
   ],
   "price": null,
   "is_free": null,
-  "registration_url": "https://allevents.in/springfield/candlelight-christmas-carols-on-strings-in-springfield-tickets/200031182685701",
-  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xNzFhMjkzNjdkNDllNGE0N2NmMGIyNDQwYWRiYzhjMDhmYzIzNjBmYTczOGFlOGZkZTg1M2ZmYmQ5ZWYwYTcwLXJpbWctdzc2OC1oNzY4LWRjMjgxODA4LWdtaXI_dj0xNzk2MTIxNDgw.avif",
+  "registration_url": "https://allevents.in/springfield/candlelight-christmas-carols-on-strings/2700030036628341",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82NWFlZWZmMC1mNDVmLTExZjEtYTNhNC00ZDAyYWQ2ODA4MmUtcmltZy13NTUwLWg1NTAtZGMwODA4MDgtZ21pci5qcGc_dj0xNzk2ODgyNTk5.avif",
   "source_urls": [
     "https://allevents.in/springfield/candlelight-christmas-carols-on-strings/2700030036628341",
     "https://allevents.in/springfield/candlelight-christmas-carols-on-strings-in-springfield-tickets/200031182685701"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "candlelight-christmas-carols-on-strings-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/candlelight-christmas-carols-on-strings-2026-12-19/",

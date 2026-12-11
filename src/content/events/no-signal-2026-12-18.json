@@ -1,0 +1,33 @@
+{
+  "id": "e8f4d6fc-0f9c-4b6d-86e0-bf24fa5439f7",
+  "slug": "no-signal",
+  "title": "NO SIGNAL….",
+  "seo_title": "NO SIGNAL…. Underground House & Techno Night",
+  "description": "NO SIGNAL…. is a late-night dance event dedicated to deep and dark underground house and techno. Come to listen to the music and dance through the evening, which runs past midnight.",
+  "start": "2026-12-19T03:00:00+00:00",
+  "end": "2026-12-19T07:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "The Regency Live",
+  "address": "307 Park Central East, Springfield, MO, 65806",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/no-signal-tickets-2005668050129",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198955807%2F384535808383%2F1%2Foriginal.20261201-004324?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=1%2C124%2C1268%2C634&s=d1614f9f5f99f4541a5bb15be8257279",
+  "source_urls": [
+    "https://www.eventbrite.com/e/no-signal-tickets-2005668050129"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "no-signal-2026-12-18",
+  "city_slug": "springfield",
+  "path": "/events/springfield/no-signal-2026-12-18/",
+  "action_type": "details"
+}

@@ -3,7 +3,7 @@
   "slug": "next-to-normal-a-reunion-benefit-added-performance",
   "title": "Next to Normal: A Reunion Benefit - ADDED PERFORMANCE",
   "seo_title": "Next to Normal: A Reunion Benefit Added Performance",
-  "description": "This is an added performance of Next to Normal: A Reunion Benefit, presented by High Tide Theatrical. Attendees can watch the show, which is staged as a benefit event. No price or reservation details are listed.",
+  "description": "This is an added performance of Next to Normal, a fully staged revival in which the original 2024 cast and director reunite, with new technical elements and fresh designs, as a benefit for High Tide Theatrical. It is recommended for PG-13 audiences because of mature themes and language. Tickets are $36 for adults, $30 for students, seniors, or military, and $20 for Student Rush / College Night; seating is general admission, and season tickets and passes cannot be redeemed for admission.",
   "start": "2026-12-13T20:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -16,16 +16,17 @@
     "website": "https://allevents.in/org/high-tide-theatrical/22105906"
   },
   "categories": [
-    "arts-and-theater"
+    "arts-and-theater",
+    "community"
   ],
-  "price": null,
-  "is_free": null,
+  "price": "Adult $36; Student, Senior, or Military $30; Student Rush / College Night $20",
+  "is_free": false,
   "registration_url": "https://allevents.in/springfield/next-to-normal-a-reunion-benefit-added-performance/200031011425237",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82MjYzZTYwYTFjYzAxZDRkYWY1NDgyNDc4MDBhYTRjNmRhMDllY2E0OTExOTI0OGQ3ZWRlOTAwNTQwYTM4YjEzLXJpbWctdzEyMDAtaDY3NS1kYzk4ODhhOC1nbWlyP3Y9MTc5NDIyNTkzNw.avif",
   "source_urls": [
     "https://allevents.in/springfield/next-to-normal-a-reunion-benefit-added-performance/200031011425237"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "next-to-normal-reunion-benefit-added-performance-2026-12-13",
   "city_slug": "springfield",
   "path": "/events/springfield/next-to-normal-reunion-benefit-added-performance-2026-12-13/",

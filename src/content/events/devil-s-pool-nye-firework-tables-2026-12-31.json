@@ -2,8 +2,8 @@
   "id": "fe7f748e-f2c6-4644-b23c-7523b2c700f4",
   "slug": "devils-pool-nye-firework-tables",
   "title": "Devil’s Pool NYE Firework Tables",
-  "seo_title": "Devil's Pool NYE Firework Tables",
-  "description": "This is a New Year's Eve celebration with prepaid reserved seating on the Devil's Pool Patio, which is described as offering some of the best views of the night. Each table includes a snack basket. Reserved tables are prepaid, so book ahead to hold a spot.",
+  "seo_title": "Devil’s Pool NYE Firework Tables",
+  "description": "This is a New Year’s Eve celebration with prepaid reserved table seating on the Devil’s Pool Patio, where you can watch the fireworks with some of the best views of the night. Each table includes a snack basket. It suits anyone looking to ring in the new year with a reserved spot.",
   "start": "2027-01-01T05:00:00+00:00",
   "end": "2027-01-01T06:00:00+00:00",
   "timezone": "America/Chicago",
@@ -16,7 +16,8 @@
     "website": null
   },
   "categories": [
-    "holiday"
+    "holiday",
+    "festivals"
   ],
   "price": null,
   "is_free": null,
@@ -25,7 +26,7 @@
   "source_urls": [
     "https://bigcedar.com/event/devils-pool-nye-firework-tables"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "devil-s-pool-nye-firework-tables-2026-12-31",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/devil-s-pool-nye-firework-tables-2026-12-31/",

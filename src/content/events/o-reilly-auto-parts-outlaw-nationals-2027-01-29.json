@@ -2,8 +2,8 @@
   "id": "7d45a65c-b23e-4261-be65-7d7b836ae319",
   "slug": "oreilly-auto-parts-outlaw-nationals",
   "title": "O'Reilly Auto Parts Outlaw Nationals",
-  "seo_title": "O'Reilly Auto Parts Outlaw Nationals",
-  "description": "The O'Reilly Auto Parts Outlaw Nationals is a two-day event presented by the Ozark Empire Fair, running Friday into Saturday. The listing doesn't give further details on what takes place, so check with the organizer for the schedule and ticket information.",
+  "seo_title": "O'Reilly Auto Parts Outlaw Nationals Monster Trucks",
+  "description": "This is a two-night monster truck and Tuff Truck show where you watch six of the nation's top monster trucks, including Tailgator, Twisted Addiction, Black Stallion, Overkill Evolution, Raminator and Rademption, along with Tuff Trucks in Pro and Stock classes. It suits families and motorsports fans, and owners who want to enter a Tuff Truck can call 417-887-9400. Tickets are sold online and at area O'Reilly Auto Parts stores with no ticket fee, gates open at 6 pm, and a Mighty Monster bus ride experience is available for $15.",
   "start": "2027-01-30T01:30:00+00:00",
   "end": "2027-01-31T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -16,16 +16,17 @@
     "website": "https://allevents.in/org/ozark-empire-fair/9555542"
   },
   "categories": [
-    "festivals"
+    "sports",
+    "family"
   ],
   "price": null,
   "is_free": null,
-  "registration_url": "https://allevents.in/springfield/oreilly-auto-parts-outlaw-nationals/200031123681732",
+  "registration_url": "https://www.ozarkempirefair.com/p/buytickets",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEwL2Jhbm5lcnMvMmE5N2FkZWM4NjZlMDNmZmY5ZGFiNmZhZjM4OGU3NjVmZTY3MjUxNTU5MDMxN2YyYWM0YWE4NGI1ZmU0YTFmNy1yaW1nLXcxMjAwLWg2NzgtZGMwODA4MDgtZ21pcj92PTE3OTU1ODk0OTE.avif",
   "source_urls": [
     "https://allevents.in/springfield/oreilly-auto-parts-outlaw-nationals/200031123681732"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "o-reilly-auto-parts-outlaw-nationals-2027-01-29",
   "city_slug": "springfield",
   "path": "/events/springfield/o-reilly-auto-parts-outlaw-nationals-2027-01-29/",

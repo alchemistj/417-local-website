@@ -3,11 +3,10 @@
   "slug": "mission-junk-removal-ribbon-cutting",
   "title": "Mission Junk Removal Ribbon Cutting",
   "seo_title": "Mission Junk Removal Ribbon Cutting",
-  "description": "This is a ribbon cutting ceremony for Mission Junk Removal, where attendees can gather to mark the occasion. The event is hosted by Victory Mission. No other details about the program are listed.",
-  "start": "2026-12-16",
+  "description": "A ribbon cutting to celebrate Mission Junk Removal, a new social enterprise run by Victory Mission. Its pickups create work experience and second chances for men in Springfield who are leaving homelessness, addiction, or incarceration. The ribbon cutting is followed by refreshments.",
+  "start": "2026-12-16T22:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
-  "time_tbd": true,
   "venue": "1715 N Boonville Ave, Springfield, MO 65803-2754, United States",
   "address": "1715 N Boonville Ave, Springfield, MO 65803-2754, United States, Springfield, MO",
   "city": "Springfield",
@@ -17,7 +16,9 @@
     "website": "https://allevents.in/org/victory-mission/12703915"
   },
   "categories": [
-    "networking"
+    "entrepreneurship",
+    "networking",
+    "community"
   ],
   "price": null,
   "is_free": null,
@@ -26,7 +27,7 @@
   "source_urls": [
     "https://allevents.in/springfield/mission-junk-removal-ribbon-cutting/200031198460527"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "mission-junk-removal-ribbon-cutting-2026-12-16",
   "city_slug": "springfield",
   "path": "/events/springfield/mission-junk-removal-ribbon-cutting-2026-12-16/",

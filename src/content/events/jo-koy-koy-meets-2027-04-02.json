@@ -2,8 +2,8 @@
   "id": "c6492430-09ad-4612-bca6-d51c719b1864",
   "slug": "jo-koy-koy-meets-world-tour",
   "title": "JO KOY – Koy Meets World Tour",
-  "seo_title": "Jo Koy: Koy Meets World Tour Stand-Up Comedy",
-  "description": "Jo Koy brings his Koy Meets World Tour for an evening of stand-up comedy, known for energetic storytelling and humor about family, culture and everyday life. Koy has seven stand-up specials on Comedy Central and Netflix, including Jo Koy: Live From Brooklyn, and has appeared in Easter Sunday, Haunted Mansion and Leo. Tickets are $42.50–$128 plus applicable fees, and should be bought only from HammonsHall.com or MissouriStateTix.com.",
+  "seo_title": "Jo Koy – Koy Meets World Tour Stand-Up Comedy",
+  "description": "This is a stand-up comedy show by Jo Koy on his Koy Meets World Tour, known for energetic storytelling and humor about family, culture and everyday life. Koy has sold out major venues worldwide, including Madison Square Garden, The Forum and O2 Arena. Tickets run $42.50 to $128, and official tickets are sold only through HammonsHall.com or MissouriStateTix.com.",
   "start": "2027-04-03T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -12,7 +12,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Juanita K. Hammons Hall for the Performing Arts",
+    "name": "Missouri State University",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -20,14 +20,14 @@
     "comedy",
     "arts-and-theater"
   ],
-  "price": "$42.50–$128 (all tickets plus applicable fees)",
+  "price": "$42.50–$128",
   "is_free": false,
   "registration_url": "https://www.hammonshall.com/viewshow.aspx?ID=4088",
   "image_url": null,
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4088"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "jo-koy-koy-meets-2027-04-02",
   "city_slug": "springfield",
   "path": "/events/springfield/jo-koy-koy-meets-2027-04-02/",

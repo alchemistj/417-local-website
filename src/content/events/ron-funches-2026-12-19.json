@@ -2,19 +2,18 @@
   "id": "7699efc3-dc0f-49e7-be2b-b2c57ccc0865",
   "slug": "ron-funches",
   "title": "Ron Funches",
-  "seo_title": "Ron Funches at Springfield Comedy Club, Dec 19, 2026",
-  "description": "Ron Funches is a comedy show where you can watch a live stand-up performance. It takes place on December 19, 2026, with the time to be determined, at Springfield Comedy Club, 420 W College St in Springfield, MO.",
-  "start": "2026-12-19",
-  "end": null,
+  "seo_title": "Ron Funches Live Comedy Show",
+  "description": "Ron Funches is a live stand-up comedy show where you settle in for a night of jokes and laughs. The facts available don't list ticket prices or an intended audience.",
+  "start": "2026-12-20T00:00:00+00:00",
+  "end": "2026-12-20T04:45:00+00:00",
   "timezone": "America/Chicago",
-  "time_tbd": true,
   "venue": "Springfield Comedy Club",
   "address": "420 W College St, Springfield, MO 65806, US, Springfield, MO",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Seat Geek",
-    "website": "https://allevents.in/org/seat-geek/24201561"
+    "name": null,
+    "website": null
   },
   "categories": [
     "comedy"
@@ -26,7 +25,7 @@
   "source_urls": [
     "https://allevents.in/springfield/ron-funches/3200030369423558"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "ron-funches-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/ron-funches-2026-12-19/",

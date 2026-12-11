@@ -1,0 +1,33 @@
+{
+  "id": "032de43a-8df9-444c-8a27-9f1085e41f42",
+  "slug": "springfield-veteran-job-fair-springfield-career-fair",
+  "title": "Springfield Veteran Job Fair - Springfield Career Fair",
+  "seo_title": "Springfield Veteran Job Fair",
+  "description": "This is a veteran job fair and career fair where job seekers can meet employers who are hiring in the Springfield area. It is aimed at veterans looking for work and at employers recruiting. Details on admission and registration are not listed.",
+  "start": "2027-01-06T17:00:00+00:00",
+  "end": "2027-01-06T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Springfield",
+  "address": "Job Fair, Springfield, MO, 65806",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/springfield-veteran-job-fair-springfield-career-fair-registration-2006341120300",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195775566%2F211523508959%2F1%2Foriginal.20261014-130441?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=332658f754448504d485858696228264",
+  "source_urls": [
+    "https://www.eventbrite.com/e/springfield-veteran-job-fair-springfield-career-fair-registration-2006341120300"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "springfield-veteran-job-fair-springfield-career-fair-2027-01-06",
+  "city_slug": "springfield",
+  "path": "/events/springfield/springfield-veteran-job-fair-springfield-career-fair-2027-01-06/",
+  "action_type": "register"
+}

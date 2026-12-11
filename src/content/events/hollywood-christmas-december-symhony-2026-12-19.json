@@ -1,0 +1,34 @@
+{
+  "id": "5aa9d5d8-4722-4945-859e-cc054e104cf7",
+  "slug": "a-hollywood-christmas-december-symhony",
+  "title": "A Hollywood Christmas - December Symhony",
+  "seo_title": "A Hollywood Christmas - December Symphony Concert",
+  "description": "A Hollywood Christmas is a holiday symphony concert presented by the Springfield Symphony Orchestra, where you can sit back and enjoy live orchestral music in the spirit of the season. It is part of the orchestra's current run of upcoming events, and a seat map is available to help you choose where to sit.",
+  "start": "2026-12-20T01:30:00+00:00",
+  "end": "2026-12-20T03:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Juanita K. Hammons Hall",
+  "address": "Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/a-hollywood-christmas-december-symhony/210003812170844",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy8xNGY1NTkxYThhMWE2N2UyN2QxYWVhMGZmZjM4ODdjYzQ0MDA3MGEyNWM5ZTUyZjJkMjJiYzg1ZjdmMGI2OWJiLXJpbWctdzEwMjQtaDU3Ni1kY2Y4ZjhmOC1nbWlyLmpwZz92PTE3OTY5MTgwNDQ.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/a-hollywood-christmas-december-symhony/210003812170844"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "hollywood-christmas-december-symhony-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/hollywood-christmas-december-symhony-2026-12-19/",
+  "action_type": "details"
+}

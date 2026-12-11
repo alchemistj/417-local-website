@@ -1,0 +1,33 @@
+{
+  "id": "23dbfbd5-0c4d-493f-88ac-fa4cce894aa5",
+  "slug": "springfield-healthcare-job-fair-springfield-career-fair",
+  "title": "Springfield Healthcare Job Fair - Springfield Career Fair",
+  "seo_title": "Springfield Healthcare Job Fair and Career Fair",
+  "description": "This is a healthcare job fair where you can meet with hiring teams and explore job openings in the Springfield area. It is aimed at job seekers interested in healthcare careers, and it is listed as a career fair for employers who are hiring.",
+  "start": "2027-01-22T17:00:00+00:00",
+  "end": "2027-01-22T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Springfield",
+  "address": "Job Fair, Springfield, MO, 65806",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/springfield-healthcare-job-fair-springfield-career-fair-registration-2006101140514",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195782168%2F211523508959%2F1%2Foriginal.20261014-142705?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=76fc7eecd22ca4934436355907216bee",
+  "source_urls": [
+    "https://www.eventbrite.com/e/springfield-healthcare-job-fair-springfield-career-fair-registration-2006101140514"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "springfield-healthcare-job-fair-springfield-career-fair-2027-01-22",
+  "city_slug": "springfield",
+  "path": "/events/springfield/springfield-healthcare-job-fair-springfield-career-fair-2027-01-22/",
+  "action_type": "register"
+}

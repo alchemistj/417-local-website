@@ -2,8 +2,8 @@
   "id": "b8bc2ac7-aa8c-4580-a56c-bb41d4d86668",
   "slug": "paris-week",
   "title": "Paris Week",
-  "seo_title": "Paris Week: Parisian Food, Crepes & Photo Booth",
-  "description": "Paris Week is a 7th annual celebration of all things Parisian, with vendors offering freshly baked macarons, baguettes and Parisian sandwiches, sweet and savory crepes from La Creperie de Marche, cocktails, coffee, and a Paris-themed photo booth. Admission is free, and the event is tagged as family-friendly with live music, arts and community activities.",
+  "seo_title": "Paris Week: 7th Annual Parisian Celebration",
+  "description": "Paris Week is a 7th annual celebration of all things Parisian, with vendors serving freshly baked macarons, baguettes and Parisian sandwiches, sweet and savory crepes from La Creperie de Marche, plus cocktails and coffee. You can also pose at a Paris-themed photo booth. It's a chance to brighten a dull winter day with a taste of Paris without leaving town.",
   "start": "2027-02-13T16:00:00+00:00",
   "end": "2027-02-13T20:00:00+00:00",
   "timezone": "America/Chicago",
@@ -23,16 +23,16 @@
     "family",
     "food-and-drink"
   ],
-  "price": "Free admittance",
-  "is_free": true,
+  "price": null,
+  "is_free": null,
   "registration_url": "https://happeningnext.com/event/paris-week-eid3a0efaoo8i",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wY2E4MTAxNTYxN2JiZTkxM2EwMWMwYTg0NzVlYWEzNTcxYTI0ZGUyMTlkZDYzMjk0ZWViZTk5NzZkYjEwNmIwLXJpbWctdzEyMDAtaDY3NS1kY2Y4YzgzOC1nbWlyP3Y9MTc5NjY4MjE0Ng.avif",
   "source_urls": [
     "https://happeningnext.com/event/paris-week-eid3a0efaoo8i"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "paris-week-2027-02-13",
   "city_slug": "joplin",
   "path": "/events/joplin/paris-week-2027-02-13/",
-  "action_type": "show_up"
+  "action_type": "details"
 }

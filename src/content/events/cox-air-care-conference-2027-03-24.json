@@ -1,0 +1,33 @@
+{
+  "id": "a8a3d10a-ed3c-4d38-8520-9f676ff308fe",
+  "slug": "cox-air-care-conference",
+  "title": "Cox Air Care Conference",
+  "seo_title": "Cox Air Care Conference 2027",
+  "description": "The Cox Air Care Conference is a one-day conference featuring a line-up of topics on the care of prehospital and trauma patients. Attendees come to hear the sessions and learn about caring for patients before they reach the hospital and in trauma situations.",
+  "start": "2027-03-24T12:30:00+00:00",
+  "end": "2027-03-24T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Hilton Garden Inn Springfield, MO",
+  "address": "4155 South Nature Center Way, Springfield, MO, 65804",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "family"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/cox-air-care-conference-tickets-2005051106835",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F913078063%2F163464018068%2F1%2Foriginal.20241206-194104?crop=focalpoint&fit=crop&w=300&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5f54c7072111b6e8c31556b5372b0e01",
+  "source_urls": [
+    "https://www.eventbrite.com/e/cox-air-care-conference-tickets-2005051106835"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "cox-air-care-conference-2027-03-24",
+  "city_slug": "springfield",
+  "path": "/events/springfield/cox-air-care-conference-2027-03-24/",
+  "action_type": "details"
+}

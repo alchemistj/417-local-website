@@ -1,0 +1,34 @@
+{
+  "id": "94b02e6e-e0fe-4add-87d7-571b82bd5a17",
+  "slug": "arkansauce-the-mistletoe-meltdown-tour",
+  "title": "Arkansauce: The Mistletoe Meltdown Tour",
+  "seo_title": "Arkansauce: The Mistletoe Meltdown Tour",
+  "description": "The Mistletoe Meltdown Tour is a holiday-themed comedy show featuring Arkansauce. Come out for an evening of seasonal laughs and live entertainment.",
+  "start": "2026-12-20T02:00:00+00:00",
+  "end": "2026-12-20T04:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Regency - MO",
+  "address": "Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "TheEventScene",
+    "website": "https://allevents.in/org/theeventscene/25378843"
+  },
+  "categories": [
+    "comedy",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/arkansauce-the-mistletoe-meltdown-tour/210001934001214",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9hODhmYTU1NzNkOTM4ZDZmMmNiMDEwMDE2YTEzMjYwY2U0ODk1OWFhMjVjYzk3NDViZTkyNmQ4ZWZiZjIwZTRmLXJpbWctdzEwMjQtaDU3Ni1kYzI4MjgyOC1nbWlyLmpwZz92PTE3OTY5MTgwNDQ.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/arkansauce-the-mistletoe-meltdown-tour/210001934001214"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "arkansauce-mistletoe-meltdown-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/arkansauce-mistletoe-meltdown-2026-12-19/",
+  "action_type": "details"
+}

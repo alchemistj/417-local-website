@@ -1,0 +1,33 @@
+{
+  "id": "4f3825c7-5924-4b0a-9667-0613f4e80b32",
+  "slug": "an-evening-with-sucre",
+  "title": "An Evening with Sucré",
+  "seo_title": "An Evening with Sucré – Jubilee Concert Series",
+  "description": "An intimate live concert featuring Sucré (Stacy King), part of SGFCO's Jubilee concert series. King is an American singer, producer, and songwriter who co-founded the indie pop band Eisley in the early 2000s and later released her first solo album, \"A Minor Bird,\" in 2012. Tickets are $30, doors open at 7PM with music at 7:30PM, and parking is on the south side of the building with entry through the back.",
+  "start": "2026-12-13T01:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "875 Drury Lane, Springfield, MO",
+  "address": "829 Drury Ln, Springfield, MO 65806, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "SGFCO",
+    "website": "https://allevents.in/org/sgfco/16611027"
+  },
+  "categories": [
+    "live-music"
+  ],
+  "price": "$30",
+  "is_free": false,
+  "registration_url": "https://www.thesgf.co/",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8wZWJmM2M1OGMwMjEwZDYyYTVhODgzOWUxOTBiYTExNTkwMDc2N2MwYjc2MmE1OWFlZmY4MDE4Njc0YWE1ZGU3LXJpbWctdzEyMDAtaDYyOC1kY2M4MDgwOC1nbWlyP3Y9MTc5NjI4ODI0Mw.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/an-evening-with-sucr%C3%A9/200031198459723"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "evening-with-sucre-2026-12-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/evening-with-sucre-2026-12-12/",
+  "action_type": "details"
+}

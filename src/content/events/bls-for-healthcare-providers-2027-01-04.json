@@ -1,0 +1,33 @@
+{
+  "id": "8ab2b09a-d2fb-45ce-bd37-63970a6b48cc",
+  "slug": "bls-for-healthcare-providers",
+  "title": "BLS for Healthcare Providers",
+  "seo_title": "BLS for Healthcare Providers: AHA CPR & AED Course",
+  "description": "This is an American Heart Association Basic Life Support (BLS) Provider Course where you learn lifesaving CPR and AED skills through in-person, hands-on training. It is designed for healthcare professionals.",
+  "start": "2027-01-04T14:00:00+00:00",
+  "end": "2027-01-04T18:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Cox North Hospital",
+  "address": "1423 North Jefferson Avenue, Springfield, MO, 65802",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "professional-development"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/bls-for-healthcare-providers-tickets-1993486758558",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190907671%2F42710748964%2F1%2Foriginal.20260812-171003?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.057&fp-y=0.5&s=67046a50eed243afe7c7e7236b633127",
+  "source_urls": [
+    "https://www.eventbrite.com/e/bls-for-healthcare-providers-tickets-1993486758558"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "bls-for-healthcare-providers-2027-01-04",
+  "city_slug": "springfield",
+  "path": "/events/springfield/bls-for-healthcare-providers-2027-01-04/",
+  "action_type": "details"
+}

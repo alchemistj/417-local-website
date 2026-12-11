@@ -1,0 +1,33 @@
+{
+  "id": "2780a7cf-6632-4acf-8c3a-5d362c65764b",
+  "slug": "the-glo-market",
+  "title": "The GLO Market",
+  "seo_title": "The GLO Market – Community Market by The GLO Center",
+  "description": "The GLO Market is a community market hosted by The GLO Center, where you can come by, browse, and connect with others in the community. The facts available don't include details on vendors, pricing, or reservations.",
+  "start": "2026-12-19T18:00:00+00:00",
+  "end": "2026-12-19T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "518 E Commercial St, Springfield, MO, United States, Missouri 65803",
+  "address": "518 E Commercial St, Springfield, MO 65803-2946, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "The GLO Center",
+    "website": "https://allevents.in/org/the-glo-center/2870531"
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/the-glo-market/200031207900229",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy84ODEwMDk3MmI3ZjdkN2VhOGYyZTczNmIyYjI4NDQ2NjNlN2UxNzVjZjJhMjU3YTg4NDc2NzBiNjVjOWNhYjg0LXJpbWctdzEyMDAtaDY3Ni1kY2Y4ZjhmOC1nbWlyP3Y9MTc5NjM5NDI2OQ.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/the-glo-market/200031207900229"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "glo-market-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/glo-market-2026-12-19/",
+  "action_type": "details"
+}

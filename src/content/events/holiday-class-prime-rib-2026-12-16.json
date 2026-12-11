@@ -1,0 +1,33 @@
+{
+  "id": "10e0d49e-7d2e-4871-8cfd-28f521985646",
+  "slug": "holiday-class-prime-rib",
+  "title": "Holiday Class: Prime Rib!",
+  "seo_title": "Holiday Class: Prime Rib! with Pits N Grills",
+  "description": "Holiday Class: Prime Rib! is a holiday-themed cooking class hosted by Pits N Grills. Attendees can join in to learn about preparing prime rib for the season.",
+  "start": "2026-12-17T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "1920 E Sunshine St, Springfield, MO, United States, Missouri 65804",
+  "address": "1920 E Sunshine St, Springfield, MO 65804-1504, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Pits N Grills",
+    "website": "https://allevents.in/org/pits-n-grills/13263187"
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/holiday-class-prime-rib/200030980582320",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy82MWNiOGZkMTNlZjNiMTgzM2UwMzM3ZjczZjc5MDI0MjUzYzdiMDRjODI5ZjdlZGE1MmNjZjc4NDM5Y2ZkNzY3LXJpbWctdzUwMC1oMjYxLWRjMTgwODA4LWdtaXI_dj0xNzkzOTM1NjM5.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/holiday-class-prime-rib/200030980582320"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "holiday-class-prime-rib-2026-12-16",
+  "city_slug": "springfield",
+  "path": "/events/springfield/holiday-class-prime-rib-2026-12-16/",
+  "action_type": "details"
+}

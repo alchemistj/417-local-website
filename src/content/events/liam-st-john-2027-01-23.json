@@ -1,0 +1,33 @@
+{
+  "id": "ccf2d51a-82c7-40a0-8716-3a27863ccc4f",
+  "slug": "liam-st-john",
+  "title": "Liam St. John",
+  "seo_title": "Liam St. John Comedy Show",
+  "description": "Liam St. John is a live comedy show where you can come watch a stand-up performance. It is a night of comedy for anyone looking for an evening of laughs out.",
+  "start": "2027-01-24T03:00:00+00:00",
+  "end": "2027-01-24T05:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Regency - MO",
+  "address": "Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "comedy"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/liam-st-john/210002088237645",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy80YzE1YjEwYjI5ODY3MDBiNzJlMDVhYTllYTYyNjYwMDdjZmU4MDVlMDU1MGVhZDdkYTE2Y2VkOTlmMmNlY2U5LXJpbWctdzEwMjQtaDU3Ni1kYzM4MzgyOC1nbWlyLmpwZz92PTE3OTY5MTgxNjM.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/liam-st-john/210002088237645"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "liam-st-john-2027-01-23",
+  "city_slug": "springfield",
+  "path": "/events/springfield/liam-st-john-2027-01-23/",
+  "action_type": "details"
+}

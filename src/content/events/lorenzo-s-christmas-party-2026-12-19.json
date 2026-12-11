@@ -1,0 +1,33 @@
+{
+  "id": "1968f992-52f8-472e-808b-bca80e9cac48",
+  "slug": "lorenzos-christmas-party",
+  "title": "Lorenzo's Christmas Party",
+  "seo_title": "Lorenzo's Christmas Party | Lorenzos Italian Experience",
+  "description": "Lorenzo's Christmas Party is a holiday celebration hosted by Lorenzos Italian Experience. Join in for an evening of seasonal festivities. No further details on activities or admission have been shared.",
+  "start": "2026-12-20T00:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "307 s Jefferson Ave, Springfield, MO, United States, Missouri 65806",
+  "address": "307 S Jefferson Ave, Springfield, MO 65806-2459, United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Lorenzos Italian Experience",
+    "website": "https://allevents.in/org/lorenzos-italian-experience/28395228"
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/lorenzos-christmas-party/200031249369442",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9lMDE1MTg1MzIzNDRjMTAxODlmMmE4Y2I2NzVjMjAzYzNlZmEwZmUwZDI1MDFjMWFkMzhiNDAxN2U3NzdiZTBmLXJpbWctdzk2MC1oNTQwLWRjMzgxODA4LWdtaXI_dj0xNzk2NzgyMzYy.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/lorenzos-christmas-party/200031249369442"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "lorenzo-s-christmas-party-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/lorenzo-s-christmas-party-2026-12-19/",
+  "action_type": "details"
+}

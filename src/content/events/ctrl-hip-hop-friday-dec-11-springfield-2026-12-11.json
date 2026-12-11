@@ -1,0 +1,33 @@
+{
+  "id": "facfa663-44b3-4157-b47e-01064572aede",
+  "slug": "ctrl-hip-hop-friday-dec-11-springfield",
+  "title": "CTRL: HIP HOP · Friday Dec 11 · Springfield",
+  "seo_title": "CTRL: Hip Hop Night at CTRL Nightclub",
+  "description": "CTRL: HIP HOP is a late-night hip hop event at CTRL Nightclub, where you can go out for music and dancing. It runs into the early hours of the next morning, so plan for a night out.",
+  "start": "2026-12-12T03:00:00+00:00",
+  "end": "2026-12-12T07:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "CTRL Nightclub",
+  "address": "311 S Patton Ave, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "CTRL Nightclub",
+    "website": "https://allevents.in/org/ctrl-nightclub/28263591"
+  },
+  "categories": [
+    "live-music"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/ctrl-hip-hop-%C2%B7-friday-dec-11-%C2%B7-springfield/100002004966724445",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy9mOGIzYWFkMjM1MWYxZThjMTAwYjc3NTY2NGY5NDI0NTk0NmY0ZTI3MWIyZjg2MDI4NGVhZmQyNDU3Njg4NDBkLXJpbWctdzEyMDAtaDYwMC1kYzA4MDgwOC1nbWlyLmpwZz92PTE3OTQ5NjQ5OTk.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/ctrl-hip-hop-%C2%B7-friday-dec-11-%C2%B7-springfield/100002004966724445"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "ctrl-hip-hop-friday-dec-11-springfield-2026-12-11",
+  "city_slug": "springfield",
+  "path": "/events/springfield/ctrl-hip-hop-friday-dec-11-springfield-2026-12-11/",
+  "action_type": "details"
+}

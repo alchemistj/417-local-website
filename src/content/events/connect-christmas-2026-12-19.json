@@ -1,0 +1,33 @@
+{
+  "id": "369c334b-3dcd-43b5-8458-8306fa6028a4",
+  "slug": "a-connect-christmas",
+  "title": "A Connect Christmas",
+  "seo_title": "A Connect Christmas Holiday Event at Connect Church",
+  "description": "A Connect Christmas is a holiday event hosted by Connect Church, running over two days with activities for the Christmas season. Specific activities, pricing, and age details have not been listed, so check with the church for what to expect.",
+  "start": "2026-12-19T22:15:00+00:00",
+  "end": "2026-12-20T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Connect Church",
+  "address": "3536 E Sunshine St, Ste 142,Springfield, Missouri, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Connect Church",
+    "website": "https://allevents.in/org/connect-church/13643253"
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://allevents.in/springfield/a-connect-christmas/200031027665252",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czYvYmFubmVycy8wODAyM2Q5OGRlYjBkYmMzMmFkODk4M2JmNjI4ZTdjYmQ3MWYzZTVhNzMyZDYzZDFlYmUzYzY3YmM1ZDcwZDE1LXJpbWctdzEyMDAtaDQ1Ny1kYzI4MjgxOC1nbWlyP3Y9MTc5NDQ1MTA3Mg.avif",
+  "source_urls": [
+    "https://allevents.in/springfield/a-connect-christmas/200031027665252"
+  ],
+  "updated_at": "2026-12-11T10:37:47.322Z",
+  "public_slug": "connect-christmas-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/connect-christmas-2026-12-19/",
+  "action_type": "details"
+}

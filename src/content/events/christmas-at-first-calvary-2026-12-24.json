@@ -2,8 +2,8 @@
   "id": "6d0a8645-9a7a-4526-ba41-aaa6db7682ae",
   "slug": "christmas-at-first-calvary",
   "title": "Christmas at First & Calvary",
-  "seo_title": "Christmas at First & Calvary in Springfield, MO",
-  "description": "Christmas at First & Calvary is a Christmas Eve worship gathering with music, Christmas carols, and prayer to celebrate the birth of Jesus Christ. The 4:00 PM family-friendly service has interactive elements for children, carols with a string quintet, and Silent Night sung by candlelight; the church describes two Christmas Eve services, and the event runs until 9:00 PM. It takes place Thursday, December 24, 2026, at First & Calvary Presbyterian Church, 820 E Cherry St in Springfield, MO.",
+  "seo_title": "Christmas Eve Worship at First & Calvary",
+  "description": "Christmas at First & Calvary is a Christmas Eve gathering to celebrate the birth of Jesus Christ through music, well-loved Christmas carols, and worship together. You are invited to come with your family and friends.",
   "start": "2026-12-24T22:00:00+00:00",
   "end": "2026-12-25T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -12,8 +12,8 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "First & Calvary Presbyterian Church",
-    "website": "https://allevents.in/org/first-and-calvary-presbyterian-church/13911473"
+    "name": null,
+    "website": null
   },
   "categories": [
     "holiday"
@@ -25,7 +25,7 @@
   "source_urls": [
     "https://allevents.in/springfield/christmas-at-first-and-calvary/200030989916339"
   ],
-  "updated_at": "2026-12-10T10:32:59.696Z",
+  "updated_at": "2026-12-11T10:37:47.322Z",
   "public_slug": "christmas-at-first-calvary-2026-12-24",
   "city_slug": "springfield",
   "path": "/events/springfield/christmas-at-first-calvary-2026-12-24/",
