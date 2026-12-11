@@ -44,7 +44,6 @@ export const FRIDAY_NIGHT: FridayNightList = {
       time: "7:30 PM",
       place: "Hammons Hall, Missouri State campus",
       drive: "In Springfield",
-      detailsPath: "/events/springfield/disney-s-lion-king-2026-12-02/",
       officialUrl: "https://www.hammonshall.com/viewshow.aspx?ID=4081",
       officialLabel: "Tickets at Hammons Hall",
     },
