@@ -1,7 +1,8 @@
 ---
 import EventChips from "../components/EventChips.astro";
 import FridayNightCallout from "../components/FridayNightCallout.astro";
-import { FRIDAY_NIGHT_PATH } from "../data/fridayNight";
+import { FRIDAY_NIGHT_PATH, fridayListIsCurrent } from "../data/fridayNight";
+import { dedupeListings, isAdultNight } from "../lib/familyFilter";
 import { businessHubPath } from "../lib/businessPaths";
 import { filterJunk } from "../lib/eventQuality";
 import { classifyEvent } from "../lib/eventTaxonomy";
@@ -36,11 +37,15 @@ const isBusiness = (event: (typeof events)[number]) => classifyEvent(event).audi
 // Graduations are for the graduates' families, not a weekend plan.
 const isCeremony = (event: (typeof events)[number]) => /\b(commencement|graduation)\b/i.test(event.title);
 const businessCount = weekendPageDays(events.filter(isBusiness), now).reduce((sum, day) => sum + day.events.length, 0);
-const days = weekendPageDays(events.filter((event) => cleanIds.has(event.id) && !isBusiness(event) && !isCeremony(event)), now);
+const days = weekendPageDays(
+  events.filter((event) => cleanIds.has(event.id) && !isBusiness(event) && !isCeremony(event) && !isAdultNight(event)),
+  now,
+).map((day) => ({ ...day, events: dedupeListings(day.events) }));
+const showFriday = city === "springfield" && fridayListIsCurrent(now);
 const filled = days.filter((day) => day.events.length > 0);
 const emptyLine = emptyWeekendDaysLine(days);
 const listed = days.flatMap((day) => day.events);
-const drive = worthTheDrive(allEvents, recurring, city, now).map((event) => withCityLabel(event, city));
+const drive = dedupeListings(worthTheDrive(allEvents, recurring, city, now).filter((event) => !isAdultNight(event))).map((event) => withCityLabel(event, city));
 const shown = new Set(listed.map((event) => event.id));
 const also = listed.length < 3
   ? uniqueUpcomingEvents(allEvents, recurring, city, now).filter((event) => !shown.has(event.id)).slice(0, 6)
@@ -80,7 +85,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
       })}
     </nav>
   )}
-  {city === "springfield" && <FridayNightCallout />}
+  {showFriday && <FridayNightCallout slot="top" />}
   <slot name="picks" />
   {filled.map((day) => (
     <section aria-labelledby={`day-${day.date}`}>
