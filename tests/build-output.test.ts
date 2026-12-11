@@ -166,10 +166,11 @@ describe.skipIf(!built)("built site", () => {
     }
   });
 
-  it("keeps inlined CSS under 30 KB and ships no external stylesheet or font", () => {
+  it("keeps inlined CSS under 34 KB and ships no external stylesheet or font", () => {
     for (const p of pages) {
       const css = [...p.html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].reduce((n, m) => n + m[1].length, 0);
-      expect(css, `${p.route} css bytes`).toBeLessThan(30 * 1024);
+      // 34 KB guard rail (Designer, Dec 11): at 32.8 KB, mobile Lighthouse scores 100 on the weekend page and an event page.
+      expect(css, `${p.route} css bytes`).toBeLessThan(34 * 1024);
       expect(p.html, p.route).not.toMatch(/<link[^>]+rel="stylesheet"/);
       expect(p.html, p.route).not.toMatch(/fonts\.googleapis\.com|rel="preload"/);
     }
