@@ -231,7 +231,7 @@ const outbound = (href: string) => href.startsWith("http");
     ]}
   >
     {categoryEvents.length > 0 && <EventFilters />}
-    <EventList events={categoryEvents} emptyMessage={categoryCopy.emptyState} idPrefix={category} />
+    <EventList events={categoryEvents} emptyMessage={categoryCopy.emptyState} idPrefix={category} pageCity={city} />
   </EventsLayout>
 ) : event ? (
   <EventsLayout
@@ -258,7 +258,7 @@ const outbound = (href: string) => href.startsWith("http");
     {passed && related.length > 0 && (
       <section class="related-block" aria-labelledby="related-heading">
         <h2 id="related-heading">Coming up in {cityName}</h2>
-        <EventList events={related} idPrefix="related" />
+        <EventList events={related} idPrefix="related" pageCity={city} />
       </section>
     )}
     {body && <p>{body}</p>}
@@ -288,13 +288,13 @@ const outbound = (href: string) => href.startsWith("http");
     {nearby.length > 0 && (
       <section class="related-block" aria-labelledby="nearby-heading">
         <h2 id="nearby-heading">More events in {cityName}</h2>
-        <EventList events={nearby} idPrefix="nearby" />
+        <EventList events={nearby} idPrefix="nearby" pageCity={city} />
       </section>
     )}
     {more.length > 0 && (categorySlug || nichePage) && (
       <section class="related-block" aria-labelledby="more-heading">
         <h2 id="more-heading">More {nichePage ? NICHE_COPY[nichePage.niche].label.toLowerCase() : categoryLabel(categorySlug ?? "")} in {cityName}</h2>
-        <EventList events={more} idPrefix="more" />
+        <EventList events={more} idPrefix="more" pageCity={city} />
       </section>
     )}
     <p class="source-note">{sourceCredit(event)}</p>

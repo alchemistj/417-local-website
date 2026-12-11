@@ -1,0 +1,140 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { listCardAction, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../src/lib/eventListCard";
+import { eventSchema, type EventData } from "../src/lib/eventSchema";
+
+function ev(partial: Partial<EventData> & Pick<EventData, "id" | "title">): EventData {
+  return eventSchema.parse({
+    slug: partial.slug ?? partial.id,
+    start: "2026-12-11T19:30:00-06:00",
+    categories: [],
+    city: "Springfield",
+    city_slug: "springfield",
+    state: "MO",
+    ...partial,
+  });
+}
+
+function scan(event: EventData, listedTime: string, pageCity?: string): string {
+  return listScanLine(listScanPrice(event), listScanTime(listedTime), listScanDrive(pageCity, event));
+}
+
+describe("useful event list cards", () => {
+  it("renders a scan line with Free, a price, or Price not listed", () => {
+    const freeFlag = ev({ id: "free-flag", title: "Park lights", is_free: true });
+    const freeWord = ev({ id: "free-word", title: "Cinema Sunday", price: "FREE" });
+    const freeLead = ev({ id: "free-lead", title: "Pop-up con", price: "Free admission; optional VIP tickets $15" });
+    const dollars = ev({ id: "dollars", title: "Mystery Hour", price: "$25" });
+    const range = ev({ id: "range", title: "Rudolph", price: "$20 adults, $15 students" });
+    const dashed = ev({ id: "dashed", title: "Show", price: "$15–$45" });
+    const cents = ev({ id: "cents", title: "Jo Koy", price: "$42.50–$128" });
+    const usd = ev({ id: "usd", title: "Candlelight", price: "Starting at USD 41" });
+    const numbered = ev({ id: "num", title: "Numbered", price: 25 });
+    const missing = ev({ id: "missing", title: "Open house", price: null });
+    const prose = ev({ id: "prose", title: "Museum", price: "Holiday activities included with museum admission" });
+    const kidsFree = ev({ id: "kids", title: "Aglow", price: "Adults (16+): $20; Children (4–15): $15; Ages 3 & under: free" });
+
+    expect(scan(freeFlag, "5:00 PM", "springfield")).toBe("Free · 5:00 PM");
+    expect(listScanPrice(freeWord)).toBe("Free");
+    expect(listScanPrice(freeLead)).toBe("Free");
+    expect(listScanPrice(dollars)).toBe("$25");
+    expect(listScanPrice(range)).toBe("$15-$20");
+    expect(listScanPrice(dashed)).toBe("$15-$45");
+    expect(listScanPrice(cents)).toBe("$42.50-$128");
+    expect(listScanPrice(usd)).toBe("$41");
+    expect(listScanPrice(numbered)).toBe("$25");
+    expect(listScanPrice(missing)).toBe("Price not listed");
+    expect(listScanPrice(prose)).toBe("Price not listed");
+    expect(scan(kidsFree, "6:00 PM", "springfield")).toBe("$15-$20 · 6:00 PM");
+    expect(listScanPrice(ev({ id: "comp", title: "Chapel", price: "Complimentary" }))).toBe("Free");
+    expect(listScanPrice(ev({ id: "flag-wins", title: "Flag", is_free: true, price: "$25" }))).toBe("Free");
+  });
+
+  it("says Time not listed when the time is unknown and keeps a listed time", () => {
+    const show = ev({ id: "show", title: "Lion King" });
+    expect(scan(show, "Time TBA")).toBe("Price not listed · Time not listed");
+    expect(scan(show, "")).toBe("Price not listed · Time not listed");
+    expect(listScanTime("7:30 PM")).toBe("7:30 PM");
+    expect(listScanTime("All day")).toBe("All day");
+  });
+
+  it("adds a drive only for an event outside the page city", () => {
+    const home = ev({ id: "home", title: "Gillioz show", price: "$25", city_slug: "springfield" });
+    const away = ev({ id: "away", title: "Motocross", price: "$35", city_slug: "lebanon", city: "Lebanon" });
+    expect(scan(home, "7:30 PM", "springfield")).toBe("$25 · 7:30 PM");
+    expect(scan(away, "7:00 PM", "springfield")).toBe("$35 · 7:00 PM · about 55 min");
+    expect(scan(away, "7:00 PM")).toBe("$35 · 7:00 PM");
+    expect(listScanDrive("springfield", home)).toBe("");
+    expect(listScanDrive("lebanon", away)).toBe("");
+  });
+
+  it("renders two buttons when an action URL exists and one when it does not", () => {
+    const tickets = ev({
+      id: "tickets",
+      title: "Mystery Hour",
+      venue: "Gillioz Theatre",
+      action_type: "tickets",
+      registration_url: "https://gillioztheatre.com/event/mystery",
+    });
+    const longVenue = ev({
+      id: "long",
+      title: "Lion King",
+      venue: "Juanita K. Hammons Hall",
+      action_type: "tickets",
+      registration_url: "https://www.hammonshall.com/viewshow.aspx?ID=4081",
+    });
+    const details = ev({
+      id: "details",
+      title: "Parade",
+      venue: "Commercial St",
+      action_type: "details",
+      source_urls: ["https://www.visitlebanonmo.org/parade"],
+    });
+    const nowhere = ev({
+      id: "nowhere",
+      title: "Quiet night",
+      action_type: "details",
+      source_urls: [],
+      registration_url: null,
+    });
+    const exact = ev({
+      id: "exact",
+      title: "Expo",
+      venue: "Springfield Expo Center",
+      action_type: "tickets",
+      registration_url: "https://tickets.example.com/expo",
+    });
+
+    expect(listCardAction(tickets)).toEqual({
+      label: "Tickets at Gillioz Theatre",
+      href: "https://gillioztheatre.com/event/mystery",
+    });
+    expect("Gillioz Theatre".length).toBeLessThanOrEqual(22);
+    expect(listCardAction(longVenue)?.label).toBe("Tickets");
+    expect("Juanita K. Hammons Hall".length).toBeGreaterThan(22);
+    expect(listCardAction(exact)?.label).toBe("Tickets");
+    expect("Springfield Expo Center".length).toBeGreaterThan(22);
+    expect(listCardAction(details)).toEqual({
+      label: "Official page",
+      href: "https://www.visitlebanonmo.org/parade",
+    });
+    expect(listCardAction(nowhere)).toBeNull();
+    expect(listCardAction(ev({ id: "novenue", title: "No venue", action_type: "tickets", venue: "", registration_url: "https://tickets.example.com/x" }))?.label).toBe("Official page");
+
+    const list = readFileSync(new URL("../src/components/EventList.astro", import.meta.url), "utf8");
+    expect(list).toContain("View event");
+    expect(list).toContain("listCardAction");
+    expect(list).toContain('target="_blank"');
+  });
+
+  it("drops category tag chips from list rows", () => {
+    const list = readFileSync(new URL("../src/components/EventList.astro", import.meta.url), "utf8");
+    expect(list).not.toMatch(/event-tag(?!s)/);
+    expect(list).not.toContain("eventDisplayTags");
+    expect(list).toContain("event-who");
+    expect(list).toContain("event-free");
+    expect(list).toContain("eventHookText");
+    expect(list).toContain("event-place");
+    expect(list).toContain("listScanLine");
+  });
+});

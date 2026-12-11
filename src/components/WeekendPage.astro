@@ -96,6 +96,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
         headings={false}
         allEvents={allEvents}
         onDate={day.date}
+        pageCity={city}
       />
     </section>
   ))}
@@ -114,12 +115,13 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
       headings={false}
       allEvents={allEvents}
       emptyMessage="No nearby one-off events are listed for this weekend."
+      pageCity={city}
     />
   </section>
   {also.length > 0 && (
     <section aria-labelledby="next-four-weeks">
       <h2 id="next-four-weeks">The next 4 weeks</h2>
-      <EventList events={also} idPrefix="soon" allEvents={allEvents} />
+      <EventList events={also} idPrefix="soon" allEvents={allEvents} pageCity={city} />
     </section>
   )}
   <div class="btn-row">

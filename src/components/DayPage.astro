@@ -61,7 +61,7 @@ function shortDayLabel(ymdDate: string): string {
   </nav>
   {events.length === 0 && weekly.length === 0 && emptyState && <p>{emptyState}</p>}
   {events.length > 0 && <EventFilters />}
-  {events.length > 0 && <EventList events={events} headings={false} idPrefix="day" onDate={onDate} />}
+  {events.length > 0 && <EventList events={events} headings={false} idPrefix="day" onDate={onDate} pageCity={city} />}
   {weekly.length > 0 && (
     <section id="weekly" aria-labelledby="weekly-heading">
       <h2 id="weekly-heading">Weekly happenings this day</h2>
