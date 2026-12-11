@@ -4,6 +4,8 @@
  * Never guess a price or time: write "Price on their site" when the page does not say.
  * Next step: build this list automatically for the coming Friday.
  */
+import { comingFridayYmd } from "../lib/fridayText";
+
 export interface FridayPick {
   title: string;
   /** One plain line: what it is and why you'd go. */
@@ -25,7 +27,8 @@ export interface FridayNightList {
   /** YYYY-MM-DD in America/Chicago. */
   date: string;
   dateLabel: string;
-  checked: string;
+  /** When a person or Claude last checked every fact against the source pages (ISO with offset, from `date -Iseconds`). */
+  checkedAt: string;
   picks: FridayPick[];
 }
 
@@ -34,7 +37,7 @@ export const FRIDAY_NIGHT_PATH = "/friday-night/";
 export const FRIDAY_NIGHT: FridayNightList = {
   date: "2026-12-11",
   dateLabel: "Friday, December 11",
-  checked: "Thursday night, Dec 10",
+  checkedAt: "2026-12-10T23:15:00-06:00",
   picks: [
     {
       title: "Disney's The Lion King on stage",
@@ -111,11 +114,28 @@ export const FRIDAY_NIGHT: FridayNightList = {
   ],
 };
 
+/** True when the hand-checked list is for the coming Friday (Friday counts as "coming" all day). */
+export function fridayListIsCurrent(now: Date, list: FridayNightList = FRIDAY_NIGHT): boolean {
+  return list.date === comingFridayYmd(now);
+}
+
+/** "Thu, Dec 10, 11:15 PM" in Central time. */
+export function formatCheckedAt(iso: string): string {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Chicago", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
+  }).format(date);
+}
+
 /** Title and meta description, shared by the page and the route registry. */
-export function fridayNightMeta(list: FridayNightList = FRIDAY_NIGHT) {
+export function fridayNightMeta(now: Date = new Date(), list: FridayNightList = FRIDAY_NIGHT) {
+  const current = fridayListIsCurrent(now, list);
   return {
     path: FRIDAY_NIGHT_PATH,
-    title: `Friday Night in Springfield MO: ${list.picks.length} Family Picks for ${list.dateLabel.replace("Friday, ", "")}`,
+    title: current
+      ? `Friday Night in Springfield MO: ${list.picks.length} Family Picks for ${list.dateLabel.replace("Friday, ", "")}`
+      : "Friday Night in Springfield MO: Family Picks",
     description:
       "What to do this Friday night in and near Springfield MO. Each pick says who it suits, what it costs, when it starts and how far the drive is, so the family can choose fast.",
     label: "Friday night",

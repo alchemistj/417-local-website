@@ -1,9 +1,16 @@
 ---
 import EventsLayout from "../layouts/EventsLayout.astro";
-import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, fridayNightMeta } from "../data/fridayNight";
+import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, formatCheckedAt, fridayListIsCurrent, fridayNightMeta } from "../data/fridayNight";
+import { cityWeekendPath } from "../lib/eventPaths";
 
+// Static page: the daily event export rebuilds the site, so "now" is that morning.
+const now = new Date();
 const list = FRIDAY_NIGHT;
-const meta = fridayNightMeta(list);
+const current = fridayListIsCurrent(now, list);
+const meta = fridayNightMeta(now, list);
+const intro = current
+  ? `${list.dateLabel}. ${list.picks.length} picks in and near Springfield, best first. Checked ${formatCheckedAt(list.checkedAt)}.`
+  : "This week's picks go up by Tuesday morning, checked against each event's own page.";
 // Absolute on the Vercel host until 417local.com points here (DNS cutover): then use "/share/friday-night.png".
 const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png";
 ---
@@ -12,13 +19,19 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
   meta={meta}
   ogImagePath={SHARE_IMAGE}
   h1="What should we do Friday night?"
-  intro={`${list.dateLabel}. ${list.picks.length} picks in and near Springfield, best first. Checked ${list.checked}.`}
+  intro={intro}
   crumbs={[
     { name: "Home", path: "/" },
     { name: "Events", path: "/events/" },
     { name: "Friday night", path: FRIDAY_NIGHT_PATH },
   ]}
 >
+  {!current && (
+    <div class="btn-row">
+      <a class="btn" href={cityWeekendPath("springfield")}>Springfield this weekend</a>
+    </div>
+  )}
+  {current && (<>
   <div class="btn-row share-row">
     <button type="button" class="btn" id="share-friday">Share this list</button>
     <span class="share-note" id="share-note" role="status" aria-live="polite"></span>
@@ -42,6 +55,7 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
     ))}
   </ol>
   <p class="left-out">Left off on purpose: 21+ shows, bar nights, and listings with no price, time or real details.</p>
+  </>)}
   <script is:inline>
     (function () {
       const button = document.getElementById("share-friday");
