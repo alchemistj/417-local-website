@@ -1,13 +1,18 @@
 ---
 import { eventCardDate } from "../lib/eventCard";
-import { eventListTime, topWeekendEvents } from "../lib/calendarView";
+import FridayNightCallout from "./FridayNightCallout.astro";
+import { eventListTime } from "../lib/calendarView";
 import { listRowPlace } from "../lib/eventPage";
 import { cityWeekendPath, eventCityName, eventPath } from "../lib/eventPaths";
 import { getSiteEvents } from "../lib/loadEvents";
 import type { EventData } from "../lib/eventSchema";
+import { weekendPicks } from "../lib/weekendPicks";
 
 const now = new Date();
-const picks = topWeekendEvents(await getSiteEvents(), "springfield", now, 3);
+// Family-first: the same scored, junk-filtered, non-business picks as the weekend page (not the first 3 by start time,
+// which put commencement and networking events on the homepage).
+const picks = weekendPicks(await getSiteEvents(), "springfield", now, 3)
+  .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
 
 /** A street number is not a venue. Show the city instead, matching the event rows. */
 function cardVenue(event: EventData): string {
@@ -24,6 +29,7 @@ function cardVenue(event: EventData): string {
 <section class="weekend-spot" aria-labelledby="weekend-spot-heading">
   <div class="container">
     <h2 id="weekend-spot-heading">This weekend in Springfield</h2>
+    <FridayNightCallout />
     {picks.length > 0 ? (
       <ul class="weekend-spot-grid">
         {picks.map((event) => {

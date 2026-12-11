@@ -68,6 +68,9 @@ export function buildRedirects(): Redirect[] {
   // The other cities 301 to their hub.
   const movedEventPages: Record<string, string> = {
     "events/this-weekend": cityWeekendPath("springfield"),
+    // Dec 11 2026: the copy-text Friday page didn't help a family pick a plan (Josh, Dec 10).
+    // /friday-night/ replaced it: hand-checked picks with who each suits, cost, time and drive.
+    "this-friday-in-springfield": "/friday-night/",
   };
   for (const city of WEEKEND_CITY_SLUGS) {
     movedEventPages[legacyCityWeekendPath(city).replace(/^\/|\/$/g, "")] = cityWeekendPath(city);

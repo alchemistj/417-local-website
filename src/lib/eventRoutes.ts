@@ -1,7 +1,6 @@
 import { cityHubPage, cityTodayPage, cityWeekendPage, generalCategoryPage } from "../data/staticPages";
 import { businessEventRoutes } from "./businessEvents";
 import { businessHubPath } from "./businessPaths";
-import { fridayTextPage } from "./fridayText";
 import { fridayNightMeta } from "../data/fridayNight";
 import { generalCategoriesOf, isB2b } from "./eventTaxonomy";
 import {
@@ -108,18 +107,6 @@ function cityHubRoutes(events: EventData[]): RouteEntry[] {
     const meta = cityHubPage(city);
     return { path: meta.path, type: "static" as const, title: meta.title, description: meta.description, indexable: true };
   });
-}
-
-function fridayTextRoute(events: EventData[], recurring: RecurringItem[], now: Date): RouteEntry {
-  const model = fridayTextPage(events, recurring, now);
-  return {
-    path: model.path,
-    type: "static",
-    title: model.title,
-    description: model.description,
-    lastmod: chicagoYmd(now),
-    indexable: true,
-  };
 }
 
 function cityWeekendRoutes(events: EventData[], now: Date): RouteEntry[] {
@@ -235,7 +222,6 @@ export function eventSectionRoutes(events: EventData[], now: Date = new Date(), 
     ...cityWeekendRoutes(events, now),
     ...cityTodayRoutes(events, recurring, now),
     ...businessEventRoutes(events, now),
-    fridayTextRoute(events, recurring, now),
     { ...fridayNightMeta(now), type: "static", lastmod: chicagoYmd(now), indexable: true },
     ...generalCategoryRoutes(events, now),
     ...calendarRoutes(events, recurring, now),

@@ -1,5 +1,10 @@
 ---
 import EventChips from "../components/EventChips.astro";
+import FridayNightCallout from "../components/FridayNightCallout.astro";
+import { FRIDAY_NIGHT_PATH } from "../data/fridayNight";
+import { businessHubPath } from "../lib/businessPaths";
+import { filterJunk } from "../lib/eventQuality";
+import { classifyEvent } from "../lib/eventTaxonomy";
 import EventList from "../components/EventList.astro";
 import { cityHubPage, cityWeekendCopy, cityWeekendPage } from "../data/staticPages";
 import { withCityLabel } from "../data/weekendCities";
@@ -8,7 +13,6 @@ import { uniqueUpcomingEvents, weekendRangeLabel, worthTheDrive } from "../lib/c
 import { eventChips } from "../lib/eventRoutes";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, cityWeekendPath, eventCitySlug } from "../lib/eventPaths";
 import { emptyWeekendDaysLine, weekendPageDays } from "../lib/events";
-import { FRIDAY_TEXT_PATH } from "../lib/fridayText";
 import { getRecurring, getSiteEvents } from "../lib/loadEvents";
 
 interface Props {
@@ -25,7 +29,14 @@ const now = new Date();
 const allEvents = await getSiteEvents();
 const recurring = await getRecurring();
 const events = allEvents.filter((event) => eventCitySlug(event) === city);
-const days = weekendPageDays(events, now);
+// The weekend list is for people planning their weekend: business and networking events live on
+// the business events page, and store promos, resort-guest and online-only rows stay off.
+const cleanIds = new Set(filterJunk(events).map((event) => event.id));
+const isBusiness = (event: (typeof events)[number]) => classifyEvent(event).audience === "B2B";
+// Graduations are for the graduates' families, not a weekend plan.
+const isCeremony = (event: (typeof events)[number]) => /\b(commencement|graduation)\b/i.test(event.title);
+const businessCount = weekendPageDays(events.filter(isBusiness), now).reduce((sum, day) => sum + day.events.length, 0);
+const days = weekendPageDays(events.filter((event) => cleanIds.has(event.id) && !isBusiness(event) && !isCeremony(event)), now);
 const filled = days.filter((day) => day.events.length > 0);
 const emptyLine = emptyWeekendDaysLine(days);
 const listed = days.flatMap((day) => day.events);
@@ -69,6 +80,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
       })}
     </nav>
   )}
+  {city === "springfield" && <FridayNightCallout />}
   <slot name="picks" />
   {filled.map((day) => (
     <section aria-labelledby={`day-${day.date}`}>
@@ -82,6 +94,11 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
     </section>
   ))}
   {emptyLine && <p class="weekend-empty">{emptyLine}</p>}
+  {city === "springfield" && businessCount > 0 && (
+    <p class="weekend-business">
+      {businessCount === 1 ? "1 business or networking event" : `${businessCount} business and networking events`} this weekend {businessCount === 1 ? "is" : "are"} on the <a href={businessHubPath("springfield", "MO")}>Springfield business events page</a>.
+    </p>
+  )}
   <EventChips chips={chips} />
   <section aria-labelledby="worth-the-drive">
     <h2 id="worth-the-drive">Worth the drive this weekend</h2>
@@ -100,7 +117,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
     </section>
   )}
   <div class="btn-row">
-    {city === "springfield" && <a class="btn" href={FRIDAY_TEXT_PATH}>This Friday in Springfield</a>}
+    {city === "springfield" && <a class="btn" href={FRIDAY_NIGHT_PATH}>Friday night family picks</a>}
     <a class="btn" href={hub.path}>Full {name} events calendar</a>
     <a class="btn" href="/events/">Southwest Missouri events</a>
   </div>
@@ -137,6 +154,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
   .weekend-jump a { border-color: var(--blue); color: var(--blue); }
   .weekend-jump a:hover { background: var(--blue); color: var(--white); }
   .weekend-empty { margin: 0.75rem 0 0; }
+  .weekend-business { margin: 0.75rem 0 0; color: var(--muted); }
   /* The guide skyline sits in the bottom padding. Extra room keeps the lead off the buildings. */
   :global(.page-band.skyline-band) { padding-bottom: 14rem; }
 </style>

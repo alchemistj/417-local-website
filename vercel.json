@@ -308,6 +308,16 @@
       "statusCode": 301
     },
     {
+      "source": "/this-friday-in-springfield",
+      "destination": "/friday-night/",
+      "statusCode": 301
+    },
+    {
+      "source": "/this-friday-in-springfield/",
+      "destination": "/friday-night/",
+      "statusCode": 301
+    },
+    {
       "source": "/things-to-do-in-springfield-mo-this-weekend",
       "destination": "/events/springfield/this-weekend/",
       "statusCode": 301

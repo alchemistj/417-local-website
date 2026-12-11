@@ -1,0 +1,25 @@
+---
+import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, fridayListIsCurrent } from "../data/fridayNight";
+
+/**
+ * Points families at the hand-checked Friday night list. Shows only while that list is for the
+ * coming Friday, so it never sends anyone to "picks go up by Tuesday".
+ */
+const now = new Date();
+const current = fridayListIsCurrent(now);
+const count = FRIDAY_NIGHT.picks.length;
+---
+
+{current && (
+  <aside class="friday-callout" aria-label="Friday night family picks">
+    <p class="friday-callout-head">Friday night with the family?</p>
+    <p class="friday-callout-body">{count} picks for {FRIDAY_NIGHT.dateLabel}, each with who it suits, the cost, the time and the drive.</p>
+    <a class="btn" href={FRIDAY_NIGHT_PATH}>See Friday night picks</a>
+  </aside>
+)}
+
+<style>
+  .friday-callout { margin: 0 0 1.25rem; padding: 1rem 1.1rem; border: 2px solid var(--blue); border-radius: 14px; background: var(--tint); }
+  .friday-callout-head { margin: 0; font-size: 1.15rem; font-weight: 700; }
+  .friday-callout-body { margin: 0.3rem 0 0.75rem; color: var(--ink); }
+</style>
