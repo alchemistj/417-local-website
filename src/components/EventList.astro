@@ -1,7 +1,7 @@
 ---
 import type { EventData } from "../lib/eventSchema";
 import { eventRun, groupEventsByDay, eventListTime, isKidsEvent, runRangeLabel, showsFreeTag } from "../lib/calendarView";
-import { cardPaletteForCategory, eventCardDate, eventShownDate } from "../lib/eventCard";
+import { cardPaletteForCategory, eventCardDate, eventCardHasTime, eventShownDate } from "../lib/eventCard";
 import { eventDisplayTags } from "../lib/eventDisplayTags";
 import { eventDisplayTitle, eventHookText, eventWhoChip, listRowPlace } from "../lib/eventPage";
 import { eventChicagoDate, multiDayRangeLabel, primaryCategory } from "../lib/events";
@@ -68,8 +68,9 @@ function rowVenue(event: EventData): string {
           const date = shown ?? eventCardDate(event);
           // A later day of a run has no listed show time. Show the weekday, not the opening clock time.
           if (shown && !shown.ranged && shown.ymd && shown.ymd !== eventChicagoDate(event)) {
-            // The date tile already says the day, so a later day of a run shows no time line.
-            when = "";
+            // Use that day's own performance time when the run lists one; leave it out when unknown.
+            const sameDay = run?.performances.find((item) => eventChicagoDate(item) === shown.ymd && eventCardHasTime(item));
+            when = sameDay ? eventListTime(sameDay) : "";
           }
           const title = eventDisplayTitle(event);
           const hook = eventHookText(event);

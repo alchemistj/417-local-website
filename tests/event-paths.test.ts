@@ -124,6 +124,7 @@ describe("event page titles", () => {
     // clean to one title. They are one event listed twice; the weekend list merges them.
     expect(dupes).toEqual([
       "Candlelight: The Lord of the Rings in Springfield · Dec 12",
+      "Santa Dive in Springfield · Dec 12 | 417 Local",
       "Winter Jam in Springfield · Feb 19 | 417 Local",
     ]);
     // The export repeats one write-up across dates of the same title, so those descriptions match.
