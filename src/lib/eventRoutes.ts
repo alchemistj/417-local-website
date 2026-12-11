@@ -2,6 +2,7 @@ import { cityHubPage, cityTodayPage, cityWeekendPage, generalCategoryPage } from
 import { businessEventRoutes } from "./businessEvents";
 import { businessHubPath } from "./businessPaths";
 import { fridayTextPage } from "./fridayText";
+import { fridayNightMeta } from "../data/fridayNight";
 import { generalCategoriesOf, isB2b } from "./eventTaxonomy";
 import {
   builtMonths,
@@ -235,6 +236,7 @@ export function eventSectionRoutes(events: EventData[], now: Date = new Date(), 
     ...cityTodayRoutes(events, recurring, now),
     ...businessEventRoutes(events, now),
     fridayTextRoute(events, recurring, now),
+    { ...fridayNightMeta(), type: "static", lastmod: chicagoYmd(now), indexable: true },
     ...generalCategoryRoutes(events, now),
     ...calendarRoutes(events, recurring, now),
     ...dayRoutes(events, recurring, now),

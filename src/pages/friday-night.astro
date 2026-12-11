@@ -1,0 +1,86 @@
+---
+import EventsLayout from "../layouts/EventsLayout.astro";
+import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, fridayNightMeta } from "../data/fridayNight";
+
+const list = FRIDAY_NIGHT;
+const meta = fridayNightMeta(list);
+---
+
+<EventsLayout
+  meta={meta}
+  h1="What should we do Friday night?"
+  intro={`${list.dateLabel}. ${list.picks.length} picks in and near Springfield, best first. Checked ${list.checked}.`}
+  crumbs={[
+    { name: "Home", path: "/" },
+    { name: "Events", path: "/events/" },
+    { name: "Friday night", path: FRIDAY_NIGHT_PATH },
+  ]}
+>
+  <div class="btn-row share-row">
+    <button type="button" class="btn" id="share-friday">Share this list</button>
+    <span class="share-note" id="share-note" role="status" aria-live="polite"></span>
+  </div>
+  <ol class="picks">
+    {list.picks.map((pick, index) => (
+      <li class="pick">
+        <h2><span class="pick-num">{index + 1}</span> {pick.title}</h2>
+        <p class="pick-why">{pick.why}</p>
+        <dl class="pick-facts">
+          <div><dt>Who</dt><dd>{pick.who}</dd></div>
+          <div><dt>Cost</dt><dd>{pick.cost}</dd></div>
+          <div><dt>When</dt><dd>{pick.time}</dd></div>
+          <div><dt>Where</dt><dd>{pick.place}<br /><span class="drive">{pick.drive}</span></dd></div>
+        </dl>
+        <div class="pick-links">
+          <a class="btn" href={pick.officialUrl}>{pick.officialLabel}</a>
+          {pick.detailsPath && <a class="more" href={pick.detailsPath}>More details</a>}
+        </div>
+      </li>
+    ))}
+  </ol>
+  <p class="left-out">Left off on purpose: 21+ shows, bar nights and listings with no real details.</p>
+  <script is:inline>
+    (function () {
+      const button = document.getElementById("share-friday");
+      const note = document.getElementById("share-note");
+      if (!button) return;
+      button.addEventListener("click", function () {
+        const url = window.location.href.split("#")[0];
+        const data = { title: document.title, text: "What should we do Friday night?", url: url };
+        if (navigator.share) {
+          navigator.share(data).catch(function () {});
+          return;
+        }
+        function done() { if (note) note.textContent = "Link copied. Paste it in your text."; }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done).catch(function () { window.prompt("Copy this link:", url); });
+        } else {
+          window.prompt("Copy this link:", url);
+        }
+      });
+    })();
+  </script>
+</EventsLayout>
+
+<style>
+  .share-row { align-items: center; gap: 0.75rem; }
+  .share-note { color: var(--muted); font-size: 0.95rem; }
+  .picks { list-style: none; margin: 0; padding: 0; }
+  .pick { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+  .pick:first-child { border-top: 0; }
+  .pick h2 { margin: 0 0 0.4rem; font-size: 1.3rem; line-height: 1.3; }
+  .pick-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 1.8rem; height: 1.8rem; margin-right: 0.35rem; border-radius: 50%;
+    background: var(--blue); color: var(--white); font-size: 1rem; vertical-align: 0.1em;
+  }
+  .pick-why { margin: 0 0 0.75rem; }
+  .pick-facts { margin: 0 0 0.9rem; padding: 0.75rem 1rem; background: var(--tint); border-radius: 12px; }
+  .pick-facts div { display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.5rem; padding: 0.2rem 0; }
+  .pick-facts dt { font-weight: 700; }
+  .pick-facts dd { margin: 0; }
+  .drive { color: var(--muted); }
+  .pick-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; }
+  .more { display: inline-flex; align-items: center; min-height: 44px; }
+  .left-out { color: var(--muted); font-size: 0.95rem; }
+</style>

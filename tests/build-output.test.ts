@@ -284,7 +284,8 @@ describe.skipIf(!built)("built site", () => {
     const eventsShell = (route: string) =>
       route.startsWith("/events/")
       || route.startsWith("/business-events/")
-      || route === "/this-friday-in-springfield/";
+      || route === "/this-friday-in-springfield/"
+      || route === "/friday-night/";
     for (const p of pages) {
       if (listPaths.has(p.route) || eventsShell(p.route)) continue;
       expect(p.html, p.route).not.toMatch(/aria-label="Breadcrumb"|class="breadcrumbs"/);
