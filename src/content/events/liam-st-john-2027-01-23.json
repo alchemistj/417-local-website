@@ -4,6 +4,9 @@
   "title": "Liam St. John",
   "seo_title": "Liam St. John Comedy Show",
   "description": "Liam St. John is a live comedy show where you can come watch a stand-up performance. It is a night of comedy for anyone looking for an evening of laughs out.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-24T03:00:00+00:00",
   "end": "2027-01-24T05:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/liam-st-john/210002088237645"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "liam-st-john-2027-01-23",
   "city_slug": "springfield",
   "path": "/events/springfield/liam-st-john-2027-01-23/",

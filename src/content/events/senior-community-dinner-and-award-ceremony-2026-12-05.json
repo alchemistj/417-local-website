@@ -4,6 +4,9 @@
   "title": "Senior Community Dinner and Award Ceremony.",
   "seo_title": "Senior Community Dinner and Award Ceremony in Lebanon, MO",
   "description": "The VFW Post 4107 Senior Dinner is a free holiday meal for seniors that also honors local award winners. Donations are welcome. It takes place Saturday, December 5, 2026 at 5:00 PM at Shrine Hall, 204 N. Madison Ave., in Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-05T23:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/senior-community-dinner-and-award-ceremony"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "senior-community-dinner-and-award-ceremony-2026-12-05",
   "city_slug": "lebanon",
   "path": "/events/lebanon/senior-community-dinner-and-award-ceremony-2026-12-05/",

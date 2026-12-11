@@ -4,6 +4,9 @@
   "title": "Studio 55: Open Studio",
   "seo_title": "Studio 55: Open Studio – Free Kids Art Session",
   "description": "Studio 55: Open Studio is a facilitated art session for kids, hosted by Spiva Center for the Arts, where children can spend time making art in the studio classroom. Admission is free.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-08T20:00:00+00:00",
   "end": "2027-01-08T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://spivaarts.org/event/studio-55-open-studio-6/2027-01-08"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "studio-55-open-studio-2027-01-08",
   "city_slug": "joplin",
   "path": "/events/joplin/studio-55-open-studio-2027-01-08/",

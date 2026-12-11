@@ -2,8 +2,11 @@
   "id": "2cf9ddad-edd6-47fa-8fa1-dabdf6c4e2d2",
   "slug": "rudolph-the-red-nosed-reindeer",
   "title": "Rudolph The Red-Nosed Reindeer",
-  "seo_title": "Rudolph The Red-Nosed Reindeer Theater Show",
-  "description": "Rudolph The Red-Nosed Reindeer is a live theater production where you can watch the classic holiday story performed on stage. It is part of the arts and theater offerings from Ticket Network Events.",
+  "seo_title": "Rudolph The Red-Nosed Reindeer Stage Show",
+  "description": "Watch a live theater production of Rudolph The Red-Nosed Reindeer on stage. The source does not say who it is aimed at, so check with the theater about age fit before you go.",
+  "display_title": "Rudolph The Red-Nosed Reindeer",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-11",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/rudolph-the-red-nosed-reindeer/2300030613075720"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "rudolph-red-nosed-reindeer-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/rudolph-red-nosed-reindeer-2026-12-11/",

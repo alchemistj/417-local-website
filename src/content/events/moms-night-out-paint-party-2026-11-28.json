@@ -4,6 +4,9 @@
   "title": "Moms Night Out Paint Party",
   "seo_title": "Moms Night Out Paint Party",
   "description": "Moms Night Out Paint Party is a community evening where you join a paint party with other moms. It is hosted by WAVR Sweet Co. and is geared toward moms looking for a social night out.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-29T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://happeningnext.com/event/moms-night-out-paint-party-eid3a0edavae7"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "moms-night-out-paint-party-2026-11-28",
   "city_slug": "bolivar",
   "path": "/events/bolivar/moms-night-out-paint-party-2026-11-28/",

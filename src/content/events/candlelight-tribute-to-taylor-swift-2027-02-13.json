@@ -4,6 +4,9 @@
   "title": "Candlelight: Tribute to Taylor Swift",
   "seo_title": "Candlelight: Tribute to Taylor Swift in Springfield, MO",
   "description": "Candlelight: Tribute to Taylor Swift is a 60-minute live concert of Taylor Swift's music, performed by candlelight at Stone Chapel at Drury University. It is a tribute show, not affiliated with or endorsed by the artist, and it is for ages 8 and up; anyone under 16 must be with an adult. It takes place February 13, 2027 (time TBD) at 900 N Benton Ave, Springfield, MO, with tickets starting at USD 37. Doors open 45 minutes before the show, there is no entry once it starts, and seating is first come, first served by zone.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-02-13",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://allevents.in/springfield/candlelight-tribute-to-taylor-swift/2700031102871605"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "candlelight-tribute-to-taylor-swift-2027-02-13",
   "city_slug": "springfield",
   "path": "/events/springfield/candlelight-tribute-to-taylor-swift-2027-02-13/",

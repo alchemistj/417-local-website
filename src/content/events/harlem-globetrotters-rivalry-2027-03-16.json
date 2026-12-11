@@ -4,6 +4,9 @@
   "title": "The Harlem Globetrotters",
   "seo_title": "Harlem Globetrotters Rivalry Tour",
   "description": "The Harlem Globetrotters bring their Rivalry Tour, part of their all-new 2027 world tour, to the court against the Washington Generals and a new lineup of rivals. Fans can help decide plays, get pulled onto the court, join the squad, and take over the jumbotron, and a free pre-game tip-off party starts when doors open at 6:00 PM. It is for all ages, including longtime fans and first-time families, and parking is $20 or $50 for premium, available in advance or by credit card at the lot entrance.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-03-17T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4092"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "harlem-globetrotters-rivalry-2027-03-16",
   "city_slug": "springfield",
   "path": "/events/springfield/harlem-globetrotters-rivalry-2027-03-16/",

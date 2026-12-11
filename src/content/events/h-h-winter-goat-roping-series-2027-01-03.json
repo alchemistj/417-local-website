@@ -4,6 +4,9 @@
   "title": "H/H Winter Goat Roping Series",
   "seo_title": "H/H Winter Goat Roping Series for Young Ropers",
   "description": "H/H Winter Goat Roping Series is a roping series where kids take part in goat roping events, with events running from October through March. It is a kids-only series, making it a fun winter activity for young ropers.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-03T07:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/hh-winter-goat-roping-series2"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "h-h-winter-goat-roping-series-2027-01-03",
   "city_slug": "lebanon",
   "path": "/events/lebanon/h-h-winter-goat-roping-series-2027-01-03/",

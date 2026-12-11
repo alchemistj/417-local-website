@@ -4,6 +4,9 @@
   "title": "Thanksgiving Buffet at Grandview Conference Center",
   "seo_title": "Thanksgiving Buffet at Grandview Conference Center",
   "description": "This Thanksgiving buffet features a chef-crafted holiday feast, live music, and views of Table Rock Lake. Guests can gather with loved ones for a holiday meal at Grandview Conference Center. It takes place Thursday, November 26, 2026, from 10:30 AM to 7:30 PM.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-26T16:30:00+00:00",
   "end": "2026-11-27T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://bigcedar.com/event/buffet-at-grandview"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "thanksgiving-buffet-at-grandview-conference-center-2026-11-26",
   "city_slug": "branson",
   "path": "/events/branson/thanksgiving-buffet-at-grandview-conference-center-2026-11-26/",

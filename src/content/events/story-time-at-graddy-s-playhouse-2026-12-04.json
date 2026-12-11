@@ -4,6 +4,9 @@
   "title": "Story Time at Graddy's Playhouse",
   "seo_title": "Story Time at Graddy's Playhouse",
   "description": "This is a monthly story time where families read books about home with Adam Graddy's real estate team and explore the new exhibit. The playhouse offers hands-on STEM activities and interactive pretend play spaces, including a real-life kitchen, living room, and backyard. It takes place every first Friday of the month and suits kids and families.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-04T16:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://www.discoverycenter.org/event/story-time-at-graddys-playhouse-7"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "story-time-at-graddy-s-playhouse-2026-12-04",
   "city_slug": "springfield",
   "path": "/events/springfield/story-time-at-graddy-s-playhouse-2026-12-04/",

@@ -4,6 +4,9 @@
   "title": "KDK Concert Series",
   "seo_title": "KDK Concert Series in Springfield, MO – Dec 19, 2026",
   "description": "KDK Concert Series is a live music showcase that puts a lineup of local artists on one evening's bill. This is the third consecutive year for the series. It takes place on December 19, 2026 (Time TBD) at The Venue on Sunset, 1900 West Sunset Street in Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-19",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/kdk-concert-series-tickets-1993800732663"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "kdk-concert-series-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/kdk-concert-series-2026-12-19/",

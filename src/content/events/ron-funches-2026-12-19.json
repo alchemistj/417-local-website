@@ -4,6 +4,9 @@
   "title": "Ron Funches",
   "seo_title": "Ron Funches Live Comedy Show",
   "description": "Ron Funches is a live stand-up comedy show where you settle in for a night of jokes and laughs. The facts available don't list ticket prices or an intended audience.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-20T00:00:00+00:00",
   "end": "2026-12-20T04:45:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/ron-funches/3200030369423558"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "ron-funches-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/ron-funches-2026-12-19/",

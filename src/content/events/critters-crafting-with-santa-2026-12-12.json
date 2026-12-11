@@ -2,8 +2,11 @@
   "id": "fb70b86f-02b9-4281-b63f-1d58bb6acfb9",
   "slug": "critters-crafting-with-santa",
   "title": "Critters & Crafting with Santa",
-  "seo_title": "Critters & Crafting with Santa for Kids",
-  "description": "Critters & Crafting with Santa is an outdoors holiday event at a farm park where kids can take part in crafting and visit with Santa. It is for children ages 12 and under.",
+  "seo_title": "Critters & Crafting with Santa for Kids 12 and Under",
+  "description": "Spend a morning at a farm park with crafting and critters, and a visit with Santa. It suits children ages 12 and under, since the event is set for that age group.",
+  "display_title": "Critters & Crafting with Santa",
+  "hook": "Do holiday crafts and see farm critters with Santa at the farm park. Made for kids ages 12 and under.",
+  "suits": "young_kids",
   "start": "2026-12-12T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=10001"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "critters-crafting-with-santa-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/critters-crafting-with-santa-2026-12-12/",

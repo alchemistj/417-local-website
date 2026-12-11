@@ -4,6 +4,9 @@
   "title": "Gary Owen",
   "seo_title": "Gary Owen Comedy at Gillioz Theatre, Springfield MO",
   "description": "Gary Owen is a comedy event where you watch a live stand-up performance at the Gillioz Theatre, 317 Park Central E in Springfield, MO. It is aimed at comedy fans and stand-up enthusiasts. It takes place on December 2, 2026, Time TBD, and tickets are required through the event's Tickets link.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-02",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://allevents.in/springfield/gary-owen/2300030145460211"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "gary-owen-2026-12-02",
   "city_slug": "springfield",
   "path": "/events/springfield/gary-owen-2026-12-02/",

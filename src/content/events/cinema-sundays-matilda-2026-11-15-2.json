@@ -4,6 +4,9 @@
   "title": "Cinema Sundays: Matilda",
   "seo_title": "Cinema Sundays: Matilda",
   "description": "Cinema Sundays: Matilda is scheduled for November 15, 2026, Time TBD at 325 Park Central E, Springfield, MO, United States, Missouri 65806, 325 Park Central E, Springfield, MO 65806-2206, United States, Springfield, MO, Springfield. Gillioz Theatre is the organizer.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-15",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://allevents.in/springfield/cinema-sundays-matilda/200030606925453"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "cinema-sundays-matilda-2026-11-15-2",
   "city_slug": "springfield",
   "path": "/events/springfield/cinema-sundays-matilda-2026-11-15-2/",

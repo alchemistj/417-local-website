@@ -2,8 +2,11 @@
   "id": "782736b1-7ca7-499a-a3a8-bebcbfd0ce7b",
   "slug": "zumba-for-bolivar",
   "title": "Zumba For Bolivar",
-  "seo_title": "Zumba For Bolivar Community Fundraiser Dance Class",
-  "description": "Zumba For Bolivar is a community Zumba event where you dance, laugh, and have the chance to win prizes. It aims to support local families in need, including military families whose main support is away on active duty. Hosted by ZumbaWithJenni.",
+  "seo_title": "Zumba For Bolivar Community Fundraiser Class",
+  "description": "This is a community Zumba session where you dance, laugh, and can win prizes. It is organized to support a family in need and military families whose main support is away on active duty. The source does not give a price or say what to bring.",
+  "display_title": "Zumba For Bolivar",
+  "hook": "Dance a Zumba class, laugh, and try to win prizes while supporting a family in need and military families whose loved ones are on active duty.",
+  "suits": null,
   "start": "2026-12-19T15:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/zumba-for-bolivar-eid3a0ea82e6c"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "zumba-for-bolivar-2026-12-19",
   "city_slug": "bolivar",
   "path": "/events/bolivar/zumba-for-bolivar-2026-12-19/",

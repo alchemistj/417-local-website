@@ -4,6 +4,9 @@
   "title": "US RCQ | 2026-27 Round 2 Standard at CK",
   "seo_title": "US RCQ 2026-27 Round 2 Standard at CK Cards",
   "description": "This is Round 2 of the 2026-27 US RCQ Standard event, hosted by CK Cards Games & More, where players compete in a Standard-format tournament. The number of rounds and the prizing depend on attendance. Entry is $20, and you must register in advance using the app or by email.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-29T18:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://happeningnext.com/event/us-rcq-2026-27-round-2-standard-at-ck-eid3a0ecq2gx1"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "us-rcq-27-round-2-standard-at-ck-2026-11-29",
   "city_slug": "bolivar",
   "path": "/events/bolivar/us-rcq-27-round-2-standard-at-ck-2026-11-29/",

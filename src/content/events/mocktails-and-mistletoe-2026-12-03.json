@@ -4,6 +4,9 @@
   "title": "Mocktails and Mistletoe",
   "seo_title": "Mocktails and Mistletoe Holiday Kickoff",
   "description": "Mocktails and Mistletoe is a holiday festival that kicks off the season with signature mocktails to sample and share. It is a food and drink event with a festive, seasonal feel.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-03T22:00:00+00:00",
   "end": "2026-12-04T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/mocktails-and-mistletoe/200031165871618"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "mocktails-and-mistletoe-2026-12-03",
   "city_slug": "lebanon",
   "path": "/events/lebanon/mocktails-and-mistletoe-2026-12-03/",

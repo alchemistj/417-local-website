@@ -4,6 +4,9 @@
   "title": "Equine: Horses and Donkeys",
   "seo_title": "Equine: Horses and Donkeys Farm Program for Kids",
   "description": "Equine: Horses and Donkeys is an outdoor farm park program where kids learn about horses and donkeys. It is designed for children in grades 1-5, who attend together with an adult.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-09T15:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9997"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "equine-horses-and-donkeys-2026-12-09",
   "city_slug": "springfield",
   "path": "/events/springfield/equine-horses-and-donkeys-2026-12-09/",

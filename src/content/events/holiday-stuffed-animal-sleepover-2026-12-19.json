@@ -4,6 +4,9 @@
   "title": "Holiday Stuffed Animal Sleepover",
   "seo_title": "Holiday Stuffed Animal Sleepover at the Library",
   "description": "Kids' stuffed animals are invited to a cozy holiday sleepover at the library. Drop off your stuffed buddies between 2pm and 5pm, and they spend a night of fun in the library. Pick them up the next day, Saturday, between 10am and 4pm.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-19T16:00:00+00:00",
   "end": "2026-12-19T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/holiday-stuffed-animal-sleepover23"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "holiday-stuffed-animal-sleepover-2026-12-19",
   "city_slug": "lebanon",
   "path": "/events/lebanon/holiday-stuffed-animal-sleepover-2026-12-19/",

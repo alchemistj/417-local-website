@@ -4,6 +4,9 @@
   "title": "Annual Gnome-A-Ganza",
   "seo_title": "Annual Gnome-A-Ganza Arborist Gathering",
   "description": "Annual Gnome-A-Ganza is a two-day gathering of the arborist community with hands-on tree climbing, rigging, networking, and learning. It is a business networking event for people who work with trees, with plenty of gnome-themed fun along the way.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-03-19T13:30:00+00:00",
   "end": "2027-03-22T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/annual-gnome-a-ganza-tickets-2005466164283"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "annual-gnome-ganza-2027-03-19",
   "city_slug": "joplin",
   "path": "/events/joplin/annual-gnome-ganza-2027-03-19/",

@@ -2,8 +2,11 @@
   "id": "bbd12418-c83b-426a-9063-f0adf8f9b21c",
   "slug": "pour-gourmet-tour",
   "title": "Pour & Gourmet Tour",
-  "seo_title": "Pour & Gourmet Tour at Big Cedar Lodge",
-  "description": "The Pour & Gourmet Tour is a progressive tasting experience through Big Cedar Lodge, with stops at five iconic locations, beginning at the Worman House. Guests sample food and drinks as they move from place to place on this guided culinary journey.",
+  "seo_title": "Pour & Gourmet Tour at Worman House",
+  "description": "Pour & Gourmet Tour is a food and drink event hosted at Worman House. It runs for about three hours in the late afternoon and early evening. The source doesn't say who it suits, the price, or whether reservations are needed.",
+  "display_title": "Pour & Gourmet Tour",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-15T22:30:00+00:00",
   "end": "2026-12-16T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/pour-gourmet-tour"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "pour-gourmet-2026-12-15",
   "city_slug": "branson",
   "path": "/events/branson/pour-gourmet-2026-12-15/",

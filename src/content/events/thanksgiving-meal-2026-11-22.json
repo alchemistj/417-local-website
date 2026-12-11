@@ -4,6 +4,9 @@
   "title": "Thanksgiving Meal",
   "seo_title": "Free Thanksgiving Meal in Joplin, MO – Nov 22, 2026",
   "description": "This is a free community Thanksgiving meal where you can pick up a grab-and-go meal to take home, served first come, first served. You can come alone or with family or friends and enjoy the meal together. It takes place on November 22, 2026 (Time TBD) at 1924 W 4th St in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-22",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://happeningnext.com/event/thanksgiving-meal-eid3a0e9fqar6"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "thanksgiving-meal-2026-11-22",
   "city_slug": "joplin",
   "path": "/events/joplin/thanksgiving-meal-2026-11-22/",

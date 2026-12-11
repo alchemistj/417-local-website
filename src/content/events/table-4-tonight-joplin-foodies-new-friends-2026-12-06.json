@@ -4,6 +4,9 @@
   "title": "Table 4 Tonight: Joplin | Foodies + New Friends",
   "seo_title": "Table 4 Tonight: Joplin Dinner for Foodies and New Friends",
   "description": "Table 4 Tonight is a group dinner in Joplin where you start off as strangers and get to know new people over a meal. It is aimed at foodies and anyone wanting to make new connections without the hassle of arranging it on their own. It takes place Sunday, December 6, 2026, from 7:00 PM to 10:00 PM at the Restaurant of the Week in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-07T01:00:00+00:00",
   "end": "2026-12-07T04:00:00+00:00",
   "timezone": "America/Chicago",
@@ -29,7 +32,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/table-4-tonight-joplin-foodies-new-friends-tickets-1826682128419"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "table-4-tonight-joplin-foodies-new-friends-2026-12-06",
   "city_slug": "joplin",
   "path": "/events/joplin/table-4-tonight-joplin-foodies-new-friends-2026-12-06/",

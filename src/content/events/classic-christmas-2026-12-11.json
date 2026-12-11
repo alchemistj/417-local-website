@@ -2,8 +2,11 @@
   "id": "f25344e4-400b-4007-aaf1-74e0aa2b2f20",
   "slug": "a-classic-christmas",
   "title": "A Classic Christmas",
-  "seo_title": "A Classic Christmas: Original Family Theatre",
-  "description": "A Classic Christmas is an evening of original theatre featuring adaptations of O. Henry stories and songs for the season, presented by Theatre North of 60. It is family friendly. The venue is cashless and sells beer, seltzers, candy, and popcorn, and the team is collecting items for the Youth Connect Center, such as phone chargers, cozy blankets, board and card games, packaged snacks, and $10 fast food gift cards. Tickets can be booked online, and doors open at 6:30 PM.",
+  "seo_title": "A Classic Christmas: Family Theatre Night",
+  "description": "Watch original theatre with adaptations of O. Henry stories and songs for the season. It is family friendly, so parents and kids can go together. Doors open at 6:30 and the show runs about 90 minutes; tickets can be booked online, the venue is cashless, and guests can bring items such as cozy blankets, board games, or snacks for the Youth Connect Center collection.",
+  "display_title": "A Classic Christmas",
+  "hook": "Watch O. Henry stories and holiday songs staged as original theatre. Family friendly, with the show running 7 to 8:30 PM and tickets bookable online.",
+  "suits": "whole_family",
   "start": "2026-12-12T01:00:00+00:00",
   "end": "2026-12-13T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/a-classic-christmas/200031111805705"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "classic-christmas-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/classic-christmas-2026-12-11/",

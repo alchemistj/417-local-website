@@ -2,8 +2,11 @@
   "id": "80dc7c56-5acd-4955-a629-141d88e0cf2c",
   "slug": "commencement-ceremony",
   "title": "Commencement Ceremony",
-  "seo_title": "Commencement Ceremony at Missouri Southern, Joplin MO",
-  "description": "This is the 87th commencement ceremony at Missouri Southern State University, held to honor the accomplishments of fall 2026 graduates. It takes place on Saturday, December 12, 2026 at 10:00 AM at the Leggett & Platt Athletic Center, 3950 Newman Rd in Joplin, Missouri.",
+  "seo_title": "MSSU Commencement Ceremony for Fall 2026 Graduates",
+  "description": "The 87th commencement ceremony at Missouri Southern State University honors the accomplishments of the fall 2026 graduates. It suits graduates, their families, and friends who want to celebrate the milestone together. The ceremony is held at the Leggett & Platt Athletic Center.",
+  "display_title": "Missouri Southern Commencement Ceremony",
+  "hook": "Watch fall 2026 graduates be honored at Missouri Southern's 87th commencement, held in the Leggett & Platt Athletic Center.",
+  "suits": null,
   "start": "2026-12-12T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -30,7 +33,7 @@
   "source_urls": [
     "https://happeningnext.com/event/commencement-ceremony-eid3a0eapbtiw"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "commencement-ceremony-2026-12-12",
   "city_slug": "joplin",
   "path": "/events/joplin/commencement-ceremony-2026-12-12/",

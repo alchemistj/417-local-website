@@ -4,6 +4,9 @@
   "title": "PALS Course",
   "seo_title": "PALS Course",
   "description": "PALS Course is scheduled for February 8, 2027, Time TBD at Cox North - Education Center - K400, Classroom #1/Enter on Robberson St. side labeled Northwest Entrance, 1423 N Jefferson Ave, Springfield, MO, 65802, Springfield.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-02-08",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/pals-course-tickets-2001243903387"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "pals-course-2027-02-08",
   "city_slug": "springfield",
   "path": "/events/springfield/pals-course-2027-02-08/",

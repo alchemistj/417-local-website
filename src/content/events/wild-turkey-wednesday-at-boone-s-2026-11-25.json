@@ -4,6 +4,9 @@
   "title": "Wild Turkey Wednesday at Boone’s",
   "seo_title": "Wild Turkey Wednesday at Boone's in Bolivar, MO",
   "description": "Wild Turkey Wednesday is a night at Boone's Bar in the loft, with drink specials, food specials and karaoke. It takes place on November 25, 2026, at 5260 S Scenic Ave in Bolivar, MO. The start time is TBD.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-25",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://happeningnext.com/event/wild-turkey-wednesday-at-boone%E2%80%99s-eid3a0eakus29"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "wild-turkey-wednesday-at-boone-s-2026-11-25",
   "city_slug": "bolivar",
   "path": "/events/bolivar/wild-turkey-wednesday-at-boone-s-2026-11-25/",

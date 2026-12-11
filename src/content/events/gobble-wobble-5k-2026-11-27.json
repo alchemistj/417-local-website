@@ -4,6 +4,9 @@
   "title": "Gobble Wobble 5k",
   "seo_title": "Gobble Wobble 5k at Big Cedar Fitness Center",
   "description": "The Gobble Wobble 5k is a scenic 5K route where you can walk off your Thanksgiving feast, with Tom The Turkey on hand to help kick things off. Participants meet behind the recreation building at the start. It takes place Friday, November 27, 2026, from 9:30 AM to 11:30 AM at Big Cedar Fitness Center.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-27T15:30:00+00:00",
   "end": "2026-11-27T17:30:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/gobble-wobble-5k"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "gobble-wobble-5k-2026-11-27",
   "city_slug": "branson",
   "path": "/events/branson/gobble-wobble-5k-2026-11-27/",

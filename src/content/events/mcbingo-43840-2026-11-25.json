@@ -4,6 +4,9 @@
   "title": "McBingo- 43840",
   "seo_title": "McBingo at McDonald's in Joplin, MO on Nov 25, 2026",
   "description": "McBingo is a bingo game held at McDonald's where you play with friends for prizes such as McDonald's swag, free food, and other surprises. The buy-in is a large soft drink. It takes place on November 25, 2026 (Time TBD) on Fir Rd in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-25",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://happeningnext.com/event/mcbingo-43840-eid3a0e9j9hmi"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "mcbingo-43840-2026-11-25",
   "city_slug": "joplin",
   "path": "/events/joplin/mcbingo-43840-2026-11-25/",

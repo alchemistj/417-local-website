@@ -4,6 +4,9 @@
   "title": "Garden Story Time",
   "seo_title": "Garden Story Time for All Ages",
   "description": "Garden Story Time is a story time session set in a botanical garden, with an outdoors focus and kids in mind. It is for all ages, so families can attend together.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-17T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9758"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "garden-story-time-2026-12-17",
   "city_slug": "springfield",
   "path": "/events/springfield/garden-story-time-2026-12-17/",

@@ -4,6 +4,9 @@
   "title": "CHRISTMAS PARADE HOLIDAY GATHERING",
   "seo_title": "Christmas Parade Holiday Gathering at The Culture Café",
   "description": "This is a holiday gathering at The Culture Café during the Joplin Christmas Parade, where you can grab something warm to enjoy while you watch the parade. The café keeps its normal hours and reopens that evening for the parade.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-01T23:30:00+00:00",
   "end": "2026-12-02T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://happeningnext.com/event/christmas-parade-holiday-gathering-eid3a0edbc1ru"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-parade-holiday-gathering-2026-12-01",
   "city_slug": "joplin",
   "path": "/events/joplin/christmas-parade-holiday-gathering-2026-12-01/",

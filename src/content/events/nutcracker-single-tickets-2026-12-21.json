@@ -4,6 +4,9 @@
   "title": "The Nutcracker Single Tickets!",
   "seo_title": "The Nutcracker Single Tickets",
   "description": "This is a holiday performance of The Nutcracker, a ballet that follows Clara on an enchanting journey through a dreamscape filled with brave toy soldiers, mischievous mice, and waltzing flowers. It is part of a run of performances from December 17 to 21, 2026, and single tickets are available. The production is described as a Springfield holiday tradition.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-21T21:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/the-nutcracker-single-tickets/200031011421721"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "nutcracker-single-tickets-2026-12-21",
   "city_slug": "springfield",
   "path": "/events/springfield/nutcracker-single-tickets-2026-12-21/",

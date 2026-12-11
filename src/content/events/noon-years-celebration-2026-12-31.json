@@ -4,6 +4,9 @@
   "title": "Noon Years Celebration",
   "seo_title": "Noon Years Celebration with Music and Lunch",
   "description": "This is a midday New Year's celebration where guests are invited to dress in black and gold, enjoy live music from Patrick the 60's Acoustic Guy, and share a pot roast and chicken lunch from ParkBoard Catering. Registration is required, and you must register and pay for lunch by Monday, Dec. 28.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-31T17:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=10003"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "noon-years-celebration-2026-12-31",
   "city_slug": "springfield",
   "path": "/events/springfield/noon-years-celebration-2026-12-31/",

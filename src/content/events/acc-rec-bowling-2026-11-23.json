@@ -4,6 +4,9 @@
   "title": "Acc Rec Bowling",
   "seo_title": "Acc Rec Bowling at Enterprise Park Lanes, Springfield",
   "description": "Acc Rec Bowling is a bowling session where participants can bowl together at Enterprise Park Lanes. It is for individuals ages 16 and older with a disability. It takes place Monday, November 23, 2026 at 3:30 PM at 1625 S Enterprise Ave in Springfield, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-23T21:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
     "https://www.parkboard.org/Calendar.aspx?EID=9407",
     "https://www.parkboard.org/Calendar.aspx?EID=9926"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "acc-rec-bowling-2026-11-23",
   "city_slug": "springfield",
   "path": "/events/springfield/acc-rec-bowling-2026-11-23/",

@@ -4,6 +4,9 @@
   "title": "Turkey Shootout",
   "seo_title": "Turkey Shootout at Worman House on Nov 27, 2026",
   "description": "Turkey Shootout is an outdoor event where you can try BB guns, archery, a turkey toss, and sling shots, with sign-up required. Prizes will be awarded to the top shooters. It takes place Friday, November 27, 2026, from 1:00 PM to 3:00 PM at Worman House.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-27T19:00:00+00:00",
   "end": "2026-11-27T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/turkey-shootout"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "turkey-shootout-2026-11-27",
   "city_slug": "branson",
   "path": "/events/branson/turkey-shootout-2026-11-27/",

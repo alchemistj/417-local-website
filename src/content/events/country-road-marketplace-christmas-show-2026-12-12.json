@@ -2,8 +2,11 @@
   "id": "3a8a0ae4-263d-4868-92d3-f36c4857f832",
   "slug": "country-road-marketplace-christmas-show",
   "title": "Country Road Marketplace - Christmas Show",
-  "seo_title": "Country Road Marketplace Christmas Show: Free Craft Day",
-  "description": "A holiday shopping day where you browse more than 50 local crafters, artists, and small businesses selling handmade gifts, festive decor, candles, jewelry, treats, and more, with Christmas music playing throughout. Admission is free, and the show was formerly known as Boot Country Craft Show. Vendors who want a booth can message Country Road Marketplace directly through Facebook.",
+  "seo_title": "Country Road Marketplace Christmas Craft Show",
+  "description": "Browse handmade gifts, festive decor, candles, jewelry and treats from more than 50 local crafters, artists and small businesses, with Christmas music playing throughout. It suits holiday shoppers looking for local, handmade presents. Admission is free, and the show was formerly known as Boot Country Craft Show.",
+  "display_title": "Country Road Marketplace Christmas Show",
+  "hook": "Shop handmade gifts, candles, jewelry and treats from 50+ local crafters while Christmas music plays. Admission is free.",
+  "suits": null,
   "start": "2026-12-12T15:00:00+00:00",
   "end": "2026-12-12T21:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://happeningnext.com/event/country-road-marketplace-christmas-show-eid3a0e6db0i1"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "country-road-marketplace-christmas-show-2026-12-12",
   "city_slug": "bolivar",
   "path": "/events/bolivar/country-road-marketplace-christmas-show-2026-12-12/",

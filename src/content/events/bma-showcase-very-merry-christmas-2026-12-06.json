@@ -4,6 +4,9 @@
   "title": "BMA Showcase A Very Merry Christmas 🎄❤️",
   "seo_title": "BMA Showcase: A Very Merry Christmas Live Music",
   "description": "This is a holiday showcase where you can listen to a live Christmas music set performed by the girls of Baylees Music Academy. It is a chance to enjoy seasonal songs and get into the Christmas spirit.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-06T23:00:00+00:00",
   "end": "2026-12-07T00:20:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/bma-showcase-a-very-merry-christmas-eid3a0ed53rcj"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "bma-showcase-very-merry-christmas-2026-12-06",
   "city_slug": "joplin",
   "path": "/events/joplin/bma-showcase-very-merry-christmas-2026-12-06/",

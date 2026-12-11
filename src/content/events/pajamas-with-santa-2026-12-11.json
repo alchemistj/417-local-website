@@ -2,8 +2,11 @@
   "id": "efb6baf8-fd2f-4f40-bc0b-e419bc8a6cc9",
   "slug": "pajamas-with-santa",
   "title": "Pajamas with Santa",
-  "seo_title": "Pajamas with Santa – Joplin High School Bands",
-  "description": "Pajamas with Santa is a holiday community event hosted by the Joplin High School Bands, where families can come in their pajamas to visit with Santa. The listing also tags it with live music, food and drink, and arts and theater, so expect a festive, family-friendly evening.",
+  "seo_title": "Pajamas with Santa at Joplin High School Bands",
+  "description": "Pajamas with Santa is a holiday evening hosted by the Joplin High School Bands, with live music, food and drink, and time with Santa. It suits families, since the event is listed under family and community categories. The event runs about two hours.",
+  "display_title": "Pajamas with Santa",
+  "hook": "Wear your pajamas, hear live music from the school bands and visit Santa. It runs about two hours, from 5:30 to 7:30 PM.",
+  "suits": "whole_family",
   "start": "2026-12-11T23:30:00+00:00",
   "end": "2026-12-12T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -30,7 +33,7 @@
   "source_urls": [
     "https://happeningnext.com/event/pajamas-with-santa-eid3a0ed7q6mg"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "pajamas-with-santa-2026-12-11",
   "city_slug": "joplin",
   "path": "/events/joplin/pajamas-with-santa-2026-12-11/",

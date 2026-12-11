@@ -4,6 +4,9 @@
   "title": "Friday Storytime",
   "seo_title": "Friday Storytime at Lebanon-Laclede County Library",
   "description": "Friday Storytime is a kids' program where children sing songs, hear a few books, make a craft and have a snack. It follows the same theme as the Wednesday and Thursday sessions and is typically geared toward children of all ages. It takes place Friday, November 20, 2026, from 10:00 to 11:00 AM at the Lebanon-Laclede County Library, 915 South Jefferson Ave in Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-20T16:00:00+00:00",
   "end": "2026-11-20T17:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/friday-storytime2222"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "friday-storytime-2026-11-20",
   "city_slug": "lebanon",
   "path": "/events/lebanon/friday-storytime-2026-11-20/",

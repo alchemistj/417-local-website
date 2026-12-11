@@ -4,6 +4,9 @@
   "title": "Storytime with Santa",
   "seo_title": "Storytime with Santa at Lebanon-Laclede County Library",
   "description": "Storytime with Santa is a free holiday event at the library where Santa reads stories and The Grinch makes a special visit, with free photos, crafts, and snacks. Santa begins reading at 5:30 sharp, and the summary says no registration is required. It takes place Tuesday, December 8, 2026, from 5:30 to 7:30 PM at the Lebanon-Laclede County Library, 915 South Jefferson Ave, Lebanon, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-08T23:30:00+00:00",
   "end": "2026-12-09T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
     "https://www.visitlebanonmo.org/events/2020/storytime-with-santa223",
     "https://allevents.in/lebanon/storytime-with-santa/200030962819108"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "storytime-with-santa-2026-12-08",
   "city_slug": "lebanon",
   "path": "/events/lebanon/storytime-with-santa-2026-12-08/",

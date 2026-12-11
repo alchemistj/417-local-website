@@ -4,6 +4,9 @@
   "title": "Studio 55: Open Studio",
   "seo_title": "Studio 55: Open Studio at Spiva Center for the Arts",
   "description": "Studio 55: Open Studio is a free, facilitated kids' art session held in the Art Studio, Classroom #1, at the Spiva Center for the Arts. It takes place on Friday, December 11, 2026, from 4:00 PM to 6:00 PM.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-11T22:00:00+00:00",
   "end": "2026-12-12T00:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://spivaarts.org/event/studio-55-open-studio-6/2026-12-11"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "studio-55-open-studio-2026-12-11",
   "city_slug": "joplin",
   "path": "/events/joplin/studio-55-open-studio-2026-12-11/",

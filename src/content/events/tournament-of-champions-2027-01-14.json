@@ -4,6 +4,9 @@
   "title": "Tournament of Champions",
   "seo_title": "Bass Pro Tournament of Champions 2027",
   "description": "The Bass Pro Tournament of Champions is a three-day sports tournament held at Great Southern Bank Arena, hosted by Missouri State University. Ticketing information will be announced soon.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-14T22:00:00+00:00",
   "end": "2027-01-16T20:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4095"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "tournament-of-champions-2027-01-14",
   "city_slug": "springfield",
   "path": "/events/springfield/tournament-of-champions-2027-01-14/",

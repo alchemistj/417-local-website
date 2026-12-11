@@ -2,8 +2,11 @@
   "id": "83348fbe-922b-4459-bc45-797a885a003c",
   "slug": "parents-night-out",
   "title": "Parents Night Out",
-  "seo_title": "Parents Night Out at Joplin First Church of the Nazarene",
-  "description": "Parents Night Out gives parents a few hours to shop, wrap gifts, have a date night, or relax while children ages 3-12 enjoy food, games, Christmas crafts, and a movie. It is free, and signing up in advance through the Facebook event or registration form is requested so the church can prepare; everyone is welcome and church attendance is not required. It runs Friday, December 11, 2026, from 5:30 PM to 9:00 PM at Joplin First Church of the Nazarene, 2124 Utica St, Joplin, MO.",
+  "seo_title": "Parents Night Out for Kids Ages 3-12 | Free Drop-Off",
+  "description": "Kids ages 3-12 spend the evening with food, games, Christmas crafts, and a movie while parents get a few hours for holiday shopping, wrapping presents, or a date night. It suits parents of young children who want a break, and no church membership is needed. It's free for children ages 3-12, and signing up in advance through the Facebook event or registration form helps the church prepare.",
+  "display_title": "Parents Night Out",
+  "hook": "Kids 3-12 do Christmas crafts, games, food, and a movie while parents get free time. It's free, but sign up ahead through the Facebook event or form.",
+  "suits": "young_kids",
   "start": "2026-12-11T23:30:00+00:00",
   "end": "2026-12-12T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -30,7 +33,7 @@
   "source_urls": [
     "https://happeningnext.com/event/parents-night-out-eid3a0e8w8abv"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "parents-night-out-2026-12-11",
   "city_slug": "joplin",
   "path": "/events/joplin/parents-night-out-2026-12-11/",

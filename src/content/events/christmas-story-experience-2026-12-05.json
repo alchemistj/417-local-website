@@ -4,6 +4,9 @@
   "title": "The Christmas Story Experience",
   "seo_title": "The Christmas Story Experience in Joplin, MO – Dec 5",
   "description": "The Christmas Story Experience is a walk-through of the story of Jesus' birth set in Bethlehem, with donuts and crafts included. It is a free family event, and admission costs nothing. It takes place Saturday, December 5, 2026 at 10:00 AM at 410 S Virginia Ave in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-05T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/the-christmas-story-experience-eid3a0eaa5v5v"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-story-experience-2026-12-05",
   "city_slug": "joplin",
   "path": "/events/joplin/christmas-story-experience-2026-12-05/",

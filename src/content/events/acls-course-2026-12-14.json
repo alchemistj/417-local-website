@@ -4,6 +4,9 @@
   "title": "ACLS Course",
   "seo_title": "ACLS Provider Course in Springfield, MO – Dec 14-15",
   "description": "This is a 2-day ACLS Provider course where you learn advanced life support and team resuscitation skills and can earn your AHA certification. It runs Monday, December 14, 2026 at 8:00 AM through Tuesday, December 15 at 4:30 PM at the Cox North Education Center, Classroom #1, 1423 N Jefferson Ave in Springfield, MO. Enter on the Robberson St. side at the door labeled Northwest Entrance.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-14T14:00:00+00:00",
   "end": "2026-12-15T22:30:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/acls-course-tickets-1986013286201"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "acls-course-2026-12-14",
   "city_slug": "springfield",
   "path": "/events/springfield/acls-course-2026-12-14/",

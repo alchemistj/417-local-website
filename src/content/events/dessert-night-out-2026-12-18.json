@@ -2,8 +2,11 @@
   "id": "6f08979b-60d1-4cb8-968b-bf209748622a",
   "slug": "dessert-night-out",
   "title": "Dessert Night Out",
-  "seo_title": "Dessert Night Out: Dessert-Only Menu Evening",
-  "description": "Dessert Night Out is an evening built around a tailored dessert-only menu, described as a little indulgent and a little glamorous. Guests can come for a date night, a girls night, or with the whole family.",
+  "seo_title": "Dessert Night Out at Carmen's Market Cafe",
+  "description": "Enjoy an evening built around a dessert-only menu at a market cafe. It works for a date, a girls night, or the whole family, since the organizer invites all three. Bring a date if you have one.",
+  "display_title": "Dessert Night Out",
+  "hook": "Order from a dessert-only menu at the cafe, with a date, a girls night, or the whole family. It runs two hours, 5 to 7 PM.",
+  "suits": "whole_family",
   "start": "2026-12-18T23:00:00+00:00",
   "end": "2026-12-19T01:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/dessert-night-out"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "dessert-night-out-2026-12-18",
   "city_slug": "lebanon",
   "path": "/events/lebanon/dessert-night-out-2026-12-18/",

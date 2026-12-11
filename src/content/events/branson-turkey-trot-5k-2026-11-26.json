@@ -4,6 +4,9 @@
   "title": "Branson Turkey Trot 5K",
   "seo_title": "Branson Turkey Trot 5K at Branson Landing, Nov 26",
   "description": "The Branson Turkey Trot 5K is a sports event where participants take part in a 5K run on Thanksgiving morning. It takes place on Thursday, November 26, 2026, from 7:00 AM to 9:30 AM at Branson Landing, 100 Branson Landing Boulevard in Branson, Missouri.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-26T13:00:00+00:00",
   "end": "2026-11-26T15:30:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.experience-branson.com/calendar/branson-turkey-trot-5k"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "branson-turkey-trot-5k-2026-11-26",
   "city_slug": "branson",
   "path": "/events/branson/branson-turkey-trot-5k-2026-11-26/",

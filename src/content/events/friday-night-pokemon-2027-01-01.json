@@ -4,6 +4,9 @@
   "title": "Friday Night Pokemon",
   "seo_title": "Friday Night Pokemon Play Night",
   "description": "Friday Night Pokemon is a game night where players come to play Pokemon. Entry is $6, and each player receives a pack while supplies last. Bring your player ID to play; new players are welcome and will be helped.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-01-02T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
   "source_urls": [
     "https://allevents.in/lebanon/friday-night-pokemon/200031212297747"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "friday-night-pokemon-2027-01-01",
   "city_slug": "lebanon",
   "path": "/events/lebanon/friday-night-pokemon-2027-01-01/",

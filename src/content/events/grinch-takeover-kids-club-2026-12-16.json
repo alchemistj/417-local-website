@@ -3,7 +3,10 @@
   "slug": "grinch-takeover-kids-club",
   "title": "Grinch Takeover Kids’ Club",
   "seo_title": "Grinch Takeover Kids' Club Holiday Event",
-  "description": "The Grinch Takeover Kids' Club is a holiday-themed event where children join the Grinch and his crew for a mischievously fun, festive takeover at Kid's Adventure Club. Little Whos step into a world of holiday fun with themed activities. It is geared toward young children and their families.",
+  "description": "This is a Grinch-themed holiday kids' club evening. It is set up as a Kids' Club, so it is aimed at children who like a seasonal, Grinch-style night out.",
+  "display_title": "Grinch Takeover Kids' Club",
+  "hook": null,
+  "suits": "young_kids",
   "start": "2026-12-16T23:00:00+00:00",
   "end": "2026-12-17T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/grinch-takeover-kids-club"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "grinch-takeover-kids-club-2026-12-16",
   "city_slug": "branson",
   "path": "/events/branson/grinch-takeover-kids-club-2026-12-16/",

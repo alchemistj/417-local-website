@@ -2,8 +2,11 @@
   "id": "16495053-785c-4ada-83a7-be62fc3ddad2",
   "slug": "2nd-annual-yuletide-market",
   "title": "2nd Annual Yuletide Market",
-  "seo_title": "2nd Annual Yuletide Market – Free Holiday Shopping",
-  "description": "This holiday market lets you browse one-of-a-kind gifts, handcrafted treasures, and tabletop and hobby favorites from local vendors and artisans. Warm up with hot apple cider while you shop, and join the family-friendly activities offered throughout the event. It is geared toward all ages, and admission is completely free.",
+  "seo_title": "2nd Annual Yuletide Market: Local Vendors & Cider",
+  "description": "Browse a holiday market of one-of-a-kind gifts, handcrafted items, and tabletop and hobby favorites from local vendors and artisans, with hot apple cider to sip while you shop. It suits families and all ages, with family-friendly activities running throughout the event. Admission is free.",
+  "display_title": "2nd Annual Yuletide Market",
+  "hook": "Shop handmade gifts and hobby finds from local vendors, sip hot apple cider, and try family activities. Admission is free.",
+  "suits": "whole_family",
   "start": "2026-12-12T16:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -31,7 +34,7 @@
   "source_urls": [
     "https://happeningnext.com/event/2nd-annual-yuletide-market-eid3a0ebh3qft"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "2nd-annual-yuletide-market-2026-12-12",
   "city_slug": "joplin",
   "path": "/events/joplin/2nd-annual-yuletide-market-2026-12-12/",

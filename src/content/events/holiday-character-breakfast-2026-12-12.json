@@ -2,8 +2,11 @@
   "id": "d5e27831-816c-48c8-8188-09f949e5204c",
   "slug": "holiday-character-breakfast",
   "title": "Holiday Character Breakfast",
-  "seo_title": "Holiday Character Breakfast",
-  "description": "A holiday-themed breakfast event hosted by Hy-Vee, where guests can enjoy a morning meal in a seasonal setting with holiday characters. The facts available do not list a price, a guest age group, or whether reservations are needed.",
+  "seo_title": "Holiday Character Breakfast at Hy-Vee",
+  "description": "This is a holiday-themed breakfast with a character appearance, hosted by Hy-Vee. The source does not say who it is aimed at, so it is listed here only as a seasonal morning outing. The breakfast runs from 8:00 to 10:30 in the morning.",
+  "display_title": "Holiday Character Breakfast",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-12T14:00:00+00:00",
   "end": "2026-12-12T16:30:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/holiday-character-breakfast/200031190668557"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "holiday-character-breakfast-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/holiday-character-breakfast-2026-12-12/",

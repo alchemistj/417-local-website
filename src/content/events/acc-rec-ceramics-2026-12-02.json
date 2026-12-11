@@ -4,6 +4,9 @@
   "title": "Acc Rec Ceramics",
   "seo_title": "Acc Rec Ceramics Class for Ages 16+ with a Disability",
   "description": "Acc Rec Ceramics is a hands-on class where you create ceramic projects, made for people ages 16 and up with a disability. Classes are offered three times a week, so you can choose the one that fits your schedule. The cost is $40 for a 4-week session or $10 per class as a drop-in.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-02T15:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
     "https://www.parkboard.org/Calendar.aspx?EID=9364",
     "https://www.parkboard.org/Calendar.aspx?EID=9396"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "acc-rec-ceramics-2026-12-02",
   "city_slug": "springfield",
   "path": "/events/springfield/acc-rec-ceramics-2026-12-02/",

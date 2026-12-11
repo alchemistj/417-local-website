@@ -4,6 +4,9 @@
   "title": "Paws for Reading",
   "seo_title": "Paws for Reading with Therapy Dog Levi",
   "description": "Paws for Reading is a library program where children read with Levi, a certified Therapy Dog, and his handler, library volunteer Autumn Burrows. The program aims to help reluctant readers build confidence while improving their reading skills.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-19T17:00:00+00:00",
   "end": "2026-12-19T18:00:00+00:00",
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/paws-for-reading222222222222223222"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "paws-for-reading-2026-12-19",
   "city_slug": "lebanon",
   "path": "/events/lebanon/paws-for-reading-2026-12-19/",

@@ -2,8 +2,11 @@
   "id": "6ea38516-b0e4-49d0-b0e4-0d88d3e9e7aa",
   "slug": "stand-up-comedy-open-mic",
   "title": "Stand-up Comedy Open Mic",
-  "seo_title": "Stand-up Comedy Open Mic – Free Show",
-  "description": "This is a stand-up comedy open mic where comedians sign up for at least 5 minutes of stage time to try out new jokes. Audience members can watch the show for free.",
+  "seo_title": "Free Stand-up Comedy Open Mic in Joplin",
+  "description": "Comedians sign up for at least 5 minutes of stage time to try out new jokes, while the crowd watches a free show. It suits grown-ups who like live comedy and want to see new material being tested. Admission is free.",
+  "display_title": "Stand-up Comedy Open Mic",
+  "hook": "Watch local comedians try out new jokes in sets of at least 5 minutes each. Free to get in, and it runs about three hours.",
+  "suits": null,
   "start": "2026-12-16T01:30:00+00:00",
   "end": "2026-12-16T04:30:00+00:00",
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/stand-up-comedy-open-mic-tickets-1994606750484"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "stand-up-comedy-open-mic-2026-12-15",
   "city_slug": "joplin",
   "path": "/events/joplin/stand-up-comedy-open-mic-2026-12-15/",

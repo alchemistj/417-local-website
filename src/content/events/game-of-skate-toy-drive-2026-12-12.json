@@ -4,6 +4,9 @@
   "title": "Game of SKATE/Toy Drive",
   "seo_title": "Game of SKATE and Toy Drive",
   "description": "This is a game of SKATE paired with a toy drive, held at a skate park. The summary says it is for ages 7 and up.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-13T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -25,7 +28,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=10012"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "game-of-skate-toy-drive-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/game-of-skate-toy-drive-2026-12-12/",

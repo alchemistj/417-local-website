@@ -4,6 +4,9 @@
   "title": "Mahj Mondays at the Gillioz",
   "seo_title": "Mahj Mondays: American Mahjong Open Play in Springfield",
   "description": "Mahj Mondays is an open play night for American Mahjong, presented by The Gallery at the Gillioz with Blooming Bams. It suits players of all skill levels who already know American Mahjong (NMJL rules); bring your own 2026 NMJL card, and tile sets are provided. It runs Monday, November 16, 2026, from 5:30 PM to 8:30 PM at The Gallery at the Gillioz, 325 Park Central E., Springfield, MO, and admission is free.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-16T23:30:00+00:00",
   "end": "2026-11-17T02:30:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://gillioztheatre.com/event/mahj-mondays-at-the-gillioz-4"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "mahj-mondays-at-gillioz-2026-11-16",
   "city_slug": "springfield",
   "path": "/events/springfield/mahj-mondays-at-gillioz-2026-11-16/",

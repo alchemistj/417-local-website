@@ -4,6 +4,9 @@
   "title": "One Movie to Rule Them All...",
   "seo_title": "One Movie to Rule Them All Movie Night in Joplin, MO",
   "description": "This library movie night celebrates a film's 25th anniversary with a showing of the theatrical version (178 minutes, rated PG-13) in the Community Room, and you can craft hobbit or elf ears before the show. Blankets and snacks are welcome, and popcorn is provided; it is designed with teens and adults in mind. It takes place Thursday, December 3, 2026, from 4:30 PM to 8:00 PM at Joplin Public Library, 1915 S Connecticut Ave in Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-12-03T22:30:00+00:00",
   "end": "2026-12-04T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -27,7 +30,7 @@
   "source_urls": [
     "https://happeningnext.com/event/one-movie-to-rule-them-all-eid3a0e9ga9c1"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "one-movie-to-rule-them-all-2026-12-03",
   "city_slug": "joplin",
   "path": "/events/joplin/one-movie-to-rule-them-all-2026-12-03/",

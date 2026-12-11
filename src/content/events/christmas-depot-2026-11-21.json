@@ -4,6 +4,9 @@
   "title": "Christmas Depot",
   "seo_title": "Christmas Depot",
   "description": "Christmas Depot is scheduled for November 21, 2026, Time TBD at 3495 E State Hwy AA, Springfield, MO, 3495 E State Highway AA, Springfield, MO 65803-5826, United States, Springfield, MO, Springfield. Tasty Acres Farm is the organizer.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2026-11-21",
   "end": null,
   "timezone": "America/Chicago",
@@ -26,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/christmas-depot/200030849956948"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "christmas-depot-2026-11-21",
   "city_slug": "springfield",
   "path": "/events/springfield/christmas-depot-2026-11-21/",

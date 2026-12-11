@@ -4,6 +4,9 @@
   "title": "Dawson Hollow",
   "seo_title": "Dawson Hollow Live at Connect2Culture in Joplin, MO",
   "description": "Dawson Hollow is an indie folk-rock band formed by five siblings from the Ozark Mountains of Missouri, and this is a live music performance by the group. The summary describes their sound as a blend of cinematic indie-pop and Americana influences. It takes place Saturday, February 20, 2027, from 7:00 PM to 9:00 PM at Connect2Culture at the Cornell Complex, 212 West 7th Street, Joplin, MO.",
+  "display_title": null,
+  "hook": null,
+  "suits": null,
   "start": "2027-02-21T01:00:00+00:00",
   "end": "2027-02-21T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +31,7 @@
     "https://www.visitjoplinmo.com/events/dawson-hollow",
     "https://happeningnext.com/event/dawson-hollow-eid3a0dxbanmo"
   ],
-  "updated_at": "2026-12-11T10:37:47.322Z",
+  "updated_at": "2026-12-11T23:22:48.354Z",
   "public_slug": "dawson-hollow-2027-02-20",
   "city_slug": "joplin",
   "path": "/events/joplin/dawson-hollow-2027-02-20/",
