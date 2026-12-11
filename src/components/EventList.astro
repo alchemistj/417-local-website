@@ -115,4 +115,6 @@ function rowVenue(event: EventData): string {
   .event-hook { display: block; margin: 0.15rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.35; }
   .event-who { display: inline-block; margin: 0.15rem 0.35rem 0 0; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); font-size: 0.72rem; font-weight: 700; }
   .date-tile-day.is-range { font-size: 0.95rem; letter-spacing: -0.03em; }
+  /* Tags read as separate chips, never one run-on line ("Arts & CultureConcert or Show"). */
+  .event-tag { display: inline-block; white-space: nowrap; margin: 0.15rem 0.35rem 0 0; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); }
 </style>
