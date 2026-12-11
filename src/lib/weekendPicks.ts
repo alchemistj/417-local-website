@@ -1,4 +1,4 @@
-import type { EventData } from "./eventSchema";
+import { is21PlusEvent, type EventData } from "./eventSchema";
 import { filterJunk, isHolidayStorePromo } from "./eventQuality";
 import { classifyEvent, isTrainingCourse } from "./eventTaxonomy";
 import { eventCitySlug } from "./eventPaths";
@@ -34,6 +34,7 @@ export function weekendPicks(events: EventData[], city: string, now: Date, limit
     && !startAlreadyPassed(event, now)
     && classifyEvent(event).audience === "B2C"
     && !isTrainingCourse(event)
+    && !is21PlusEvent(event)
   ));
   const seen = new Set<string>();
   return pool

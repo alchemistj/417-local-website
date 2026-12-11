@@ -177,6 +177,60 @@ export function eventChicagoDate(event: EventData): string {
   return ymd(chicagoDateParts(new Date(time)));
 }
 
+/** Same span cap as a short run in the calendar (`RUN_MAX_SPAN_DAYS`). */
+const MULTI_DAY_MAX_SPAN = 21;
+
+function isoChicagoYmd(value: string): string {
+  if (DATE_ONLY.test(value)) return value;
+  const time = Date.parse(value);
+  if (Number.isNaN(time)) return "";
+  return ymd(chicagoDateParts(new Date(time)));
+}
+
+/**
+ * A listing that covers at least two midnights (Lion King, Dec 2–12), within three weeks.
+ * A show that merely ends the next calendar day stays on its start date.
+ */
+export function multiDayBounds(event: EventData): { first: string; last: string } | null {
+  const first = eventChicagoDate(event);
+  if (!first || !event.end) return null;
+  const last = isoChicagoYmd(event.end);
+  if (!last || last <= first) return null;
+  const startDay = calendarDayNumber(first);
+  const endDay = calendarDayNumber(last);
+  if (startDay === null || endDay === null) return null;
+  const span = endDay - startDay;
+  if (span < 2 || span > MULTI_DAY_MAX_SPAN) return null;
+  return { first, last };
+}
+
+/** True when `date` is the start day, or a day inside a multi-day run. */
+export function eventOccursOn(event: EventData, date: string): boolean {
+  const bounds = multiDayBounds(event);
+  if (!bounds) return eventChicagoDate(event) === date;
+  return date >= bounds.first && date <= bounds.last;
+}
+
+function monthDayLabel(ymdDate: string): { month: string; day: string } {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymdDate);
+  if (!match) return { month: "", day: "" };
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  const month = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" }).format(date);
+  return { month, day: String(date.getUTCDate()) };
+}
+
+/** "Dec 2–12" or "Nov 28–Dec 2" when the event itself spans more than one day. */
+export function multiDayRangeLabel(event: EventData): string | null {
+  const bounds = multiDayBounds(event);
+  if (!bounds) return null;
+  const first = monthDayLabel(bounds.first);
+  const last = monthDayLabel(bounds.last);
+  if (!first.month || !last.month) return null;
+  return first.month === last.month
+    ? `${first.month} ${first.day}–${last.day}`
+    : `${first.month} ${first.day}–${last.month} ${last.day}`;
+}
+
 function calendarDayNumber(ymdDate: string): number | null {
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymdDate);
   if (!match) return null;
@@ -234,7 +288,7 @@ export function groupWeekendEvents(events: EventData[], now: Date): WeekendDayGr
     .map((date) => ({
       date,
       heading: formatDayHeading(date),
-      events: sortByStart(events.filter((event) => eventChicagoDate(event) === date)),
+      events: sortByStart(events.filter((event) => eventOccursOn(event, date))),
     }))
     .filter((group) => group.events.length > 0);
 }
@@ -251,7 +305,7 @@ export function weekendPageDays(events: EventData[], now: Date): WeekendDayGroup
       date,
       heading: formatDayHeading(date),
       events: sortByStart(
-        events.filter((event) => isUpcoming(event, now) && eventChicagoDate(event) === date && !isTrainingCourse(event)),
+        events.filter((event) => isUpcoming(event, now) && eventOccursOn(event, date) && !isTrainingCourse(event)),
       ),
     }));
 }

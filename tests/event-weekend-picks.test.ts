@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { eventSchema, type EventData } from "../src/lib/eventSchema";
 import { weekendPicks } from "../src/lib/weekendPicks";
 import { readEventDir } from "./helpers/events";
 import { ROOT } from "./helpers/posts";
@@ -20,5 +21,29 @@ describe("weekendPicks", () => {
 
   it("returns nothing for a city with no weekend events", () => {
     expect(weekendPicks(all, "nowhere", now)).toEqual([]);
+  });
+
+  it("leaves suits 21+ off the weekend picks", () => {
+    const bar = eventSchema.parse({
+      id: "bar",
+      slug: "bar",
+      title: "Jazz Night",
+      start: "2026-11-27T20:00:00-06:00",
+      venue: "The Where House Bar",
+      city_slug: "springfield",
+      categories: ["live-music"],
+      suits: "21_plus",
+    }) as EventData;
+    const fair = eventSchema.parse({
+      id: "fair",
+      slug: "fair",
+      title: "Holiday Festival on the Square",
+      start: "2026-11-27T18:00:00-06:00",
+      venue: "The Square",
+      city_slug: "springfield",
+      categories: ["festivals"],
+      suits: "whole_family",
+    }) as EventData;
+    expect(weekendPicks([bar, fair], "springfield", now).map((pick) => pick.id)).toEqual(["fair"]);
   });
 });

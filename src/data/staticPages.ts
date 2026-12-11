@@ -1,7 +1,8 @@
 import bestOfCopy from "../../docs/best-of-hub-copy.json";
 import eventsCopy from "../../docs/events-pages-copy.json";
 import foodGuideCopy from "../../docs/food-and-drink-guide-copy.json";
-import { eventsOnDate, weekendMetaDescription, weekendTitleRange } from "../lib/calendarView";
+import { familyEventsOnDate, weekendMetaDescription, weekendTitleRange } from "../lib/calendarView";
+import { eventDisplayTitle } from "../lib/eventPage";
 import { GENERAL_EVENT_CATEGORY_LABELS, type EventData, type GeneralEventCategory } from "../lib/eventSchema";
 import { businessHubPath } from "../lib/businessPaths";
 import { cityDisplayName, cityTodayPath, cityWeekendPath } from "../lib/eventPaths";
@@ -99,9 +100,9 @@ export function cityWeekendPage(citySlug: string, events: EventData[] = [], now 
 export function cityTodayPage(citySlug: string, events: EventData[] = [], now = new Date()): StaticPageMeta & { h1: string; date: string; count: number } {
   const name = cityDisplayName(citySlug);
   const date = chicagoYmd(now);
-  const today = eventsOnDate(events, citySlug, date, now);
+  const today = familyEventsOnDate(events, citySlug, date, now);
   const day = formatDayHeading(date);
-  const picks = today.slice(0, 2).map((event) => event.title).join(" and ");
+  const picks = today.slice(0, 2).map((event) => eventDisplayTitle(event)).join(" and ");
   return {
     path: cityTodayPath(citySlug),
     title: `Things to Do in ${name}, MO Today & Tonight | 417 Local`,

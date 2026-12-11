@@ -44,6 +44,7 @@ import {
 import {
   categoryLabel,
   eventJsonLd,
+  eventDisplayTitle,
   eventMetaDescription,
   eventPageTitle,
   eventPlaceLine,
@@ -191,7 +192,7 @@ const crumbs = event
       { name: "Events", path: "/events/" },
       { name: cityName, path: hub.path },
       ...(categoryCrumb ? [categoryCrumb] : []),
-      { name: event.title, path: pagePath },
+      { name: eventDisplayTitle(event), path: pagePath },
     ]
   : [];
 function businessNichePathFor(niche: string): string {
@@ -212,6 +213,7 @@ const outbound = (href: string) => href.startsWith("http");
     prev={prevDay}
     next={nextDay}
     chips={eventChips(city, allEvents, now, "")}
+    onDate={dayDate}
   />
 ) : category && categoryCopy && categoryMeta ? (
   <EventsLayout
@@ -237,9 +239,9 @@ const outbound = (href: string) => href.startsWith("http");
       path: canonicalPath,
       title: eventPageTitle(event),
       description: eventMetaDescription(event),
-      label: event.title,
+      label: eventDisplayTitle(event),
     }}
-    h1={event.title}
+    h1={eventDisplayTitle(event)}
     intro=""
     titleBand={false}
     crumbs={crumbs}
@@ -249,7 +251,7 @@ const outbound = (href: string) => href.startsWith("http");
     jsonLd={[eventJsonLd(event)]}
   >
     <header class="event-card-band">
-      <EventCard event={event} runRange={runRange} price={price} venueHref={venue ? venueHref : ""} venueExternal={venueExternal} />
+      <EventCard event={event} runRange={runRange} price={price} venueHref={venue ? venueHref : ""} venueExternal={venueExternal} now={now} />
       {playing.length > 0 && <p class="event-card-note">Also playing: {playing.map(performanceLabel).join(" · ")}</p>}
       {passed && <p class="passed-note">This event has passed.</p>}
     </header>

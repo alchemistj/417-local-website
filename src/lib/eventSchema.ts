@@ -66,6 +66,20 @@ export function isGeneralEventCategory(slug: string): slug is GeneralEventCatego
   return (GENERAL_EVENT_CATEGORIES as readonly string[]).includes(slug);
 }
 
+/** Who an event suits. Optional until the engine export writes it. */
+export const EVENT_SUITS = ["whole_family", "young_kids", "teens_up", "adults", "21_plus"] as const;
+
+export type EventSuits = (typeof EVENT_SUITS)[number];
+
+export function isEventSuits(value: string): value is EventSuits {
+  return (EVENT_SUITS as readonly string[]).includes(value);
+}
+
+/** Bar nights and other 21+ listings. Family pages leave these off. */
+export function is21PlusEvent(event: { suits?: string | null }): boolean {
+  return event.suits === "21_plus";
+}
+
 const textOrObject = z.union([z.string(), z.object({ name: z.string().optional() }).passthrough()]);
 
 export const eventSchema = z
@@ -78,6 +92,15 @@ export const eventSchema = z
     action_type: z.string().optional(),
     title: z.string().min(1),
     seo_title: z.string().optional(),
+    /** Plain name, 55 characters or fewer. Missing until the engine export lands. */
+    display_title: z.string().nullish(),
+    /** Why you'd go, 150 characters or fewer. */
+    hook: z.string().nullish(),
+    /** One of `EVENT_SUITS`. Unknown values are dropped so a newer export still builds. */
+    suits: z
+      .string()
+      .nullish()
+      .transform((value) => (value && isEventSuits(value) ? value : undefined)),
     description: z.string().optional(),
     start: z.string().min(1),
     end: z.string().nullish(),

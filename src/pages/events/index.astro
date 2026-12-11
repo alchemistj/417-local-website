@@ -5,6 +5,7 @@ import { withCityLabel } from "../../data/weekendCities";
 import EventsLayout from "../../layouts/EventsLayout.astro";
 import { fourWeekCount, regionDontMiss, topWeekendEvents } from "../../lib/calendarView";
 import { citiesWithEvents } from "../../lib/eventRoutes";
+import { eventDisplayTitle } from "../../lib/eventPage";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, cityWeekendPath, eventPath } from "../../lib/eventPaths";
 import { getRecurring, getSiteEvents } from "../../lib/loadEvents";
 import EventList from "../../components/EventList.astro";
@@ -66,7 +67,7 @@ const signupFields = [
       <article class:list={["sw-card", card.city === "springfield" && "sw-lead"]}>
         <h2>{card.name}</h2>
         {card.featured.length > 0 ? card.featured.map((event) => (
-          <p class="sw-feature"><a href={eventPath(event)}>{event.title}</a></p>
+          <p class="sw-feature"><a href={eventPath(event)}>{eventDisplayTitle(event)}</a></p>
         )) : <p class="sw-feature">Nothing listed yet.</p>}
         <p class="sw-count">{card.count} {card.count === 1 ? "event" : "events"} in the next 4 weeks</p>
         <div class="sw-go">

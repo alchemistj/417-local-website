@@ -10,10 +10,12 @@ interface Props {
   price?: string;
   venueHref?: string;
   venueExternal?: boolean;
+  /** Build time, so a multi-day run shows today instead of only the opening date. */
+  now?: Date;
 }
 
-const { event, runRange = null, price = "", venueHref = "", venueExternal = false } = Astro.props;
-const card = eventCardModel(event, { runRange, price });
+const { event, runRange = null, price = "", venueHref = "", venueExternal = false, now } = Astro.props;
+const card = eventCardModel(event, { runRange, price, now });
 const icon = categoryIcon(card.palette.id);
 const style = `--card-from:${card.palette.from};--card-to:${card.palette.to}`;
 ---
@@ -21,12 +23,14 @@ const style = `--card-from:${card.palette.from};--card-to:${card.palette.to}`;
 <div class="event-card" style={style} data-event-card data-palette={card.palette.id}>
   <div class="event-card-date">
     <p class="event-card-month">{card.month}</p>
-    <p class="event-card-day">{card.day}</p>
+    <p class:list={["event-card-day", card.day.includes("–") && "is-range"]}>{card.day}</p>
     <p class="event-card-schedule">{card.schedule}</p>
   </div>
   <div class="event-card-body">
     {card.category && <p class="event-card-category">{card.category}</p>}
     <h1 class="event-card-title">{card.title}</h1>
+    {card.hook && <p class="event-card-hook">{card.hook}</p>}
+    {card.who && <p class="event-card-who">{card.who}</p>}
     {card.runLabel && <p class="event-card-run">{card.runLabel}</p>}
     {card.price && <p class="event-card-price">{card.price}</p>}
     {card.venueLine && (
@@ -51,10 +55,13 @@ const style = `--card-from:${card.palette.from};--card-to:${card.palette.to}`;
   .event-card p { margin: 0; color: #fff; }
   .event-card-month { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
   .event-card-day { font-size: 2.35rem; font-weight: 700; line-height: 0.85; }
+  .event-card-day.is-range { font-size: 1.55rem; letter-spacing: -0.03em; line-height: 1; }
   .event-card-schedule { font-size: 0.95rem; }
   .event-card-body { position: relative; z-index: 1; display: flex; flex-direction: column; min-width: 0; }
   .event-card-category { margin-bottom: 0.3rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
   .event-card h1.event-card-title { margin: 0; color: #fff; font-size: clamp(1.35rem, 2.6vw, 1.85rem); font-weight: 700; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+  .event-card-hook { margin-top: 0.35rem; font-size: 0.95rem; line-height: 1.35; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .event-card-who { align-self: flex-start; margin-top: 0.45rem; padding: 0.1rem 0.55rem; border-radius: 999px; background: color-mix(in srgb, #fff 18%, transparent); font-size: 0.75rem; font-weight: 700; }
   .event-card-run, .event-card-price { margin-top: 0.45rem; }
   .event-card-venue { margin-top: 0.7rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
   .event-card a { color: #fff; }
@@ -64,6 +71,7 @@ const style = `--card-from:${card.palette.from};--card-to:${card.palette.to}`;
     .event-card { flex-direction: row; align-items: stretch; gap: 1.15rem; min-height: 11.5rem; padding: 1.2rem 1.3rem; }
     .event-card-date { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0.15rem; width: 8.75rem; flex: none; padding: 0.8rem 0.85rem; border-radius: 12px; background: color-mix(in srgb, #000 18%, transparent); }
     .event-card-day { font-size: 3.15rem; }
+    .event-card-day.is-range { font-size: 1.9rem; }
     .event-card-body { flex: 1; }
     .event-card-venue { margin-top: auto; padding-top: 0.75rem; }
     .event-card-icon { width: 8.5rem; height: 8.5rem; top: 0.55rem; right: 0.6rem; }

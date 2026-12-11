@@ -1,13 +1,18 @@
 ---
+import EventList from "../components/EventList.astro";
 import EventsLayout from "../layouts/EventsLayout.astro";
 import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, formatCheckedAt, fridayListIsCurrent, fridayNightMeta } from "../data/fridayNight";
 import { cityWeekendPath } from "../lib/eventPaths";
+import { comingFridayYmd, fridayNightFallback } from "../lib/fridayText";
+import { getRecurring, getSiteEvents } from "../lib/loadEvents";
 
 // Static page: the daily event export rebuilds the site, so "now" is that morning.
 const now = new Date();
 const list = FRIDAY_NIGHT;
 const current = fridayListIsCurrent(now, list);
 const meta = fridayNightMeta(now, list);
+const fallback = current ? [] : fridayNightFallback(await getSiteEvents(), await getRecurring(), now);
+const fridayDate = comingFridayYmd(now);
 const intro = current
   ? `${list.dateLabel}. ${list.picks.length} picks in and near Springfield, best first. Checked ${formatCheckedAt(list.checkedAt)}.`
   : "This week's picks go up by Tuesday morning, checked against each event's own page.";
@@ -30,6 +35,9 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
     <div class="btn-row">
       <a class="btn" href={cityWeekendPath("springfield")}>Springfield this weekend</a>
     </div>
+  )}
+  {!current && fallback.length > 0 && (
+    <EventList events={fallback} headings={false} onDate={fridayDate} idPrefix="friday" />
   )}
   {current && (<>
   <div class="btn-row share-row">

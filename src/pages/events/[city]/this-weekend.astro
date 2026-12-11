@@ -2,7 +2,10 @@
 import type { GetStaticPaths } from "astro";
 import WeekendPage from "../../../components/WeekendPage.astro";
 import { WEEKEND_CITY_SLUGS, eventPath } from "../../../lib/eventPaths";
-import { eventHasClockTime, formatEventDate, placeName } from "../../../lib/events";
+import { eventDisplayTitle, eventHookText, eventWhoChip } from "../../../lib/eventPage";
+import { eventListTime } from "../../../lib/calendarView";
+import { eventHasClockTime, formatEventDate, multiDayRangeLabel, placeName } from "../../../lib/events";
+import type { EventData } from "../../../lib/eventSchema";
 import { getSiteEvents } from "../../../lib/loadEvents";
 import { weekendPicks } from "../../../lib/weekendPicks";
 
@@ -14,6 +17,17 @@ const city = Astro.params.city;
 if (!city) throw new Error("Missing city");
 
 const picks = weekendPicks(await getSiteEvents(), city, new Date());
+
+/** A run shows its range. A one-night listing keeps the start date and time. */
+function pickWhen(event: EventData): string {
+  const range = multiDayRangeLabel(event);
+  if (range) {
+    const time = eventHasClockTime(event) && event.time_tbd !== true ? eventListTime(event) : "Time TBA";
+    return `${range} · ${time}`;
+  }
+  const dated = formatEventDate(event).replace(/, \d{4}/, "");
+  return !eventHasClockTime(event) || event.time_tbd ? `${dated} · Time TBA` : dated;
+}
 ---
 
 <WeekendPage city={city}>
@@ -24,12 +38,13 @@ const picks = weekendPicks(await getSiteEvents(), city, new Date());
         <ul>
           {picks.map((event) => (
             <li>
-              <h3><a href={eventPath(event)}>{event.title}</a></h3>
+              <h3><a href={eventPath(event)}>{eventDisplayTitle(event)}</a></h3>
+              {eventHookText(event) && <p class="pick-hook">{eventHookText(event)}</p>}
               <p>
-                {formatEventDate(event).replace(/, \d{4}/, "")}
-                {!eventHasClockTime(event) || event.time_tbd ? " · Time TBA" : ""}
+                {pickWhen(event)}
                 {placeName(event.venue) ? ` · ${placeName(event.venue)}` : ""}
               </p>
+              {eventWhoChip(event) && <p class="pick-who">{eventWhoChip(event)}</p>}
             </li>
           ))}
         </ul>
@@ -48,4 +63,6 @@ const picks = weekendPicks(await getSiteEvents(), city, new Date());
 .weekend-picks h3 a { color: var(--ink); text-decoration: none; }
 .weekend-picks h3 a:hover, .weekend-picks h3 a:focus-visible { text-decoration: underline; }
 .weekend-picks p { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.95rem; }
+.weekend-picks .pick-hook { color: var(--ink); }
+.weekend-picks .pick-who { display: inline-block; margin-top: 0.4rem; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); color: var(--ink); font-size: 0.72rem; font-weight: 700; }
 </style>

@@ -1,6 +1,7 @@
 import {
   BUSINESS_EVENT_CATEGORIES,
   GENERAL_EVENT_CATEGORY_LABELS,
+  isEventSuits,
   isGeneralEventCategory,
   type EventData,
 } from "./eventSchema";
@@ -14,6 +15,7 @@ import {
   formatPrice,
   isDateOnly,
   isUpcoming,
+  multiDayRangeLabel,
   placeName,
   primaryCategory,
   sortByStart,
@@ -114,29 +116,71 @@ export function tameShoutyTitle(title: string): string {
   );
 }
 
-/** Cut at a word boundary, never mid-word. */
-function clampWords(text: string, max: number): string {
+const WHO_LABELS: Record<string, string> = {
+  whole_family: "Whole family",
+  young_kids: "Young kids",
+  teens_up: "Teens and up",
+  adults: "Adults",
+  "21_plus": "21+",
+};
+
+/** Plain name: `display_title` when the export has one, otherwise the tamed scraped title. */
+export function eventDisplayTitle(event: EventData): string {
+  const given = event.display_title?.replace(/\s+/g, " ").trim();
+  if (given) return given;
+  return tameShoutyTitle(event.title);
+}
+
+/** The hook line, or blank when the export has not written one yet. */
+export function eventHookText(event: EventData): string {
+  return event.hook?.replace(/\s+/g, " ").trim() ?? "";
+}
+
+/** "Who: Whole family", or blank when `suits` is missing. */
+export function eventWhoChip(event: EventData): string {
+  if (!event.suits || !isEventSuits(event.suits)) return "";
+  const label = WHO_LABELS[event.suits];
+  return label ? `Who: ${label}` : "";
+}
+
+/** "Dec 19" from a Chicago calendar day. */
+function formatMonthDay(ymdDate: string): string {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymdDate);
+  if (!match) return ymdDate;
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  const month = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" }).format(date);
+  return `${month} ${date.getUTCDate()}`;
+}
+
+/** Shorten at a word boundary. A single over-long word is cut so the city and date still fit. */
+function shortenAtWord(text: string, max: number): string {
   if (text.length <= max) return text;
-  const cut = text.slice(0, max - 1);
-  const space = cut.lastIndexOf(" ");
-  return `${(space > max / 2 ? cut.slice(0, space) : cut).replace(/[\s:–—,-]+$/, "")}…`;
+  if (max < 1) return "";
+  const slice = text.slice(0, max);
+  const space = slice.lastIndexOf(" ");
+  const cut = (space > 0 ? slice.slice(0, space) : slice).replace(/[\s:–—,-]+$/u, "").trim();
+  return cut || slice.trim();
 }
 
 /**
- * `{Title} in Springfield, MO · Dec 19, 2026 | 417 Local`, kept to 60 characters by dropping the city first, then
- * shortening the event name at a word boundary. The date and the brand always stay.
+ * `{display_title} in {City} · {Mon D}`, at most 60 characters.
+ * ` | 417 Local` is added only when the full line still fits.
+ * A long name is shortened at a word boundary. The city and the date stay.
+ * A multi-day run uses the range (`Dec 2–12`), never only the opening day.
  */
 export function eventPageTitle(event: EventData): string {
-  const name = tameShoutyTitle(event.title);
-  const tail = ` · ${formatShortDate(event)}${BRAND}`;
-  const withCity = ` in ${eventCityName(event)}, MO${tail}`;
-  if (name.length + withCity.length <= 60) return `${name}${withCity}`;
-  if (name.length + tail.length <= 60) return `${name}${tail}`;
-  return `${clampWords(name, 60 - tail.length)}${tail}`;
+  const name = eventDisplayTitle(event);
+  const when = multiDayRangeLabel(event) ?? formatMonthDay(eventChicagoDate(event));
+  const place = ` in ${eventCityName(event)} · ${when}`;
+  if (name.length + place.length + BRAND.length <= 60) return `${name}${place}${BRAND}`;
+  if (name.length + place.length <= 60) return `${name}${place}`;
+  return `${shortenAtWord(name, 60 - place.length)}${place}`;
 }
 
-/** Meta description from the write-up, 155 characters or fewer, ending on a sentence or a word. */
+/** Meta description: the hook, or the write-up clamped to 155 characters. */
 export function eventMetaDescription(event: EventData): string {
+  const hook = eventHookText(event);
+  if (hook) return clampMeta(hook);
   const writeup = eventDescriptionBody(event);
   if (writeup) return clampMeta(writeup);
   return clampMeta(
@@ -390,13 +434,13 @@ export function eventJsonLd(event: EventData): Record<string, unknown> {
   const data: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Event",
-    name: event.title,
+    name: eventDisplayTitle(event),
     startDate,
     endDate: jsonLdEnd(event, start),
     eventStatus: "https://schema.org/EventScheduled",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     url: pageUrl,
-    description: eventDescriptionBody(event) || eventMetaDescription(event),
+    description: eventMetaDescription(event),
     location: {
       "@type": "Place",
       ...(venue ? { name: venue } : {}),

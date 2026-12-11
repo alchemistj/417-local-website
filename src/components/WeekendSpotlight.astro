@@ -1,8 +1,8 @@
 ---
-import { eventCardDate } from "../lib/eventCard";
 import FridayNightCallout from "./FridayNightCallout.astro";
+import { eventShownDate } from "../lib/eventCard";
 import { eventListTime } from "../lib/calendarView";
-import { listRowPlace } from "../lib/eventPage";
+import { eventDisplayTitle, eventHookText, eventWhoChip, listRowPlace } from "../lib/eventPage";
 import { cityWeekendPath, eventCityName, eventPath } from "../lib/eventPaths";
 import { getSiteEvents } from "../lib/loadEvents";
 import type { EventData } from "../lib/eventSchema";
@@ -33,14 +33,18 @@ function cardVenue(event: EventData): string {
     {picks.length > 0 ? (
       <ul class="weekend-spot-grid">
         {picks.map((event) => {
-          const date = eventCardDate(event);
+          const date = eventShownDate(event, { now });
           const when = eventListTime(event);
+          const hook = eventHookText(event);
+          const who = eventWhoChip(event);
           return (
             <li>
               <a class="weekend-spot-card" href={eventPath(event)}>
                 <span class="weekend-spot-when">{date.weekday} {date.month} {date.day}</span>
                 <span class="weekend-spot-time">{when === "Time TBA" ? "Time\u00A0TBA" : when}</span>
-                <span class="weekend-spot-title">{event.title}</span>
+                <span class="weekend-spot-title">{eventDisplayTitle(event)}</span>
+                {hook && <span class="weekend-spot-hook">{hook}</span>}
+                {who && <span class="weekend-spot-who">{who}</span>}
                 <span class="weekend-spot-venue">{cardVenue(event)}</span>
               </a>
             </li>
@@ -67,6 +71,8 @@ function cardVenue(event: EventData): string {
   .weekend-spot-when, .weekend-spot-time { font-size: 0.85rem; font-weight: 700; color: var(--blue); }
   .weekend-spot-time { color: var(--muted); }
   .weekend-spot-title { font-weight: 700; line-height: 1.35; }
+  .weekend-spot-hook { font-size: 0.92rem; line-height: 1.35; }
+  .weekend-spot-who { align-self: flex-start; margin-top: 0.2rem; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); font-size: 0.72rem; font-weight: 700; }
   .weekend-spot-venue { color: var(--muted); font-size: 0.92rem; }
   .weekend-spot-more { margin: 0.9rem 0 0; }
   @media (min-width: 720px) {

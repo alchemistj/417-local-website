@@ -12,6 +12,7 @@ import { cityWeekendCopy, cityWeekendPage } from "../src/data/staticPages";
 import { WEEKEND_INTRO } from "../src/data/weekendCities";
 import { eventSectionRoutes, listedCategories } from "../src/lib/eventRoutes";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, eventCitySlug, eventPath } from "../src/lib/eventPaths";
+import { eventDisplayTitle } from "../src/lib/eventPage";
 import { chicagoYmd, thisWeekendView } from "../src/lib/events";
 import { uniqueUpcomingEvents } from "../src/lib/calendarView";
 import { readRecurringDir } from "../src/lib/recurring";
@@ -355,7 +356,7 @@ describe.skipIf(!built)("built site", () => {
     expect(hub).toContain('href="/business-events/springfield-mo/"');
     const [featured] = topWeekendEvents(siteEvents, "springfield", builtAt, 1);
     if (featured) {
-      expect(hub).toContain(featured.title);
+      expect(decode(hub)).toContain(eventDisplayTitle(featured));
       expect(hub).toContain(`href="${eventPath(featured)}"`);
     }
     expect(hub).not.toContain('class="sw-picks"');
@@ -381,7 +382,7 @@ describe.skipIf(!built)("built site", () => {
     if (dontMissAt !== -1 && upcomingAt !== -1) expect(dontMissAt).toBeLessThan(upcomingAt);
     const unique = uniqueUpcomingEvents(springfield, [], "springfield", builtAt);
     if (unique.length > 0) expect(headings).toContain(eventsCopy.hub.upcomingHeading);
-    for (const event of unique) expect(decode(cityHub)).toContain(event.title);
+    for (const event of unique) expect(decode(cityHub)).toContain(eventDisplayTitle(event));
 
     const builtCategories = listedCategories(springfield, builtAt);
     for (const slug of GENERAL_EVENT_CATEGORIES) {
@@ -446,11 +447,11 @@ describe.skipIf(!built)("built site", () => {
           continue;
         }
         expect(weekendText).toContain(group.heading);
-        for (const event of group.events) expect(weekendText).toContain(event.title);
+        for (const event of group.events) expect(weekendText).toContain(eventDisplayTitle(event));
       }
     } else {
       expect(weekendText).toContain(eventsCopy.thisWeekend.emptyState);
-      for (const event of view.fallback) expect(weekendText).toContain(event.title);
+      for (const event of view.fallback) expect(weekendText).toContain(eventDisplayTitle(event));
     }
 
     for (const slug of GENERAL_EVENT_CATEGORIES) {

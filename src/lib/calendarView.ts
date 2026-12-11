@@ -6,6 +6,7 @@ import {
   chicagoDateParts,
   chicagoYmd,
   eventChicagoDate,
+  eventOccursOn,
   eventHasClockTime,
   formatDayHeading,
   isDateOnly,
@@ -597,7 +598,12 @@ export function dedupeSameDayEvents(events: EventData[]): EventData[] {
 }
 
 export function eventsOnDate(events: EventData[], city: string, date: string, now: Date): EventData[] {
-  return sortByStart(events.filter((event) => eventCitySlug(event) === city && isUpcoming(event, now) && eventChicagoDate(event) === date));
+  return sortByStart(events.filter((event) => eventCitySlug(event) === city && isUpcoming(event, now) && eventOccursOn(event, date)));
+}
+
+/** Today and other family lists: the day's events, without 21+ nights. */
+export function familyEventsOnDate(events: EventData[], city: string, date: string, now: Date): EventData[] {
+  return eventsOnDate(events, city, date, now).filter((event) => event.suits !== "21_plus");
 }
 
 export function eventsBetween(events: EventData[], city: string, now: Date, startOffset: number, endOffset: number): EventData[] {
