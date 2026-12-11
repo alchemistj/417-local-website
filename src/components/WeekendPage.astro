@@ -33,8 +33,10 @@ const events = allEvents.filter((event) => eventCitySlug(event) === city);
 // the business events page, and store promos, resort-guest and online-only rows stay off.
 const cleanIds = new Set(filterJunk(events).map((event) => event.id));
 const isBusiness = (event: (typeof events)[number]) => classifyEvent(event).audience === "B2B";
+// Graduations are for the graduates' families, not a weekend plan.
+const isCeremony = (event: (typeof events)[number]) => /\b(commencement|graduation)\b/i.test(event.title);
 const businessCount = weekendPageDays(events.filter(isBusiness), now).reduce((sum, day) => sum + day.events.length, 0);
-const days = weekendPageDays(events.filter((event) => cleanIds.has(event.id) && !isBusiness(event)), now);
+const days = weekendPageDays(events.filter((event) => cleanIds.has(event.id) && !isBusiness(event) && !isCeremony(event)), now);
 const filled = days.filter((day) => day.events.length > 0);
 const emptyLine = emptyWeekendDaysLine(days);
 const listed = days.flatMap((day) => day.events);
