@@ -529,12 +529,12 @@
     },
     {
       "source": "/events/springfield-business-events/professional-development",
-      "destination": "/business-events/springfield-mo/certifications-and-training/",
+      "destination": "/business-events/springfield-mo/",
       "statusCode": 301
     },
     {
       "source": "/events/springfield-business-events/professional-development/",
-      "destination": "/business-events/springfield-mo/certifications-and-training/",
+      "destination": "/business-events/springfield-mo/",
       "statusCode": 301
     },
     {

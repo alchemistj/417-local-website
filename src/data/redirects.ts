@@ -88,7 +88,8 @@ export function buildRedirects(): Redirect[] {
     [OLD_BUSINESS_PATHS.hub]: businessHubPath("springfield", "MO"),
     [OLD_BUSINESS_PATHS.networking]: businessNichePath("springfield", "MO", "networking"),
     [OLD_BUSINESS_PATHS.entrepreneurship]: businessNichePath("springfield", "MO", "small-business-and-entrepreneurs"),
-    [OLD_BUSINESS_PATHS.professionalDevelopment]: businessNichePath("springfield", "MO", "certifications-and-training"),
+    // The training niche page only exists while it has events, so this goes to the hub that always exists.
+    [OLD_BUSINESS_PATHS.professionalDevelopment]: businessHubPath("springfield", "MO"),
     [OLD_BUSINESS_PATHS.pass1Networking]: businessNichePath("springfield", "MO", "networking"),
   };
   for (const [old, dest] of Object.entries(businessMoves)) movedEventPages[old.replace(/^\/+|\/+$/g, "")] = dest;
