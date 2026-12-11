@@ -163,4 +163,6 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
   .weekend-business { margin: 0.75rem 0 0; color: var(--muted); }
   /* The guide skyline sits in the bottom padding. Extra room keeps the lead off the buildings. */
   :global(.page-band.skyline-band) { padding-bottom: 14rem; }
+  /* At desktop widths the tower reached the second line of the intro. */
+  @media (min-width: 1024px) { :global(.page-band.skyline-band .lead) { margin-bottom: 1.5rem; } }
 </style>

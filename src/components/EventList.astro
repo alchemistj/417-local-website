@@ -68,7 +68,8 @@ function rowVenue(event: EventData): string {
           const date = shown ?? eventCardDate(event);
           // A later day of a run has no listed show time. Show the weekday, not the opening clock time.
           if (shown && !shown.ranged && shown.ymd && shown.ymd !== eventChicagoDate(event)) {
-            when = shown.weekday || when;
+            // The date tile already says the day, so a later day of a run shows no time line.
+            when = "";
           }
           const title = eventDisplayTitle(event);
           const hook = eventHookText(event);
@@ -90,8 +91,8 @@ function rowVenue(event: EventData): string {
                 <span class="event-row-text">
                   <span class="event-line">
                     <span class="event-title">{title}</span>
-                    {place && <span class="event-place"> · {place}</span>}
-                    {range && <span class="event-place"> · Runs {range}</span>}
+                    {place && <span class="event-place">{place}</span>}
+                    {range && <span class="event-runs">Runs {range}</span>}
                   </span>
                   {hook && <span class="event-hook">{hook}</span>}
                   {(who || free || tags.length > 0) && (
@@ -117,4 +118,27 @@ function rowVenue(event: EventData): string {
   .date-tile-day.is-range { font-size: 0.95rem; letter-spacing: -0.03em; }
   /* Tags read as separate chips, never one run-on line ("Arts & CultureConcert or Show"). */
   .event-tag { display: inline-block; white-space: nowrap; margin: 0.15rem 0.35rem 0 0; padding: 0 0.45rem; border-radius: 999px; background: var(--tint); }
+  /* Rows at phone width (Sonnet Design Architect, Dec 11): two columns, the time under the date tile,
+     the text gets the full width, venue and "Runs" on their own lines, title clamped to 3 lines. */
+  .event-runs { color: var(--muted); }
+  @media (max-width: 600px) {
+    .event-row-link {
+      grid-template-columns: 56px minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+      grid-template-areas: "tile text" "when text";
+      gap: 4px 12px;
+      align-items: start;
+    }
+    .date-tile { grid-area: tile; width: 56px; }
+    .event-when { grid-area: when; padding: 0; background: none; font-size: 12px; line-height: 1.2; white-space: nowrap; }
+    .event-row-text { grid-area: text; min-width: 0; }
+    .event-title { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .event-place { display: block; margin-top: 2px; font-size: 14px; }
+    .event-runs { display: block; margin-top: 2px; font-size: 13px; }
+    .event-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .event-tags > * { margin: 0; font-size: 12px; white-space: nowrap; }
+  }
+  @media (min-width: 601px) {
+    .event-place::before, .event-runs::before { content: " · "; }
+  }
 </style>
