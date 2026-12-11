@@ -37,8 +37,9 @@ export function shortMonthDay(ymdDate: string): string {
   return `${month} ${date.getUTCDate()}`;
 }
 
-/** Titles and descriptions that are 21+ nights, not a family Friday. */
+/** Titles, descriptions, or `suits` that are 21+ nights, not a family Friday. */
 export function isAdultsOnlyEvent(event: EventData): boolean {
+  if (event.suits === "21_plus") return true;
   return ADULTS_ONLY.test(`${event.title}\n${event.description ?? ""}`);
 }
 
@@ -113,6 +114,11 @@ function isFridayCandidate(event: EventData, friday: string, peers: EventData[],
   if (isAdultsOnlyEvent(event)) return false;
   if (isSeriesOrRecurringClass(event, peers, recurring)) return false;
   return true;
+}
+
+/** Events for /friday-night/ when the hand-checked list is stale. 21+ stays off. */
+export function fridayNightFallback(events: EventData[], recurring: RecurringItem[], now: Date): EventData[] {
+  return pickFridayEvents(events, recurring, now);
 }
 
 /**

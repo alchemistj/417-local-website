@@ -92,6 +92,20 @@ export function eventCardNode(model: EventCardModel): FlexNode {
     lineClamp: 3,
     color: "#ffffff",
   }));
+  if (model.hook) {
+    text.push(block(model.hook, {
+      width: 760,
+      marginTop: 12,
+      fontSize: 26,
+      fontWeight: 400,
+      lineHeight: 1.3,
+      lineClamp: 2,
+      color: "#ffffff",
+    }));
+  }
+  if (model.who) {
+    text.push(block(model.who, { marginTop: 12, fontSize: 22, fontWeight: 700, color: "#ffffff" }));
+  }
   if (model.runLabel) {
     text.push(block(model.runLabel, { marginTop: 18, fontSize: 28, fontWeight: 400, color: "#ffffff" }));
   }
@@ -140,7 +154,13 @@ export function eventCardNode(model: EventCardModel): FlexNode {
             },
             children: [
               block(model.month, { fontSize: 26, fontWeight: 700, letterSpacing: 2, textTransform: "uppercase", color: "#ffffff" }),
-              block(model.day, { marginTop: 6, fontSize: 108, fontWeight: 700, lineHeight: 0.9, color: "#ffffff" }),
+              block(model.day, {
+                marginTop: 6,
+                fontSize: model.day.length > 2 ? 64 : 108,
+                fontWeight: 700,
+                lineHeight: 0.9,
+                color: "#ffffff",
+              }),
               block(model.schedule, { marginTop: 14, fontSize: 24, fontWeight: 400, color: "#ffffff" }),
             ],
           },
@@ -191,7 +211,7 @@ export function readEventDirectory(dir: string): EventData[] {
 
 /** Model used for the share image. The price line stays on the page header. */
 export function eventShareModel(event: EventData, events: EventData[], now: Date): EventCardModel {
-  return eventCardModel(event, { runRange: runRangeLabel(eventRun(event, events, now)), price: "" });
+  return eventCardModel(event, { runRange: runRangeLabel(eventRun(event, events, now)), price: "", now });
 }
 
 /**

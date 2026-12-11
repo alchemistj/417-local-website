@@ -23,8 +23,10 @@ interface Props {
   indexable?: boolean;
   crumbName?: string;
   emptyState?: string;
+  /** Chicago day these rows belong to, so a multi-day run shows this day. */
+  onDate?: string;
 }
-const { meta, h1, cityName, hubPath, events, weekly, prev, next, chips, city, intro, indexable = false, crumbName, emptyState } = Astro.props;
+const { meta, h1, cityName, hubPath, events, weekly, prev, next, chips, city, intro, indexable = false, crumbName, emptyState, onDate } = Astro.props;
 
 /** Short enough to stay on one line at 390px: "Fri, Nov 13". */
 function shortDayLabel(ymdDate: string): string {
@@ -59,7 +61,7 @@ function shortDayLabel(ymdDate: string): string {
   </nav>
   {events.length === 0 && weekly.length === 0 && emptyState && <p>{emptyState}</p>}
   {events.length > 0 && <EventFilters />}
-  {events.length > 0 && <EventList events={events} headings={false} idPrefix="day" />}
+  {events.length > 0 && <EventList events={events} headings={false} idPrefix="day" onDate={onDate} />}
   {weekly.length > 0 && (
     <section id="weekly" aria-labelledby="weekly-heading">
       <h2 id="weekly-heading">Weekly happenings this day</h2>

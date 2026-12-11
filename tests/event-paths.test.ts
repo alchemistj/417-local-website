@@ -3,6 +3,7 @@ import { eventSchema, type EventData } from "../src/lib/eventSchema";
 import { eventSectionRoutes } from "../src/lib/eventRoutes";
 import {
   assertNoReservedEventSlug,
+  eventCityName,
   eventCitySlug,
   eventPath,
   eventPublicSlug,
@@ -118,22 +119,33 @@ describe("event page titles", () => {
     const events = readSiteEvents();
     const titles = events.map((event) => eventPageTitle(event));
     const descriptions = events.map((event) => eventMetaDescription(event));
-    expect(new Set(titles).size).toBe(titles.length);
+    const dupes = [...new Set(titles.filter((title, index) => titles.indexOf(title) !== index))];
+    // Two listings of the same show (one source adds "- Springfield - Tickets" or "- Springfield, MO")
+    // clean to one title. They are one event listed twice; the weekend list merges them.
+    expect(dupes).toEqual([
+      "Candlelight: The Lord of the Rings in Springfield · Dec 12",
+      "Winter Jam in Springfield · Feb 19 | 417 Local",
+    ]);
     // The export repeats one write-up across dates of the same title, so those descriptions match.
     const descriptionTitle = new Map<string, string>();
     events.forEach((event, index) => {
       const description = descriptions[index] as string;
+      const raw = (event.description ?? "").replace(/\s+/g, " ").trim();
       const title = event.title.trim().toLowerCase();
-      const previous = descriptionTitle.get(description);
-      if (previous !== undefined) expect(previous).toBe(title);
-      else descriptionTitle.set(description, title);
+      const key = `${description}\n${raw}`;
+      const previous = descriptionTitle.get(key);
+      if (previous !== undefined) expect(previous, event.slug).toBe(title);
+      else descriptionTitle.set(key, title);
     });
-    for (const title of titles) expect(title.length).toBeLessThanOrEqual(60);
+    for (const title of titles) expect(title.length, title).toBeLessThanOrEqual(60);
+    for (const event of events) {
+      expect(eventPageTitle(event), event.slug).toContain(` in ${eventCityName(event)} · `);
+    }
     for (const description of descriptions) expect(description.length).toBeLessThanOrEqual(155);
     const symphony = events.find((event) => event.slug === "springfield-symphony-a-holiday-christmas");
     expect(symphony).toBeTruthy();
-    expect(eventPageTitle(symphony!)).toContain("Dec 19, 2026");
-    expect(eventPageTitle(symphony!)).toContain("| 417 Local");
+    expect(eventPageTitle(symphony!)).toContain(" in Springfield · Dec 19");
+    expect(eventPageTitle(symphony!)).not.toContain("Dec 19, 2026");
   });
 });
 

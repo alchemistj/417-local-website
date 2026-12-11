@@ -1,9 +1,19 @@
 import { createHash } from "node:crypto";
 import { eventListTime } from "./calendarView";
-import { categoryLabel, venueIsJustAddress } from "./eventPage";
+import { categoryLabel, eventDisplayTitle, eventHookText, eventWhoChip, venueIsJustAddress } from "./eventPage";
 import { eventCityName } from "./eventPaths";
 import type { EventData } from "./eventSchema";
-import { DEFAULT_TIMEZONE, isDateOnly, placeName, primaryCategory } from "./events";
+import {
+  DEFAULT_TIMEZONE,
+  chicagoYmd,
+  eventChicagoDate,
+  eventOccursOn,
+  isDateOnly,
+  multiDayBounds,
+  multiDayRangeLabel,
+  placeName,
+  primaryCategory,
+} from "./events";
 
 /**
  * Muted category colors for the typographic card. White text on every stop
@@ -95,14 +105,59 @@ function cardZone(event: EventData): { date: Date; timeZone: string } | null {
 export function eventCardDate(event: EventData): EventCardDate {
   const zoned = cardZone(event);
   if (!zoned) return { month: "", day: "", weekday: "" };
+  return dateParts(zoned.date, zoned.timeZone);
+}
+
+function dateParts(date: Date, timeZone: string): EventCardDate {
   const parts = new Intl.DateTimeFormat("en-US", {
     month: "short",
     day: "numeric",
     weekday: "short",
-    timeZone: zoned.timeZone,
-  }).formatToParts(zoned.date);
+    timeZone,
+  }).formatToParts(date);
   const value = (type: Intl.DateTimeFormatPartTypes) => parts.find((part) => part.type === type)?.value ?? "";
   return { month: value("month"), day: value("day"), weekday: value("weekday") };
+}
+
+/** Calendar parts for a `YYYY-MM-DD` day, read as that calendar day. */
+function partsFromYmd(ymdDate: string): EventCardDate {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymdDate);
+  if (!match) return { month: "", day: "", weekday: "" };
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  return dateParts(date, "UTC");
+}
+
+export interface ShownDate extends EventCardDate {
+  /** The Chicago day this card represents, when it is a single day. */
+  ymd: string;
+  /** The day text is a range such as "2–12", not one date. */
+  ranged: boolean;
+}
+
+/**
+ * The date a card should show. A list day wins (a Friday row shows Friday).
+ * On the event page, a run that includes today shows today. A run that has not
+ * started shows the range when it fits in one month, never only the opening day.
+ */
+export function eventShownDate(event: EventData, options: { onDate?: string | null; now?: Date } = {}): ShownDate {
+  const startYmd = eventChicagoDate(event);
+  const start = eventCardDate(event);
+  const onDate = options.onDate && eventOccursOn(event, options.onDate) ? options.onDate : "";
+  if (onDate) return { ...partsFromYmd(onDate), ymd: onDate, ranged: false };
+  const bounds = multiDayBounds(event);
+  if (!bounds) return { ...start, ymd: startYmd, ranged: false };
+  const today = chicagoYmd(options.now ?? new Date());
+  if (today >= bounds.first && today <= bounds.last) {
+    return { ...partsFromYmd(today), ymd: today, ranged: false };
+  }
+  if (today < bounds.first) {
+    const first = partsFromYmd(bounds.first);
+    const last = partsFromYmd(bounds.last);
+    if (first.month && first.month === last.month) {
+      return { month: first.month, day: `${first.day}–${last.day}`, weekday: first.weekday, ymd: bounds.first, ranged: true };
+    }
+  }
+  return { ...start, ymd: startYmd, ranged: false };
 }
 
 /** A clock time is listed. Date-only and `time_tbd` events have no time. */
@@ -127,6 +182,8 @@ export interface EventCardModel {
   schedule: string;
   category: string;
   title: string;
+  hook: string;
+  who: string;
   runLabel: string | null;
   price: string;
   venueName: string;
@@ -139,23 +196,32 @@ export interface EventCardOptions {
   runRange?: string | null;
   /** Header-only price line. The share image leaves this blank. */
   price?: string | null;
+  /** The list day this row belongs to, so a Friday row shows Friday. */
+  onDate?: string | null;
+  /** Build time. A multi-day run that includes this day shows this day. */
+  now?: Date;
 }
 
 export function eventCardModel(event: EventData, options: EventCardOptions = {}): EventCardModel {
-  const date = eventCardDate(event);
+  const shown = eventShownDate(event, { onDate: options.onDate, now: options.now });
   const rawVenue = placeName(event.venue).replace(/\s+/g, " ").trim();
   // A venue that is only a street address adds nothing in the card header.
   const venueName = venueIsJustAddress(rawVenue, placeName(event.address)) ? "" : rawVenue;
   const cityName = eventCityName(event);
-  const range = options.runRange?.replace(/\s+/g, " ").trim();
+  const range = options.runRange?.replace(/\s+/g, " ").trim() || multiDayRangeLabel(event) || "";
   const slug = primaryCategory(event);
+  let schedule = eventCardSchedule(event);
+  if (shown.ranged) schedule = eventCardHasTime(event) ? eventListTime(event) : "Multi-day";
+  else if (shown.ymd && shown.ymd !== eventChicagoDate(event)) schedule = shown.weekday || schedule;
   return {
     palette: cardPaletteForCategory(slug),
-    month: date.month,
-    day: date.day,
-    schedule: eventCardSchedule(event),
+    month: shown.month,
+    day: shown.day,
+    schedule,
     category: slug ? categoryLabel(slug).toLocaleUpperCase("en-US") : "",
-    title: event.title.replace(/\s+/g, " ").trim(),
+    title: eventDisplayTitle(event),
+    hook: eventHookText(event),
+    who: eventWhoChip(event),
     runLabel: range ? `Runs ${range}` : null,
     price: options.price?.replace(/\s+/g, " ").trim() ?? "",
     venueName,
@@ -166,13 +232,13 @@ export function eventCardModel(event: EventData, options: EventCardOptions = {})
 
 /** Every string the card paints, in reading order. */
 export function eventCardText(model: EventCardModel): string[] {
-  return [model.month, model.day, model.schedule, model.category, model.title, model.runLabel, model.price, model.venueLine].filter(
+  return [model.month, model.day, model.schedule, model.category, model.title, model.hook, model.who, model.runLabel, model.price, model.venueLine].filter(
     (line): line is string => Boolean(line),
   );
 }
 
 /** Bump when the picture changes but the event fields do not. */
-export const EVENT_CARD_RENDER_VERSION = "2";
+export const EVENT_CARD_RENDER_VERSION = "3";
 
 /** Cache key for the share image. Price is header-only, so it is not part of the picture. */
 export function eventCardCacheKey(model: EventCardModel): string {
@@ -183,6 +249,8 @@ export function eventCardCacheKey(model: EventCardModel): string {
     schedule: model.schedule,
     category: model.category,
     title: model.title,
+    hook: model.hook,
+    who: model.who,
     runLabel: model.runLabel,
     venueLine: model.venueLine,
     from: model.palette.from,

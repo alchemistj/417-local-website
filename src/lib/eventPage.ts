@@ -1,6 +1,7 @@
 import {
   BUSINESS_EVENT_CATEGORIES,
   GENERAL_EVENT_CATEGORY_LABELS,
+  isEventSuits,
   isGeneralEventCategory,
   type EventData,
 } from "./eventSchema";
@@ -14,6 +15,7 @@ import {
   formatPrice,
   isDateOnly,
   isUpcoming,
+  multiDayRangeLabel,
   placeName,
   primaryCategory,
   sortByStart,
@@ -114,29 +116,108 @@ export function tameShoutyTitle(title: string): string {
   );
 }
 
-/** Cut at a word boundary, never mid-word. */
-function clampWords(text: string, max: number): string {
+const WHO_LABELS: Record<string, string> = {
+  whole_family: "Whole family",
+  young_kids: "Young kids",
+  teens_up: "Teens and up",
+  adults: "Adults",
+  "21_plus": "21+",
+};
+
+/** Plain name: `display_title` when the export has one, otherwise the tamed scraped title. */
+export function eventDisplayTitle(event: EventData): string {
+  const given = event.display_title?.replace(/\s+/g, " ").trim();
+  if (given) return given;
+  return tameShoutyTitle(cleanScrapedTitle(event.title));
+}
+
+const MONTHS = "jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec";
+const SCRAPE_TAILS = [
+  // "- Springfield - Tickets", "| Springfield", ": Free Springfield Event", "- Springfield Missouri"
+  /\s*[-–—|:]\s*(?:free\s+)?(?:springfield|sgf)(?:,?\s*(?:mo|missouri))?(?:\s+event)?\s*$/iu,
+  /\s*[-–—|:]\s*tickets?\s*$/iu,
+  /\s*[-–—|:]\s*free\s+(?:springfield\s+)?event\s*$/iu,
+];
+// "Sat. December 12th" or "December 12th" glued into a scraped name. The page shows the date.
+const SCRAPE_DATE = new RegExp(
+  `\\s*\\b(?:(?:mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)[a-z]*\\.?,?\\s+)?(?:${MONTHS})[a-z]*\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?\\b`,
+  "iu",
+);
+
+/**
+ * Fallback until the engine's display_title arrives: strip the listing-site noise from a scraped
+ * title (city tails, "Tickets", glued-in dates). Leaves the name alone when stripping would empty it.
+ */
+export function cleanScrapedTitle(title: string): string {
+  let out = title.replace(/\s+/g, " ").trim();
+  for (let i = 0; i < 4; i += 1) {
+    const before = out;
+    for (const tail of SCRAPE_TAILS) out = out.replace(tail, "");
+    out = out.replace(SCRAPE_DATE, "").replace(/[\s:–—,|-]+$/u, "").trim();
+    if (out === before) break;
+  }
+  return out.length >= 3 ? out : title.trim();
+}
+
+/** The hook line, or blank when the export has not written one yet. */
+export function eventHookText(event: EventData): string {
+  return event.hook?.replace(/\s+/g, " ").trim() ?? "";
+}
+
+/** "Who: Whole family", or blank when `suits` is missing. */
+export function eventWhoChip(event: EventData): string {
+  if (!event.suits || !isEventSuits(event.suits)) return "";
+  const label = WHO_LABELS[event.suits];
+  return label ? `Who: ${label}` : "";
+}
+
+/** "Dec 19" from a Chicago calendar day. */
+function formatMonthDay(ymdDate: string): string {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(ymdDate);
+  if (!match) return ymdDate;
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  const month = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" }).format(date);
+  return `${month} ${date.getUTCDate()}`;
+}
+
+const TRAILING_FILLER = /(?:\s+(?:a|an|the|with|and|of|for|to|at|in|on|by|&)|\s*[:–—,|-])+$/iu;
+
+/**
+ * Shorten a name to `max`. A name with a dash subtitle ("Disney's The Lion King – Great …") keeps the
+ * part before the dash when it fits. Otherwise cut at a word and drop a dangling "with a",
+ * "the", "&" or dash, so the title never ends mid-phrase.
+ */
+function shortenAtWord(text: string, max: number): string {
   if (text.length <= max) return text;
-  const cut = text.slice(0, max - 1);
-  const space = cut.lastIndexOf(" ");
-  return `${(space > max / 2 ? cut.slice(0, space) : cut).replace(/[\s:–—,-]+$/, "")}…`;
+  if (max < 1) return "";
+  const head = text.split(/\s+[–—|-]\s+/u)[0]?.trim() ?? "";
+  const headIsCity = /^(?:springfield|sgf)(?:,?\s*(?:mo|missouri))?$/iu.test(head);
+  if (head.length >= 8 && head.length <= max && !headIsCity) return head;
+  const slice = text.slice(0, max);
+  const space = slice.lastIndexOf(" ");
+  const cut = (space > 0 ? slice.slice(0, space) : slice).replace(TRAILING_FILLER, "").trim();
+  return cut || slice.trim();
 }
 
 /**
- * `{Title} in Springfield, MO · Dec 19, 2026 | 417 Local`, kept to 60 characters by dropping the city first, then
- * shortening the event name at a word boundary. The date and the brand always stay.
+ * `{display_title} in {City} · {Mon D}`, at most 60 characters.
+ * ` | 417 Local` is added only when the full line still fits.
+ * A long name is shortened at a word boundary. The city and the date stay.
+ * A multi-day run uses the range (`Dec 2–12`), never only the opening day.
  */
 export function eventPageTitle(event: EventData): string {
-  const name = tameShoutyTitle(event.title);
-  const tail = ` · ${formatShortDate(event)}${BRAND}`;
-  const withCity = ` in ${eventCityName(event)}, MO${tail}`;
-  if (name.length + withCity.length <= 60) return `${name}${withCity}`;
-  if (name.length + tail.length <= 60) return `${name}${tail}`;
-  return `${clampWords(name, 60 - tail.length)}${tail}`;
+  const name = eventDisplayTitle(event);
+  const when = multiDayRangeLabel(event) ?? formatMonthDay(eventChicagoDate(event));
+  const place = ` in ${eventCityName(event)} · ${when}`;
+  if (name.length + place.length + BRAND.length <= 60) return `${name}${place}${BRAND}`;
+  if (name.length + place.length <= 60) return `${name}${place}`;
+  return `${shortenAtWord(name, 60 - place.length)}${place}`;
 }
 
-/** Meta description from the write-up, 155 characters or fewer, ending on a sentence or a word. */
+/** Meta description: the hook, or the write-up clamped to 155 characters. */
 export function eventMetaDescription(event: EventData): string {
+  const hook = eventHookText(event);
+  if (hook) return clampMeta(hook);
   const writeup = eventDescriptionBody(event);
   if (writeup) return clampMeta(writeup);
   return clampMeta(
@@ -390,13 +471,13 @@ export function eventJsonLd(event: EventData): Record<string, unknown> {
   const data: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Event",
-    name: event.title,
+    name: eventDisplayTitle(event),
     startDate,
     endDate: jsonLdEnd(event, start),
     eventStatus: "https://schema.org/EventScheduled",
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     url: pageUrl,
-    description: eventDescriptionBody(event) || eventMetaDescription(event),
+    description: eventMetaDescription(event),
     location: {
       "@type": "Place",
       ...(venue ? { name: venue } : {}),
@@ -494,6 +575,8 @@ export function eventDescriptionBody(event: EventData): string {
   const kept = sentences.filter((sentence, index) => {
     if (index === 0) return true;
     if (TIME_UNKNOWN.test(sentence)) return false;
+    // The writer's own caveat ("The facts provided don't include ticket prices") is not for readers.
+    if (/\b(?:the\s+)?(?:facts|details|source)\s+(?:provided\s+)?(?:don't|do not|doesn't|does not)\b/i.test(sentence)) return false;
     if (datePattern?.test(sentence)) return false;
     const flat = sentence.toLowerCase().replace(/\./g, "");
     if (street && flat.includes(street)) return false;

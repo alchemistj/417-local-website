@@ -134,6 +134,11 @@ describe("event meta description", () => {
       expect(description.length, event.slug).toBeLessThanOrEqual(155);
       expect(description.endsWith("…"), event.slug).toBe(false);
       expect(description.endsWith("..."), event.slug).toBe(false);
+      const hook = (event.hook ?? "").replace(/\s+/g, " ").trim();
+      if (hook) {
+        expect(description.startsWith(hook.slice(0, description.length)), event.slug).toBe(true);
+        continue;
+      }
       const source = (event.description ?? "").replace(/\s+/g, " ").trim();
       if (source && description !== source) {
         expect(source.startsWith(description), event.slug).toBe(true);

@@ -5,6 +5,7 @@ import { eventPath } from "../src/lib/eventPaths";
 import { listRowPlace } from "../src/lib/eventPage";
 import {
   comingFridayYmd,
+  fridayNightFallback,
   fridayShortfall,
   fridayTextPage,
   hasNonListingSource,
@@ -67,6 +68,9 @@ describe("family and evening filters", () => {
     const brewery = event({ id: "brewery", title: "Brewery Tour", description: "Root beer floats for kids." });
     expect(isAdultsOnlyEvent(brewery)).toBe(false);
     expect(pickFridayEvents([...blocked, brewery], [], NOW).map((item) => item.id)).toEqual(["brewery"]);
+    const quietBar = event({ id: "quiet-bar", title: "Listening Room", description: "A quiet set downtown.", suits: "21_plus" });
+    expect(isAdultsOnlyEvent(quietBar)).toBe(true);
+    expect(fridayNightFallback([quietBar, brewery], [], NOW).map((item) => item.id)).toEqual(["brewery"]);
   });
 
   it("keeps 4 PM and all-day festivals or markets, and drops earlier or ordinary all-day listings", () => {
