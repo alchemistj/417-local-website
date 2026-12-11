@@ -177,6 +177,11 @@ describe("scraped-title fallback (until display_title ships)", () => {
     expect(cleanScrapedTitle("Mid-States Wrestling Sat. December 12th- Springfield Missouri")).toBe("Mid-States Wrestling");
     expect(cleanScrapedTitle("Springfield Symphony")).toBe("Springfield Symphony");
     expect(cleanScrapedTitle("December Market")).toBe("December Market");
+    expect(cleanScrapedTitle("Disney's THE LION KING – Great Southern Bank Broadway Season")).toBe("Disney's THE LION KING");
+    expect(cleanScrapedTitle("It's A Wonderful Life 2026")).toBe("It's A Wonderful Life");
+    expect(cleanScrapedTitle("Country Road Marketplace - Christmas Show")).toBe("Country Road Marketplace - Christmas Show");
+    expect(cleanScrapedTitle("Next to Normal: A Reunion Benefit - Added Performance")).toBe("Next to Normal: A Reunion Benefit - Added Performance");
+    expect(cleanScrapedTitle("Class of 2026")).toBe("Class of 2026");
   });
 
   it("never ends a shortened title on a dangling word", async () => {

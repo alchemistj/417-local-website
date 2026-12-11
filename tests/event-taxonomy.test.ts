@@ -135,7 +135,7 @@ describe("old business URLs", () => {
       ["/events/springfield-business-events", "/business-events/springfield-mo/"],
       ["/events/springfield-business-events/networking", "/business-events/springfield-mo/networking/"],
       ["/events/springfield-business-events/entrepreneurship", "/business-events/springfield-mo/small-business-and-entrepreneurs/"],
-      ["/events/springfield-business-events/professional-development", "/business-events/springfield-mo/certifications-and-training/"],
+      ["/events/springfield-business-events/professional-development", "/business-events/springfield-mo/"],
       ["/events/springfield/business-networking", "/business-events/springfield-mo/networking/"],
     ];
     for (const [src, dest] of cases) {

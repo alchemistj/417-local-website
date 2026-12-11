@@ -292,8 +292,12 @@ describe("weekend URLs", () => {
     const routes = eventSectionRoutes(events, now);
     const routeTitles = routes.map((route) => route.title);
     const repeated = [...new Set(routeTitles.filter((title, index) => routeTitles.indexOf(title) !== index))];
-    // Two listings of one Dec 12 concert share a title until the engine writes display_title.
-    expect(repeated).toEqual(["Candlelight: The Lord of the Rings in Springfield · Dec 12"]);
+    // One event listed twice by two sources shares a title until the engine writes display_title.
+    expect(repeated).toEqual([
+      "Candlelight: The Lord of the Rings in Springfield · Dec 12",
+      "Santa Dive in Springfield · Dec 12 | 417 Local",
+      "Winter Jam in Springfield · Feb 19 | 417 Local",
+    ]);
     expect(routes.some((route) => route.path === "/this-weekend/" || route.path === "/events/this-weekend/")).toBe(false);
     for (const city of WEEKEND_CITY_SLUGS) {
       expect(routes.map((route) => route.path)).toContain(cityWeekendPath(city));

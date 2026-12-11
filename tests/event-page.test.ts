@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { eventCityName } from "../src/lib/eventPaths";
-import { eventMetaDescription, eventPlaceLine, eventRowPlace, listRowPlace } from "../src/lib/eventPage";
+import { eventDescriptionBody, eventMetaDescription, eventPlaceLine, eventRowPlace, listRowPlace } from "../src/lib/eventPage";
 import { withCityLabel } from "../src/data/weekendCities";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
 import { placeName } from "../src/lib/events";
@@ -139,7 +139,8 @@ describe("event meta description", () => {
         expect(description.startsWith(hook.slice(0, description.length)), event.slug).toBe(true);
         continue;
       }
-      const source = (event.description ?? "").replace(/\s+/g, " ").trim();
+      // The meta description is cut from the page body, which already drops date, time and address sentences.
+      const source = eventDescriptionBody(event).replace(/\s+/g, " ").trim();
       if (source && description !== source) {
         expect(source.startsWith(description), event.slug).toBe(true);
         const next = source[description.length] ?? "";

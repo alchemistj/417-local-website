@@ -137,6 +137,11 @@ const SCRAPE_TAILS = [
   /\s*[-–—|:]\s*(?:free\s+)?(?:springfield|sgf)(?:,?\s*(?:mo|missouri))?(?:\s+event)?\s*$/iu,
   /\s*[-–—|:]\s*tickets?\s*$/iu,
   /\s*[-–—|:]\s*free\s+(?:springfield\s+)?event\s*$/iu,
+  // Sponsor or season tail after a dash: "– Great Southern Bank Broadway Season", "- Presented by Mercy".
+  /\s+[-–—|]\s+(?:[^-–—|]*\b(?:season|series)|presented\s+by\b[^-–—|]*)\s*$/iu,
+  // A trailing year: "It's A Wonderful Life 2026". The page already shows the date.
+  // Keeps "Class of 2026" and "Best of 2026" whole.
+  /(?<!\b(?:of|in|since|for))\s+20\d{2}\s*$/iu,
 ];
 // "Sat. December 12th" or "December 12th" glued into a scraped name. The page shows the date.
 const SCRAPE_DATE = new RegExp(

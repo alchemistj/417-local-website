@@ -232,13 +232,13 @@ describe("exported Springfield events for Friday, November 20, 2026", () => {
   it("picks at most 3 real Friday events and says when the week is short", () => {
     expect(page.events.length).toBeLessThanOrEqual(3);
     expect(page.events.map((item) => item.title)).toEqual([
-      "MATT MATHEWS: Not What I Ordered World Tour",
+      "Matt Mathews: Not What I Ordered World Tour",
       "Art of the Ozarks Fine Art Fair",
     ]);
     expect(page.text).toBe(
       [
         "This Friday in Springfield (Nov 20):",
-        `1) MATT MATHEWS: Not What I Ordered World Tour, Juanita K. Hammons Hall for the Performing Arts, 7:00 PM. ${absoluteUrl("/events/springfield/matt-mathews-not-what-i-ordered-2026-11-20/")}`,
+        `1) Matt Mathews: Not What I Ordered World Tour, Juanita K. Hammons Hall for the Performing Arts, 7:00 PM. ${absoluteUrl("/events/springfield/matt-mathews-not-what-i-ordered-2026-11-20/")}`,
         `2) Art of the Ozarks Fine Art Fair, Springfield Expo Center, Time TBA. ${absoluteUrl("/events/springfield/art-of-ozarks-fine-art-fair-2026-11-20/")}`,
       ].join("\n"),
     );

@@ -13,6 +13,9 @@ import { WEEKEND_INTRO } from "../src/data/weekendCities";
 import { eventSectionRoutes, listedCategories } from "../src/lib/eventRoutes";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, eventCitySlug, eventPath } from "../src/lib/eventPaths";
 import { eventDisplayTitle } from "../src/lib/eventPage";
+import { dedupeListings, isAdultNight } from "../src/lib/familyFilter";
+import { filterJunk } from "../src/lib/eventQuality";
+import { classifyEvent } from "../src/lib/eventTaxonomy";
 import { chicagoYmd, thisWeekendView } from "../src/lib/events";
 import { uniqueUpcomingEvents } from "../src/lib/calendarView";
 import { readRecurringDir } from "../src/lib/recurring";
@@ -424,19 +427,21 @@ describe.skipIf(!built)("built site", () => {
     const bransonHub = decode(pages.find((page) => page.route === "/events/branson/")?.html ?? "");
     expect(bransonHub).toContain("This weekend in Branson");
     expect(bransonHub).not.toContain("Things to do in Branson, MO this weekend");
-    expect(bransonHub).toContain("Runs Nov 17");
-    expect(bransonHub.match(/Holiday Family Bingo/g)?.length).toBe(1);
-    expect(joplinText).toContain(">Things to Do in Joplin, MO This Weekend<");
+    // A multi-day run shows its date range (the exact run changes with the export).
+    expect(bransonHub).toMatch(/Runs [A-Z][a-z]{2} \d{1,2}–/);
+    // (The Nov 17 "Holiday Family Bingo listed once" check was tied to an event that has passed.)
+    expect(joplinText).toMatch(/>Things to Do in Joplin, MO This Weekend(?: \([^)]+\))?</);
     expect(joplin!.html).toContain(`<link rel="canonical" href="${SITE}/events/joplin/this-weekend/">`);
     for (const page of pages) {
-      expect(page.html, page.route).not.toMatch(/href="\/events\/[^"]*this-weekend\/"/);
+      // Since Dec 5 the weekend pages live at /events/{city}/this-weekend/; nothing links the old region path.
+      expect(page.html, page.route).not.toContain('href="/events/this-weekend/"');
     }
 
     const view = thisWeekendView(springfield, builtAt);
     const weekendText = decode(weekendHtml);
     const todayChicago = chicagoYmd(builtAt);
     expect(weekendText).toContain("Worth the drive this weekend");
-    expect(weekendHtml).not.toMatch(/href="\/events\/[^"]*this-weekend\/"/);
+    expect(weekendHtml).not.toContain('href="/events/this-weekend/"');
     if (view.mode === "weekend") {
       expect(weekendText).not.toContain(eventsCopy.thisWeekend.emptyState);
       for (const group of view.groups) {
@@ -447,7 +452,17 @@ describe.skipIf(!built)("built site", () => {
           continue;
         }
         expect(weekendText).toContain(group.heading);
-        for (const event of group.events) expect(weekendText).toContain(eventDisplayTitle(event));
+        // The weekend page is the family list: business, junk, 21+/bar and graduation rows are left off.
+        const clean = new Set(filterJunk(group.events).map((event) => event.id));
+        // Repeat listings of one event (two sources) merge to the first.
+        const shown = dedupeListings(group.events).filter(
+          (event) =>
+            clean.has(event.id) &&
+            classifyEvent(event).audience !== "B2B" &&
+            !isAdultNight(event) &&
+            !/\b(commencement|graduation)\b/i.test(event.title),
+        );
+        for (const event of shown) expect(weekendText).toContain(eventDisplayTitle(event));
       }
     } else {
       expect(weekendText).toContain(eventsCopy.thisWeekend.emptyState);
@@ -482,7 +497,8 @@ describe.skipIf(!built)("built site", () => {
     expect(symphonyHtml).toContain("20261219T193000%2F20261219T213000");
     expect(symphonyHtml).toContain("ctz=America%2FChicago");
     expect(symphonyHtml).toContain(`${symphonyRoute}event.ics`);
-    expect(symphonyHtml).not.toContain('target="_blank"');
+    // Off-site links open in a new tab (site-wide since Nov 27); the on-site calendar file does not.
+    expect(symphonyHtml).not.toMatch(/href="[^"]*event\.ics"[^>]*target="_blank"/);
     expect(symphonyHtml).toContain('rel="noopener"');
     expect(symphonyHtml).toContain('"@type":"Event"');
     expect(symphonyHtml).toContain("2026-12-19T19:30:00-06:00");
@@ -492,7 +508,8 @@ describe.skipIf(!built)("built site", () => {
     expect(ics.startsWith("BEGIN:VCALENDAR")).toBe(true);
 
     const storyHtml = pages.find((page) => page.route === eventPath(story!))?.html ?? "";
-    expect(storyHtml).toContain(">Event details<");
+    // A passed event drops its action buttons and says so instead.
+    expect(storyHtml.includes(">Event details<") || storyHtml.includes("This event has passed.")).toBe(true);
     expect(storyHtml).toContain('rel="noopener"');
 
     const tbdRoute = eventPath(tbd!);
