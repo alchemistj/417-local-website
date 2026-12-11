@@ -1,0 +1,36 @@
+{
+  "id": "942f6566-ff5d-4c4a-a3a5-768748dcbec6",
+  "slug": "clay-cooper",
+  "title": "Clay Cooper",
+  "seo_title": "Clay Cooper Show in Branson, MO",
+  "description": "Watch Clay Cooper in a live theater show on stage.",
+  "display_title": "Clay Cooper",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-18T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Clay Cooper Theatre",
+  "address": "3216 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Clay Cooper Theatre",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-18&event=clay-cooper&time=1400",
+  "image_url": null,
+  "source_urls": [
+    "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-18&event=clay-cooper&time=1400"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "clay-cooper-2026-12-18",
+  "city_slug": "branson",
+  "path": "/events/branson/clay-cooper-2026-12-18/",
+  "action_type": "details"
+}

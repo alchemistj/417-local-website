@@ -2,10 +2,10 @@
   "id": "493238d1-8e8d-40ca-9c10-6644accda225",
   "slug": "family-night-out",
   "title": "Family Night Out",
-  "seo_title": "Family Night Out in Lebanon, MO",
-  "description": "Family Night Out is an evening out for families at a local market cafe. It is listed as a family event, so it suits families looking for a night out together. It runs about two hours.",
+  "seo_title": "Family Night Out at Carmen's Market Cafe",
+  "description": "A family evening out at a local market cafe, running about two hours. It suits families looking for a casual night out together.",
   "display_title": "Family Night Out",
-  "hook": null,
+  "hook": "A family evening at a market cafe that runs about two hours, an easy weeknight outing to share a meal together.",
   "suits": "whole_family",
   "start": "2026-12-17T23:00:00+00:00",
   "end": "2026-12-18T01:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/family-night-out"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-11T23:53:07.391Z",
   "public_slug": "family-night-out-2026-12-17",
   "city_slug": "lebanon",
   "path": "/events/lebanon/family-night-out-2026-12-17/",

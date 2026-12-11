@@ -1,0 +1,36 @@
+{
+  "id": "7d4f8e7d-04c4-473b-a760-7bafb945a685",
+  "slug": "jazz-ensemble-concert",
+  "title": "Jazz Ensemble Concert",
+  "seo_title": "Jazz Ensemble Concert at College of the Ozarks",
+  "description": "Listen to a live jazz ensemble concert presented by College of the Ozarks.",
+  "display_title": "Jazz Ensemble Concert",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-12T01:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "College of the Ozarks, Jones Auditorium",
+  "address": "Point Lookout, MO",
+  "city": "Point Lookout",
+  "state": "MO",
+  "organizer": {
+    "name": "College of the Ozarks",
+    "website": "https://www.cofo.edu/"
+  },
+  "categories": [
+    "live-music"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://cofo.edu/About/Events-Community-Programs?date=2026-12-11&event=jazz-ensemble-concert&time=1930",
+  "image_url": null,
+  "source_urls": [
+    "https://cofo.edu/About/Events-Community-Programs?date=2026-12-11&event=jazz-ensemble-concert&time=1930"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "jazz-ensemble-concert-2026-12-11",
+  "city_slug": "point-lookout",
+  "path": "/events/point-lookout/jazz-ensemble-concert-2026-12-11/",
+  "action_type": "details"
+}

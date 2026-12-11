@@ -1,0 +1,37 @@
+{
+  "id": "db2521c6-9dd2-4769-b92e-d05f17b50086",
+  "slug": "bransons-famous-baldknobbers-vintage-christmas-show",
+  "title": "Branson's Famous Baldknobbers Vintage Christmas Show",
+  "seo_title": "Baldknobbers Vintage Christmas Show in Branson",
+  "description": "A vintage-style Christmas show put on by Branson's Famous Baldknobbers, a holiday stage production in the Branson theater tradition.",
+  "display_title": "Baldknobbers Vintage Christmas Show",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-16T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Hughes Brothers Theatre",
+  "address": "3425 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Branson's Famous Baldknobbers",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://tickets.baldknobbers.com/baldknobbers/2026-12-16",
+  "image_url": null,
+  "source_urls": [
+    "https://tickets.baldknobbers.com/baldknobbers/2026-12-16"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "branson-s-famous-baldknobbers-vintage-christmas-show-2026-12-16",
+  "city_slug": "branson",
+  "path": "/events/branson/branson-s-famous-baldknobbers-vintage-christmas-show-2026-12-16/",
+  "action_type": "details"
+}

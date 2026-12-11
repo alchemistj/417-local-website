@@ -1,0 +1,36 @@
+{
+  "id": "d7cb1d8a-5024-4a79-bcac-1f000cea2051",
+  "slug": "matt-gumm-live",
+  "title": "Matt Gumm Live",
+  "seo_title": "Matt Gumm Live at Clay Cooper Theatre",
+  "description": "A live stage show featuring Matt Gumm, presented in a theater setting.",
+  "display_title": "Matt Gumm Live",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-26T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Clay Cooper Theatre",
+  "address": "3216 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Clay Cooper Theatre",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-26&event=matt-gumm-live&time=1400",
+  "image_url": null,
+  "source_urls": [
+    "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-26&event=matt-gumm-live&time=1400"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "matt-gumm-live-2026-12-26",
+  "city_slug": "branson",
+  "path": "/events/branson/matt-gumm-live-2026-12-26/",
+  "action_type": "details"
+}

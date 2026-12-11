@@ -1,0 +1,37 @@
+{
+  "id": "3639ccf8-8da5-4581-9416-438aac265bb5",
+  "slug": "the-haygoods-christmas-show",
+  "title": "The Haygoods Christmas Show",
+  "seo_title": "The Haygoods Christmas Show",
+  "description": "A holiday stage show from The Haygoods, a family performing group, in a Branson theater. It is a seasonal night of Christmas entertainment.",
+  "display_title": "The Haygoods Christmas Show",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-30T01:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Clay Cooper Theatre",
+  "address": "3216 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "The Haygoods",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://shows.thehaygoods.com/show/the-haygoods/2026-12-29T19:30:00",
+  "image_url": null,
+  "source_urls": [
+    "https://shows.thehaygoods.com/show/the-haygoods/2026-12-29T19:30:00"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "haygoods-christmas-show-2026-12-29",
+  "city_slug": "branson",
+  "path": "/events/branson/haygoods-christmas-show-2026-12-29/",
+  "action_type": "details"
+}

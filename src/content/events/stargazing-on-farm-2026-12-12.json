@@ -2,10 +2,10 @@
   "id": "d88146a2-9795-4d9d-b6ce-9311de33eaa8",
   "slug": "stargazing-on-the-farm",
   "title": "Stargazing on The Farm",
-  "seo_title": "Stargazing on The Farm with the Astronomical Society",
-  "description": "A guided evening of night-sky viewing led by David from the Astronomical Society of Springfield, who takes a small group through the stars with time to look, learn, and ask questions. You'll start with well-known constellations, then look through a telescope at whatever is visible that night, which may include double stars, star clusters, nebulae, galaxies, and planets. The evening also includes a conversation about light pollution and the dark-sky preservation efforts of Finley Farms and the City of Ozark.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Stargazing on The Farm",
+  "description": "Spend an evening stargazing out on the farm. The event runs about two hours.",
+  "display_title": "Stargazing on The Farm",
+  "hook": "Look up at the night sky out on the farm. The evening runs about two hours.",
   "suits": null,
   "start": "2026-12-13T00:00:00+00:00",
   "end": "2026-12-13T02:00:00+00:00",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/stargazing-at-the-farmstead-2"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-11T23:53:07.391Z",
   "public_slug": "stargazing-on-farm-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/stargazing-on-farm-2026-12-12/",

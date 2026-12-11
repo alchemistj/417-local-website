@@ -2,10 +2,10 @@
   "id": "6f54c7bd-b1a3-445b-81c3-a2fec6f78436",
   "slug": "gt-arena-motocross",
   "title": "GT Arena Motocross",
-  "seo_title": "GT Arena Motocross Race Night",
-  "description": "Watch motocross racing indoors at an arena event. It is listed under sports and community events, but the source does not give an age range, so it is not clear who it suits best.",
+  "seo_title": "GT Arena Motocross in Lebanon, MO",
+  "description": "Watch an indoor motocross event with riders racing in an arena setting. It runs into the late evening.",
   "display_title": "GT Arena Motocross",
-  "hook": null,
+  "hook": "Watch riders race motocross indoors in an arena. The night runs until about 11:45 PM, so plan for a long evening.",
   "suits": null,
   "start": "2026-12-12T01:00:00+00:00",
   "end": "2026-12-12T05:45:00+00:00",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/hoosier-tire-arena-cross-nationals22222"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-11T23:53:07.391Z",
   "public_slug": "gt-arena-motocross-2026-12-11",
   "city_slug": "lebanon",
   "path": "/events/lebanon/gt-arena-motocross-2026-12-11/",

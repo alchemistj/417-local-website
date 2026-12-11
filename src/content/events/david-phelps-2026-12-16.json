@@ -1,0 +1,36 @@
+{
+  "id": "e7f0519a-3b92-4e66-8af4-bb6759782920",
+  "slug": "david-phelps",
+  "title": "David Phelps",
+  "seo_title": "David Phelps Live at The Mansion Theatre in Branson",
+  "description": "David Phelps performs a live concert at The Mansion Theatre in Branson.",
+  "display_title": "David Phelps",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-17T01:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Mansion Theatre",
+  "address": null,
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "The Mansion Theatre",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://tickets.themansiontheatre.com/event/mansion-bonus-concert-david-phelps-12-16-2026-1900?e=WJq",
+  "image_url": null,
+  "source_urls": [
+    "https://tickets.themansiontheatre.com/event/mansion-bonus-concert-david-phelps-12-16-2026-1900?e=WJq"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "david-phelps-2026-12-16",
+  "city_slug": "branson",
+  "path": "/events/branson/david-phelps-2026-12-16/",
+  "action_type": "details"
+}

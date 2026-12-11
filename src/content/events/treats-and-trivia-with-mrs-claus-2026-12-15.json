@@ -3,9 +3,9 @@
   "slug": "treats-and-trivia-with-mrs-claus",
   "title": "Treats and Trivia with Mrs. Claus",
   "seo_title": "Treats and Trivia with Mrs. Claus",
-  "description": "Treats & Trivia with Mrs. Claus is a festive holiday experience where guests team up for Christmas-themed trivia hosted by Mrs. Claus in the Elves Winter Workshop. It is a family event, with treats as part of the theme.",
-  "display_title": null,
-  "hook": null,
+  "description": "Enjoy holiday treats and a round of trivia with Mrs. Claus. The event runs for one hour.",
+  "display_title": "Treats and Trivia with Mrs. Claus",
+  "hook": "Snack on holiday treats and play trivia with Mrs. Claus. The event lasts one hour.",
   "suits": null,
   "start": "2026-12-15T15:00:00+00:00",
   "end": "2026-12-15T16:00:00+00:00",
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/treats-and-trivia-with-mrs-claus"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-11T23:53:07.391Z",
   "public_slug": "treats-and-trivia-with-mrs-claus-2026-12-15",
   "city_slug": "branson",
   "path": "/events/branson/treats-and-trivia-with-mrs-claus-2026-12-15/",

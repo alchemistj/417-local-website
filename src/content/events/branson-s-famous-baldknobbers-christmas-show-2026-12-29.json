@@ -1,0 +1,37 @@
+{
+  "id": "0b402a91-a004-443b-a3ae-9a893462e140",
+  "slug": "bransons-famous-baldknobbers-christmas-show",
+  "title": "Branson's Famous Baldknobbers Christmas Show",
+  "seo_title": "Baldknobbers Christmas Show in Branson",
+  "description": "A holiday-themed stage show from the Baldknobbers, the Branson variety act, performed in the afternoon at the Hughes Brothers Theatre.",
+  "display_title": "Baldknobbers Christmas Show",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-29T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Hughes Brothers Theatre",
+  "address": "3425 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Branson's Famous Baldknobbers",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://tickets.baldknobbers.com/baldknobbers/2026-12-29",
+  "image_url": null,
+  "source_urls": [
+    "https://tickets.baldknobbers.com/baldknobbers/2026-12-29"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "branson-s-famous-baldknobbers-christmas-show-2026-12-29",
+  "city_slug": "branson",
+  "path": "/events/branson/branson-s-famous-baldknobbers-christmas-show-2026-12-29/",
+  "action_type": "details"
+}

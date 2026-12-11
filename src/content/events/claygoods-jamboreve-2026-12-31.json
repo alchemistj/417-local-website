@@ -1,0 +1,36 @@
+{
+  "id": "5e2dc5a4-99c0-4e86-b6f0-399d896b33d2",
+  "slug": "claygoods-jamboreve",
+  "title": "ClayGoods JamborEVE",
+  "seo_title": "ClayGoods JamborEVE at Clay Cooper Theatre",
+  "description": "A New Year's Eve show at the Clay Cooper Theatre, a Branson theater known for country-style live entertainment.",
+  "display_title": "ClayGoods JamborEVE",
+  "hook": null,
+  "suits": null,
+  "start": "2027-01-01T02:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Clay Cooper Theatre",
+  "address": "3216 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Clay Cooper Theatre",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-31&event=claygoods-jamboreve&time=2030",
+  "image_url": null,
+  "source_urls": [
+    "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-31&event=claygoods-jamboreve&time=2030"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "claygoods-jamboreve-2026-12-31",
+  "city_slug": "branson",
+  "path": "/events/branson/claygoods-jamboreve-2026-12-31/",
+  "action_type": "details"
+}

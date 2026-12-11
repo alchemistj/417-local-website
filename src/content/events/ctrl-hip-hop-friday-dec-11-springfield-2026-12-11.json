@@ -3,10 +3,10 @@
   "slug": "ctrl-hip-hop-friday-dec-11-springfield",
   "title": "CTRL: HIP HOP · Friday Dec 11 · Springfield",
   "seo_title": "CTRL: Hip Hop Night at CTRL Nightclub",
-  "description": "This is a late-night hip hop night at a nightclub, running from 9:00 PM until 1:30 AM. It suits adults looking for a club night out, since the event is nightclub-centered. The listing does not give a price or age rules.",
-  "display_title": "CTRL: Hip Hop Night",
-  "hook": null,
-  "suits": "adults",
+  "description": "A late-night hip hop night at a nightclub, running until 1:30 AM.",
+  "display_title": "CTRL: Hip Hop",
+  "hook": "Dance to hip hop at a nightclub that keeps going until 1:30 AM.",
+  "suits": "21_plus",
   "start": "2026-12-12T03:00:00+00:00",
   "end": "2026-12-12T07:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/ctrl-hip-hop-%C2%B7-friday-dec-11-%C2%B7-springfield/100002004966724445"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-11T23:53:07.391Z",
   "public_slug": "ctrl-hip-hop-friday-dec-11-springfield-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/ctrl-hip-hop-friday-dec-11-springfield-2026-12-11/",

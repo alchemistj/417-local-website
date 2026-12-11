@@ -1,0 +1,36 @@
+{
+  "id": "231e7536-1deb-4a0a-bb0c-2e3ad93a6a80",
+  "slug": "haygoods",
+  "title": "Haygoods",
+  "seo_title": "Haygoods Show at Clay Cooper Theatre in Branson",
+  "description": "A live stage show by the Haygoods, presented at the Clay Cooper Theatre in Branson's theater district.",
+  "display_title": "The Haygoods",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-30T01:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Clay Cooper Theatre",
+  "address": "3216 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Clay Cooper Theatre",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-29&event=haygoods&time=1930",
+  "image_url": null,
+  "source_urls": [
+    "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-29&event=haygoods&time=1930"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "haygoods-2026-12-29",
+  "city_slug": "branson",
+  "path": "/events/branson/haygoods-2026-12-29/",
+  "action_type": "details"
+}

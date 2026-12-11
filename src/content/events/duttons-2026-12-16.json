@@ -1,0 +1,36 @@
+{
+  "id": "259c3abb-f7d8-4890-8c24-757ce93f8269",
+  "slug": "the-duttons",
+  "title": "The Duttons",
+  "seo_title": "The Duttons Live in Branson, MO",
+  "description": "The Duttons are a family act performing live on stage at the Dutton Family Theater in Branson.",
+  "display_title": "The Duttons",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-16T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Dutton Family Theater",
+  "address": "3454 West 76 Country Boulevard, Branson, MO, 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "The Duttons",
+    "website": "https://www.theduttons.com/"
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.theduttons.com/branson",
+  "image_url": null,
+  "source_urls": [
+    "https://www.theduttons.com/branson"
+  ],
+  "updated_at": "2026-12-11T23:53:07.391Z",
+  "public_slug": "duttons-2026-12-16",
+  "city_slug": "branson",
+  "path": "/events/branson/duttons-2026-12-16/",
+  "action_type": "details"
+}
