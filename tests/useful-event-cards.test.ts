@@ -20,6 +20,13 @@ function scan(event: EventData, listedTime: string, pageCity?: string): string {
 }
 
 describe("useful event list cards", () => {
+  it("shows a listed dollar price even when the robot flagged the event free", () => {
+    const santaDive = ev({ id: "santa-dive", title: "Santa Dive", is_free: true, price: "$20/Family Center Member | $30/Non-member | $15/Additional child" });
+    expect(listScanPrice(santaDive)).toBe("$15-$30");
+    const freeWithExtras = ev({ id: "free-extras", title: "Lights", is_free: true, price: "Free; $5 parking" });
+    expect(listScanPrice(freeWithExtras)).toBe("Free");
+  });
+
   it("renders a scan line with Free, a price, or Price not listed", () => {
     const freeFlag = ev({ id: "free-flag", title: "Park lights", is_free: true });
     const freeWord = ev({ id: "free-word", title: "Cinema Sunday", price: "FREE" });
@@ -47,7 +54,7 @@ describe("useful event list cards", () => {
     expect(listScanPrice(prose)).toBe("Price not listed");
     expect(scan(kidsFree, "6:00 PM", "springfield")).toBe("$15-$20 · 6:00 PM");
     expect(listScanPrice(ev({ id: "comp", title: "Chapel", price: "Complimentary" }))).toBe("Free");
-    expect(listScanPrice(ev({ id: "flag-wins", title: "Flag", is_free: true, price: "$25" }))).toBe("Free");
+    expect(listScanPrice(ev({ id: "flag-wins", title: "Flag", is_free: true, price: "$25" }))).toBe("$25");
   });
 
   it("says Time not listed when the time is unknown and keeps a listed time", () => {

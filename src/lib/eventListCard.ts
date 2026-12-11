@@ -26,8 +26,11 @@ function moneyAmounts(text: string): number[] {
  * A listed price is shortened to "$25" or "$15-$45". Anything else is "Price not listed".
  */
 export function listScanPrice(event: EventData): string {
-  if (event.is_free === true || event.free === true) return "Free";
   const raw = event.price;
+  // A listed dollar price beats a free flag: the robot has marked paid events free
+  // ("$20/Family Center Member | $30/Non-member" with is_free true, Dec 11 sample).
+  const flaggedFree = event.is_free === true || event.free === true;
+  if (flaggedFree && !(typeof raw === "string" && moneyAmounts(raw).length > 0 && !/^\s*free\b/i.test(raw))) return "Free";
   if (typeof raw === "number") return raw > 0 ? formatMoney(raw) : "Free";
   if (typeof raw !== "string") return "Price not listed";
   const text = raw.replace(/\s+/g, " ").trim();
