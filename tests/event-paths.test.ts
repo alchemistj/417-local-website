@@ -120,8 +120,12 @@ describe("event page titles", () => {
     const titles = events.map((event) => eventPageTitle(event));
     const descriptions = events.map((event) => eventMetaDescription(event));
     const dupes = [...new Set(titles.filter((title, index) => titles.indexOf(title) !== index))];
-    // Two listings of the same Dec 12 concert shorten to one title until display_title splits them.
-    expect(dupes).toEqual(["Candlelight: The Lord of the Rings in Springfield · Dec 12"]);
+    // Two listings of the same show (one source adds "- Springfield - Tickets" or "- Springfield, MO")
+    // clean to one title. They are one event listed twice; the weekend list merges them.
+    expect(dupes).toEqual([
+      "Candlelight: The Lord of the Rings in Springfield · Dec 12",
+      "Winter Jam in Springfield · Feb 19 | 417 Local",
+    ]);
     // The export repeats one write-up across dates of the same title, so those descriptions match.
     const descriptionTitle = new Map<string, string>();
     events.forEach((event, index) => {

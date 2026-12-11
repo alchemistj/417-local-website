@@ -55,7 +55,7 @@ describe("eventPageTitle", () => {
     expect(t).not.toContain("| 417 Local");
     const name = t.slice(0, -PLACE.length);
     expect(raw.startsWith(name)).toBe(true);
-    expect(raw[name.length] === " " || raw.length === name.length).toBe(true);
+    expect(raw[name.length] === " " || raw[name.length] === ":" || raw.length === name.length).toBe(true);
     expect(name.endsWith(" ")).toBe(false);
   });
 
@@ -166,5 +166,23 @@ describe("tameShoutyTitle", () => {
     );
     expect(tameShoutyTitle("MSU Bands in Concert")).toBe("MSU Bands in Concert");
     expect(tameShoutyTitle("ICON Concerts Presents Gary Owen")).toBe("ICON Concerts Presents Gary Owen");
+  });
+});
+
+describe("scraped-title fallback (until display_title ships)", () => {
+  it("strips city tails, Tickets and glued-in dates", async () => {
+    const { cleanScrapedTitle } = await import("../src/lib/eventPage");
+    expect(cleanScrapedTitle("Anime & Game Pop Up Con with a Holiday Twist: Free Springfield Event")).toBe("Anime & Game Pop Up Con with a Holiday Twist");
+    expect(cleanScrapedTitle("Candlelight: The Lord of the Rings - Springfield - Tickets")).toBe("Candlelight: The Lord of the Rings");
+    expect(cleanScrapedTitle("Mid-States Wrestling Sat. December 12th- Springfield Missouri")).toBe("Mid-States Wrestling");
+    expect(cleanScrapedTitle("Springfield Symphony")).toBe("Springfield Symphony");
+    expect(cleanScrapedTitle("December Market")).toBe("December Market");
+  });
+
+  it("never ends a shortened title on a dangling word", async () => {
+    const { eventPageTitle } = await import("../src/lib/eventPage");
+    const base = { id: "x", slug: "x", city: "Springfield", start: "2026-12-11T17:00:00-06:00", end: "2026-12-13T20:00:00-06:00", categories: [] };
+    expect(eventPageTitle({ ...base, title: "Anime & Game Pop Up Con with a Holiday Twist: Free Springfield Event" } as never)).toBe("Anime & Game Pop Up Con in Springfield · Dec 11–13");
+    expect(eventPageTitle({ ...base, title: "Disney's The Lion King – Great Family Fun Show at Hammons Hall" } as never)).toBe("Disney's The Lion King in Springfield · Dec 11–13");
   });
 });

@@ -128,7 +128,35 @@ const WHO_LABELS: Record<string, string> = {
 export function eventDisplayTitle(event: EventData): string {
   const given = event.display_title?.replace(/\s+/g, " ").trim();
   if (given) return given;
-  return tameShoutyTitle(event.title);
+  return tameShoutyTitle(cleanScrapedTitle(event.title));
+}
+
+const MONTHS = "jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec";
+const SCRAPE_TAILS = [
+  // "- Springfield - Tickets", "| Springfield", ": Free Springfield Event", "- Springfield Missouri"
+  /\s*[-–—|:]\s*(?:free\s+)?(?:springfield|sgf)(?:,?\s*(?:mo|missouri))?(?:\s+event)?\s*$/iu,
+  /\s*[-–—|:]\s*tickets?\s*$/iu,
+  /\s*[-–—|:]\s*free\s+(?:springfield\s+)?event\s*$/iu,
+];
+// "Sat. December 12th" or "December 12th" glued into a scraped name. The page shows the date.
+const SCRAPE_DATE = new RegExp(
+  `\\s*\\b(?:(?:mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)[a-z]*\\.?,?\\s+)?(?:${MONTHS})[a-z]*\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?\\b`,
+  "iu",
+);
+
+/**
+ * Fallback until the engine's display_title arrives: strip the listing-site noise from a scraped
+ * title (city tails, "Tickets", glued-in dates). Leaves the name alone when stripping would empty it.
+ */
+export function cleanScrapedTitle(title: string): string {
+  let out = title.replace(/\s+/g, " ").trim();
+  for (let i = 0; i < 4; i += 1) {
+    const before = out;
+    for (const tail of SCRAPE_TAILS) out = out.replace(tail, "");
+    out = out.replace(SCRAPE_DATE, "").replace(/[\s:–—,|-]+$/u, "").trim();
+    if (out === before) break;
+  }
+  return out.length >= 3 ? out : title.trim();
 }
 
 /** The hook line, or blank when the export has not written one yet. */
@@ -152,13 +180,22 @@ function formatMonthDay(ymdDate: string): string {
   return `${month} ${date.getUTCDate()}`;
 }
 
-/** Shorten at a word boundary. A single over-long word is cut so the city and date still fit. */
+const TRAILING_FILLER = /(?:\s+(?:a|an|the|with|and|of|for|to|at|in|on|by|&)|\s*[:–—,|-])+$/iu;
+
+/**
+ * Shorten a name to `max`. A name with a dash subtitle ("Disney's The Lion King – Great …") keeps the
+ * part before the dash when it fits. Otherwise cut at a word and drop a dangling "with a",
+ * "the", "&" or dash, so the title never ends mid-phrase.
+ */
 function shortenAtWord(text: string, max: number): string {
   if (text.length <= max) return text;
   if (max < 1) return "";
+  const head = text.split(/\s+[–—|-]\s+/u)[0]?.trim() ?? "";
+  const headIsCity = /^(?:springfield|sgf)(?:,?\s*(?:mo|missouri))?$/iu.test(head);
+  if (head.length >= 8 && head.length <= max && !headIsCity) return head;
   const slice = text.slice(0, max);
   const space = slice.lastIndexOf(" ");
-  const cut = (space > 0 ? slice.slice(0, space) : slice).replace(/[\s:–—,-]+$/u, "").trim();
+  const cut = (space > 0 ? slice.slice(0, space) : slice).replace(TRAILING_FILLER, "").trim();
   return cut || slice.trim();
 }
 
@@ -538,6 +575,8 @@ export function eventDescriptionBody(event: EventData): string {
   const kept = sentences.filter((sentence, index) => {
     if (index === 0) return true;
     if (TIME_UNKNOWN.test(sentence)) return false;
+    // The writer's own caveat ("The facts provided don't include ticket prices") is not for readers.
+    if (/\b(?:the\s+)?(?:facts|details|source)\s+(?:provided\s+)?(?:don't|do not|doesn't|does not)\b/i.test(sentence)) return false;
     if (datePattern?.test(sentence)) return false;
     const flat = sentence.toLowerCase().replace(/\./g, "");
     if (street && flat.includes(street)) return false;
