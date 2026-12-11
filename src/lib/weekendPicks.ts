@@ -2,6 +2,7 @@ import { is21PlusEvent, type EventData } from "./eventSchema";
 import { filterJunk, isHolidayStorePromo } from "./eventQuality";
 import { classifyEvent, isTrainingCourse } from "./eventTaxonomy";
 import { eventCitySlug } from "./eventPaths";
+import { dedupeListings, isAdultNight, normalizedTitle } from "./familyFilter";
 import { eventChicagoDate, eventHasClockTime, isUpcoming, placeName, startAlreadyPassed, weekendDateStrings } from "./events";
 
 const SHOWY = /\b(festival|fest|concert|symphony|orchestra|opera|ballet|musical|show|parade|lights|tour|nutcracker|annual|tribute|live)\b/i;
@@ -35,15 +36,16 @@ export function weekendPicks(events: EventData[], city: string, now: Date, limit
     && classifyEvent(event).audience === "B2C"
     && !isTrainingCourse(event)
     && !is21PlusEvent(event)
+    && !isAdultNight(event)
   ));
   const seen = new Set<string>();
-  return pool
+  return dedupeListings(pool)
     .map((event) => ({ event, score: pickScore(event) }))
     .filter((item) => item.score > 0)
     .sort((a, b) => b.score - a.score || Date.parse(a.event.start) - Date.parse(b.event.start) || a.event.title.localeCompare(b.event.title))
     .map((item) => item.event)
     .filter((event) => {
-      const key = event.title.toLowerCase();
+      const key = normalizedTitle(event.title);
       if (seen.has(key)) return false;
       seen.add(key);
       return true;

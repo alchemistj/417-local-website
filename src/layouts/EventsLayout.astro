@@ -94,6 +94,11 @@ const crumbLd = {
   noindex={noindex}
   jsonLd={[crumbLd, ...jsonLd]}
 >
+  {Astro.slots.has("top") && (
+    <section class="band band-top">
+      <div class="container"><slot name="top" /></div>
+    </section>
+  )}
   <section class:list={[photoHero ? "events-hub-hero" : titleBand ? "band band-blue page-band" : "event-crumb-row", skyline && titleBand && !photoHero && "landing-band skyline-band"]}>
     {skyline && titleBand && !photoHero && (
       <Image class="skyline" src={skylineArt} alt="" widths={[800, 1600, 2001]} sizes="100vw" format="webp" loading="eager" decoding="async" />
@@ -160,6 +165,8 @@ const crumbLd = {
 </BaseLayout>
 
 <style>
+  .band-top { padding-block: 1rem 0; }
+  .band-top :global(.friday-callout) { margin-bottom: 0; }
   .page-band .crumbs ol { max-width: 100%; }
   .page-band .crumbs li { min-width: 0; max-width: 100%; }
   .page-band .crumbs a,
