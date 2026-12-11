@@ -11,7 +11,8 @@ import { weekendPicks } from "../lib/weekendPicks";
 const now = new Date();
 // Family-first: the same scored, junk-filtered, non-business picks as the weekend page (not the first 3 by start time,
 // which put commencement and networking events on the homepage).
-const picks = weekendPicks(await getSiteEvents(), "springfield", now, 3);
+const picks = weekendPicks(await getSiteEvents(), "springfield", now, 3)
+  .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
 
 /** A street number is not a venue. Show the city instead, matching the event rows. */
 function cardVenue(event: EventData): string {
