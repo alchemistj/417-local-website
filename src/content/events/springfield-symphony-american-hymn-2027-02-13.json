@@ -3,10 +3,10 @@
   "slug": "springfield-symphony-an-american-hymn",
   "title": "SPRINGFIELD SYMPHONY: An American Hymn",
   "seo_title": "An American Hymn: Springfield Symphony Orchestra",
-  "description": "An American Hymn is a symphony concert of sacred and reflective music by great American composers. The program includes Leonard Bernstein's Chichester Psalms, performed with the Combined University Choirs, Aaron Copland's Appalachian Spring built around the Shaker hymn Simple Gifts, and Jessie Montgomery's Starburst, a sparkling fanfare that closes the evening. Tickets should be bought only from HammonsHall.com or MissouriStateTix.com, as other sites may charge inflated prices.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "description": "Hear the Springfield Symphony Orchestra play sacred works by American composers, including Bernstein's Chichester Psalms with the Combined University Choirs and Copland's Appalachian Spring, built around the Shaker hymn Simple Gifts. The program closes with Jessie Montgomery's Starburst, a sparkling fanfare. It suits adults who want a reflective, spiritual evening of orchestral and choral music.",
+  "display_title": "Springfield Symphony: An American Hymn",
+  "hook": "Hear Bernstein's Chichester Psalms with university choirs, then Copland's Appalachian Spring and its Simple Gifts theme, in a reflective evening of",
+  "suits": "adults",
   "start": "2027-02-14T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4077"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "springfield-symphony-american-hymn-2027-02-13",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-american-hymn-2027-02-13/",

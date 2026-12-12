@@ -3,7 +3,7 @@
   "slug": "matt-gumm-live",
   "title": "Matt Gumm Live",
   "seo_title": "Matt Gumm Live at Clay Cooper Theatre",
-  "description": "Matt Gumm performs live on stage in a theater show.",
+  "description": "A live show featuring Matt Gumm on stage at the Clay Cooper Theatre in Branson's theater district.",
   "display_title": "Matt Gumm Live",
   "hook": null,
   "suits": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-12&event=matt-gumm-live&time=1000"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "matt-gumm-live-2026-12-12",
   "city_slug": "branson",
   "path": "/events/branson/matt-gumm-live-2026-12-12/",

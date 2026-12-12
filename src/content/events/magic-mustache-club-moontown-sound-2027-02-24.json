@@ -3,9 +3,9 @@
   "slug": "magic-mustache-club-moontown-sound",
   "title": "Magic Mustache Club @ Moontown Sound",
   "seo_title": "Magic Mustache Club Close-Up Magic Show",
-  "description": "Magic Mustache Club is That 1 Guy's all-new 2027 close-up magic show, with new tricks and surprises performed up close. The experience is intimate, limited to just 20 guests per night.",
-  "display_title": null,
-  "hook": null,
+  "description": "Watch That 1 Guy's all-new 2027 close-up magic show, full of new tricks and surprises. The room is intimate, with just 20 guests per night.",
+  "display_title": "Magic Mustache Club",
+  "hook": "Watch close-up magic with wild new tricks and big surprises from That 1 Guy, in a tiny room limited to 20 guests per night.",
   "suits": null,
   "start": "2027-02-25T00:00:00+00:00",
   "end": "2027-02-25T01:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/magic-mustache-club-moontown-sound-tickets-2004248196308"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "magic-mustache-club-moontown-sound-2027-02-24",
   "city_slug": "springfield",
   "path": "/events/springfield/magic-mustache-club-moontown-sound-2027-02-24/",

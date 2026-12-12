@@ -3,9 +3,9 @@
   "slug": "cinema-sunday-night-at-the-museum",
   "title": "Cinema Sunday: Night at the Museum",
   "seo_title": "Cinema Sunday: Night at the Museum Free Screening",
-  "description": "This is a free screening of Night at the Museum, in which a dreamer named Larry Daley takes a job as a night security guard at the Natural History Museum and discovers that an Egyptian curse brings the museum's animals to life after closing. Admission is free, but reservations are required by phone at 417-863-9491 or in person at the Gillioz Box. Reserved tickets must be redeemed at least 15 minutes before showtime, and seating is general admission.",
-  "display_title": null,
-  "hook": null,
+  "description": "Watch Night at the Museum, the comedy about a night guard at the Natural History Museum whose exhibits come to life after closing. Admission is free, but reservations are required by phone at 417-863-9491 or in person at the Gillioz Box. Reserved tickets must be picked up at least 15 minutes before showtime, and seating is general admission.",
+  "display_title": "Cinema Sunday: Night at the Museum",
+  "hook": "Watch the comedy where museum exhibits come alive at night. Free, but reservations are required by phone or at the box office.",
   "suits": null,
   "start": "2027-02-21T20:00:00+00:00",
   "end": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://gillioztheatre.com/event/cinema-sunday-night-at-the-museum"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "cinema-sunday-night-at-museum-2027-02-21",
   "city_slug": "springfield",
   "path": "/events/springfield/cinema-sunday-night-at-museum-2027-02-21/",

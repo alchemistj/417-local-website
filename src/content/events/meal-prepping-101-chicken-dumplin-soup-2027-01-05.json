@@ -3,10 +3,10 @@
   "slug": "meal-prepping-101-chicken-dumplin-soup",
   "title": "Meal Prepping 101: Chicken & Dumplin' Soup",
   "seo_title": "Meal Prepping 101: Chicken & Dumplin' Soup Class",
-  "description": "This is a hands-on meal prep workshop where each guest works with Chef Zach to make their own four-quart batch of Chicken & Dumplin' Soup, learning how to build flavor and prepare ingredients for a one-pot recipe. Guests leave with four quarts of finished soup and a take-home recipe. It takes place Tuesday, January 5, 2027, from 6:00 to 8:00 PM at The Ozark Mill at Finley Farms, 802 Finley Farms Lane, Ozark, Missouri.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "description": "Work alongside Chef Zach to make your own four-quart batch of Chicken & Dumplin' Soup from start to finish while learning practical meal-prepping skills. Each guest leaves with four quarts of ready-made soup and a take-home recipe to recreate it at home.",
+  "display_title": "Meal Prepping 101: Chicken & Dumplin' Soup",
+  "hook": "Cook your own four-quart batch of chicken and dumpling soup with Chef Zach, and take all four quarts home plus the recipe.",
+  "suits": "adults",
   "start": "2027-01-06T00:00:00+00:00",
   "end": "2027-01-06T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/meal-prepping-101-chicken-dumplin-soup"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "meal-prepping-101-chicken-dumplin-soup-2027-01-05",
   "city_slug": "springfield",
   "path": "/events/springfield/meal-prepping-101-chicken-dumplin-soup-2027-01-05/",

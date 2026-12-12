@@ -3,9 +3,9 @@
   "slug": "the-kitchen-sessions",
   "title": "The Kitchen Sessions",
   "seo_title": "The Kitchen Sessions: Holiday Cooking with Chef Matt Starnes",
-  "description": "The Kitchen Sessions is a hands-on culinary experience led by Chef Matt Starnes at The State Room, where you learn new skills and cook alongside others. The December session focuses on preparing some of the chef's favorite holiday classics. Tickets are required.",
-  "display_title": null,
-  "hook": null,
+  "description": "Cook alongside Chef Matt Starnes in a hands-on session where you learn new skills and prepare some of his favorite holiday classics. It's a social, shared-table style class built around good food and good company. Tickets are required.",
+  "display_title": "The Kitchen Sessions: Holiday Classics",
+  "hook": "Cook holiday classics hands-on with Chef Matt Starnes and pick up new kitchen skills. Tickets are required.",
   "suits": null,
   "start": "2026-12-19T23:30:00+00:00",
   "end": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/the-kitchen-sessions"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "kitchen-sessions-2026-12-19",
   "city_slug": "lebanon",
   "path": "/events/lebanon/kitchen-sessions-2026-12-19/",

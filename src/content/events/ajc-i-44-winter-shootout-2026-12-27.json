@@ -2,10 +2,10 @@
   "id": "27fd3279-c831-408a-8dbb-7c4d7031987d",
   "slug": "ajc-i-44-winter-shootout",
   "title": "AJC I-44 Winter Shootout",
-  "seo_title": "AJC I-44 Winter Shootout Kart Racing in Lebanon, MO",
-  "description": "The AJC I-44 Winter Shootout is an indoor kart racing event where you can watch practice sessions, heats, qualifying races, and open tire competition. It is a two-day event held at the Cowan Civic Center, 500 East Elm Street in Lebanon, MO. It starts Sunday, December 27, 2026 at 8:00 AM.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "AJC I-44 Winter Shootout Indoor Kart Racing",
+  "description": "Watch indoor kart racing with practice sessions, heats, qualifying races, and open tire competition. The event runs for two days.",
+  "display_title": "AJC I-44 Winter Shootout",
+  "hook": "Watch indoor kart racing, from practice sessions and heats to qualifying races and open tire competition, over a two-day event.",
   "suits": null,
   "start": "2026-12-27T14:00:00+00:00",
   "end": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/ajc-i-44-winter-shootout"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "ajc-i-44-winter-shootout-2026-12-27",
   "city_slug": "lebanon",
   "path": "/events/lebanon/ajc-i-44-winter-shootout-2026-12-27/",

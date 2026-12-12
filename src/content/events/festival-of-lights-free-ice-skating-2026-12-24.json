@@ -3,10 +3,10 @@
   "slug": "festival-of-lights-free-ice-skating",
   "title": "Festival of Lights Free Ice Skating",
   "seo_title": "Festival of Lights Free Ice Skating",
-  "description": "Festival of Lights Free Ice Skating is a holiday festival where you can lace up and skate outdoors at the ice park. It is set up for all ages, so families, friends, and skaters of any experience level can join in.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "description": "Lace up and skate at an outdoor ice park as part of the Festival of Lights. It's free to skate and open to all ages, so families and friends of any age can go together.",
+  "display_title": "Festival of Lights Free Ice Skating",
+  "hook": "Skate laps at an outdoor ice park during the Festival of Lights. Free, and all ages are welcome.",
+  "suits": "whole_family",
   "start": "2026-12-24T20:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9938"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "festival-of-lights-free-ice-skating-2026-12-24",
   "city_slug": "springfield",
   "path": "/events/springfield/festival-of-lights-free-ice-skating-2026-12-24/",

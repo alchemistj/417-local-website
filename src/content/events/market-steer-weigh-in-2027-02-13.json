@@ -2,10 +2,10 @@
   "id": "d325686e-b7b6-48a5-ad1d-77b4e0b55a6c",
   "slug": "market-steer-weigh-in",
   "title": "Market Steer Weigh-In",
-  "seo_title": "Market Steer Weigh-In",
-  "description": "This is a market steer weigh-in, where steers are weighed at the fairgrounds on a Saturday morning. It is a community and family event. More details are coming soon.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Market Steer Weigh-In in Lebanon, MO",
+  "description": "Watch market steers get weighed in at this community event. It is listed for community and family audiences, and runs through the morning.",
+  "display_title": "Market Steer Weigh-In",
+  "hook": "Watch market steers get weighed in; the weigh-in window runs four hours, so you can stop by any time during the morning.",
   "suits": null,
   "start": "2027-02-13T14:00:00+00:00",
   "end": "2027-02-13T18:00:00+00:00",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/market-steer-weigh-in22"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "market-steer-weigh-in-2027-02-13",
   "city_slug": "lebanon",
   "path": "/events/lebanon/market-steer-weigh-in-2027-02-13/",

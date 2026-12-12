@@ -2,10 +2,10 @@
   "id": "248f25fb-ab0f-4f06-84de-39ffc9a223c3",
   "slug": "ron-funches",
   "title": "Ron Funches",
-  "seo_title": "Ron Funches at Springfield Comedy Club, Dec 17-19",
-  "description": "Ron Funches is a comedy event at Springfield Comedy Club, 420 W College Street in Springfield, MO. It runs from Thursday, December 17 at 6:00 PM through Saturday, December 19, 2026, ending at 10:45 PM. Tickets must be booked online through the Tickets link.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Ron Funches Stand-Up Comedy Run",
+  "description": "Catch comedian Ron Funches in a multi-night stand-up run at a local comedy club. Tickets must be booked online.",
+  "display_title": "Ron Funches",
+  "hook": "Watch stand-up comedian Ron Funches over a multi-night run; tickets must be booked online ahead of time.",
   "suits": null,
   "start": "2026-12-18T00:00:00+00:00",
   "end": "2026-12-20T04:45:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/ron-funches/2300030224778117"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "ron-funches-2026-12-17",
   "city_slug": "springfield",
   "path": "/events/springfield/ron-funches-2026-12-17/",

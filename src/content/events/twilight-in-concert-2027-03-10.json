@@ -2,10 +2,10 @@
   "id": "490295e9-df62-472a-a9f3-4e25e681a407",
   "slug": "twilight-in-concert",
   "title": "TWILIGHT in Concert",
-  "seo_title": "TWILIGHT in Concert: Film with a Live Score",
-  "description": "TWILIGHT in Concert screens the original Twilight film on a full-size cinema screen while a 12-piece ensemble of rock and orchestral musicians performs the score live, with over a thousand candles lighting the stage. The evening revisits Bella and Edward's love story and the film's soundtrack, from Bella's Lullaby to the battle scenes. It is made for devoted Twilight fans and newcomers alike, and tickets are sold only through HammonsHall.com and MissouriStateTix.com.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "TWILIGHT in Concert: Live Score to Film",
+  "description": "Watch the original Twilight film on a full-size cinema screen while a 12-piece ensemble of rock and orchestral musicians plays the score live, with over a thousand candles lighting the stage. It suits devoted Twilight fans and newcomers alike, with Bella's Lullaby and the battle-scene music played live.",
+  "display_title": "TWILIGHT in Concert",
+  "hook": "Watch Twilight on a big screen while a 12-piece band plays the score live among a thousand candles. Fans and newcomers both welcome.",
   "suits": null,
   "start": "2027-03-11T01:30:00+00:00",
   "end": null,
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4087"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "twilight-in-concert-2027-03-10",
   "city_slug": "springfield",
   "path": "/events/springfield/twilight-in-concert-2027-03-10/",

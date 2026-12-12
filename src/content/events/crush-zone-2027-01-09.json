@@ -2,10 +2,10 @@
   "id": "f28ca086-61f7-40e7-add5-74997e8270da",
   "slug": "crush-zone",
   "title": "Crush Zone",
-  "seo_title": "Crush Zone Monster Truck Show in Lebanon, MO",
-  "description": "Crush Zone is a monster truck show where you can watch trucks in live action, with two shows planned on January 8-9, 2027. This listing is for the Saturday, January 9 show at 1:00 PM. It takes place at the Kenneth E. Cowan Civic Center, 500 East Elm Street in Lebanon, Missouri.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Crush Zone Monster Truck Shows in Lebanon, MO",
+  "description": "Watch monster trucks roar through Crush Zone, a monster truck show with two shows on January 8 and 9.",
+  "display_title": "Crush Zone Monster Trucks",
+  "hook": "Watch monster trucks roar and crush in an indoor arena, with two shows over the January 8-9 weekend to pick from.",
   "suits": null,
   "start": "2027-01-09T19:00:00+00:00",
   "end": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/crush-zone2"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "crush-zone-2027-01-09",
   "city_slug": "lebanon",
   "path": "/events/lebanon/crush-zone-2027-01-09/",

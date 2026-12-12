@@ -2,10 +2,10 @@
   "id": "ccf2d51a-82c7-40a0-8716-3a27863ccc4f",
   "slug": "liam-st-john",
   "title": "Liam St. John",
-  "seo_title": "Liam St. John Comedy Show",
-  "description": "Liam St. John is a live comedy show where you can come watch a stand-up performance. It is a night of comedy for anyone looking for an evening of laughs out.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Liam St. John Comedy Show in Springfield, MO",
+  "description": "Catch a night of stand-up comedy with Liam St. John. The show runs about two hours.",
+  "display_title": "Liam St. John",
+  "hook": "Catch Liam St. John's stand-up comedy set; the show runs about two hours.",
   "suits": null,
   "start": "2027-01-24T03:00:00+00:00",
   "end": "2027-01-24T05:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/liam-st-john/210002088237645"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "liam-st-john-2027-01-23",
   "city_slug": "springfield",
   "path": "/events/springfield/liam-st-john-2027-01-23/",

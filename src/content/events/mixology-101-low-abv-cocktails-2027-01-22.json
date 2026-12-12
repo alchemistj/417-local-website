@@ -3,10 +3,10 @@
   "slug": "mixology-101-low-abv-cocktails",
   "title": "Mixology 101: Low ABV Cocktails",
   "seo_title": "Mixology 101: Low ABV Cocktails Workshop",
-  "description": "This is a hands-on mixology workshop where you learn from an industry professional and make three lower-alcohol cocktails using Basil Hayden bourbon and rye whiskey. Tickets include the three cocktails, a take-home recipe card for each one, and charcuterie, with light bites served during class. Attendees are encouraged to have a full meal before or after, since the food is light.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "description": "Make three lower-alcohol cocktails with Basil Hayden bourbon and rye whiskey in a hands-on class led by an industry professional. Light bites are served during class, and each cocktail comes with a take-home recipe card. Tickets include the three cocktails, instruction, and charcuterie, and a full meal before or after is recommended.",
+  "display_title": "Mixology 101: Low ABV Cocktails",
+  "hook": "Mix three lighter cocktails with Basil Hayden bourbon and rye alongside a pro. Tickets include charcuterie and recipe cards to take home.",
+  "suits": "21_plus",
   "start": "2027-01-23T00:30:00+00:00",
   "end": "2027-01-23T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/mixology-101-low-abv-cocktails"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "mixology-101-low-abv-cocktails-2027-01-22",
   "city_slug": "springfield",
   "path": "/events/springfield/mixology-101-low-abv-cocktails-2027-01-22/",

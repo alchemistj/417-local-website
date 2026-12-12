@@ -3,9 +3,9 @@
   "slug": "family-night-out",
   "title": "Family Night Out",
   "seo_title": "Family Night Out at Carmen's Market Cafe",
-  "description": "A family evening out at a local market cafe, running about two hours. It suits families looking for a casual night out together.",
+  "description": "A family evening out at a local market cafe, running about two hours. It suits families looking for a relaxed night together.",
   "display_title": "Family Night Out",
-  "hook": "A family evening at a market cafe that runs about two hours, an easy weeknight outing to share a meal together.",
+  "hook": null,
   "suits": "whole_family",
   "start": "2026-12-17T23:00:00+00:00",
   "end": "2026-12-18T01:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/family-night-out"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "family-night-out-2026-12-17",
   "city_slug": "lebanon",
   "path": "/events/lebanon/family-night-out-2026-12-17/",

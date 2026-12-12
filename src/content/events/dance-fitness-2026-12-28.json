@@ -2,10 +2,10 @@
   "id": "4ec7af82-92e1-47e7-afe0-dd75934d4d74",
   "slug": "dance-fitness",
   "title": "Dance Fitness",
-  "seo_title": "Dance Fitness Class",
-  "description": "This is a dance fitness class that combines dancing with a calorie-burning workout. Participants move along to fun music in a high-energy session.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Dance Fitness Class at Big Cedar Fitness Center",
+  "description": "A one-hour dance fitness class held at the Big Cedar Fitness Center.",
+  "display_title": "Dance Fitness",
+  "hook": "Move through a one-hour dance fitness class at the Big Cedar Fitness Center, a workout-style way to start the morning.",
   "suits": null,
   "start": "2026-12-28T16:30:00+00:00",
   "end": "2026-12-28T17:30:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/dance-fitness"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "dance-fitness-2026-12-28",
   "city_slug": "branson",
   "path": "/events/branson/dance-fitness-2026-12-28/",

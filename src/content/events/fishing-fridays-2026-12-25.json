@@ -2,10 +2,10 @@
   "id": "ddae5a0b-f1f7-4e2b-ae07-37a9f932088e",
   "slug": "fishing-fridays",
   "title": "Fishing Fridays",
-  "seo_title": "Fishing Fridays: $10 Rod Rentals & 25% Off Boats",
-  "description": "Fishing Fridays is an outdoors offer for anglers, with $10 rod rentals and 25% off fishing vessels every Friday. Stop by to rent a rod or a boat and spend the day fishing.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Fishing Fridays at Bent Hook Marina",
+  "description": "Spend the day fishing at the marina. The event runs from morning into late afternoon.",
+  "display_title": "Fishing Fridays",
+  "hook": "Spend a day fishing at the marina, with the event running from morning into late afternoon.",
   "suits": null,
   "start": "2026-12-25T15:00:00+00:00",
   "end": "2026-12-25T23:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/promotion/fishing-fridays"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "fishing-fridays-2026-12-25",
   "city_slug": "branson",
   "path": "/events/branson/fishing-fridays-2026-12-25/",

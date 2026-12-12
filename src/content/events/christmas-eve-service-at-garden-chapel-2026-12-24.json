@@ -3,9 +3,9 @@
   "slug": "christmas-eve-service-at-the-garden-chapel",
   "title": "Christmas Eve Service at The Garden Chapel",
   "seo_title": "Christmas Eve Service at The Garden Chapel",
-  "description": "This is a Christmas Eve service led by Pastor Al in the Garden Chapel, where you sit in traditional church pews beside floor-to-ceiling windows with handcrafted shutters and vintage hanging lanterns. It is a chance to celebrate the holiday with friends and family amid the natural beauty of the Ozarks. Admission is complimentary, but seating is limited and reservations are required.",
-  "display_title": null,
-  "hook": null,
+  "description": "A Christmas Eve worship service at the Garden Chapel that runs about 45 minutes. Admission is complimentary.",
+  "display_title": "Christmas Eve Service at The Garden Chapel",
+  "hook": "Attend a Christmas Eve worship service in the Garden Chapel. It's complimentary and lasts about 45 minutes.",
   "suits": null,
   "start": "2026-12-24T15:00:00+00:00",
   "end": "2026-12-24T15:45:00+00:00",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/the-garden-chapel-christmas-service"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "christmas-eve-service-at-garden-chapel-2026-12-24",
   "city_slug": "branson",
   "path": "/events/branson/christmas-eve-service-at-garden-chapel-2026-12-24/",

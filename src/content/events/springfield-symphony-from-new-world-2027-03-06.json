@@ -3,9 +3,9 @@
   "slug": "springfield-symphony-from-the-new-world",
   "title": "SPRINGFIELD SYMPHONY: From the New World",
   "seo_title": "Springfield Symphony: From the New World",
-  "description": "The Springfield Symphony Orchestra performs a concert of orchestral works by Adolphus Hailstork, Felix Mendelssohn and Dvořák, whose New World Symphony was inspired by his call for American composers to draw on African American music. The program includes Hailstork's Three Spirituals for Orchestra, Mendelssohn's Violin Concerto with soloist Fiona Shea, and Dvořák's From the New World, and it showcases the orchestra's Hellam Competition Winner. Tickets are sold only through HammonsHall.com and MissouriStateTix.com, the official ticketing services.",
-  "display_title": null,
-  "hook": null,
+  "description": "The Springfield Symphony Orchestra performs Adolphus Hailstork's Three Spirituals for Orchestra, Mendelssohn's Violin Concerto with soloist Fiona Shea, and Dvořák's New World Symphony. The program also showcases the orchestra's Hellam Competition Winner.",
+  "display_title": "Springfield Symphony: From the New World",
+  "hook": "Hear Dvořák's New World Symphony and Mendelssohn's Violin Concerto with soloist Fiona Shea, plus Hailstork's Three Spirituals, played by the full",
   "suits": null,
   "start": "2027-03-07T01:30:00+00:00",
   "end": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4078"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "springfield-symphony-from-new-world-2027-03-06",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-from-new-world-2027-03-06/",

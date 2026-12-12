@@ -3,10 +3,10 @@
   "slug": "sip-sing-bingo",
   "title": "Sip & Sing Bingo",
   "seo_title": "Sip & Sing Bingo at Biggs Downtown",
-  "description": "Play a round of bingo that mixes in music and singing, with prizes to win along the way. The format blends bingo, culture and music into one night out.",
+  "description": "Play a round of music bingo that mixes bingo, culture and singing, with the aim of sipping, singing and winning.",
   "display_title": "Sip & Sing Bingo",
-  "hook": "Play music bingo, sing along and win prizes at a downtown bar night out.",
-  "suits": "21_plus",
+  "hook": "Play bingo built around music and singing, with prizes to win. Runs late into the night.",
+  "suits": null,
   "start": "2026-12-12T02:00:00+00:00",
   "end": "2026-12-12T07:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/sip-sing-bingo-tickets-2004201306058"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "sip-sing-bingo-2026-12-11",
   "city_slug": "springfield",
   "path": "/events/springfield/sip-sing-bingo-2026-12-11/",

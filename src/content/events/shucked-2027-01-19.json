@@ -3,10 +3,10 @@
   "slug": "shucked-great-southern-bank-broadway-season",
   "title": "SHUCKED – Great Southern Bank Broadway Season",
   "seo_title": "SHUCKED Broadway Musical at Hammons Hall",
-  "description": "SHUCKED is a Broadway musical comedy about Maizy and Beau's wedding, as the corn that protects their small community of Cob County starts to die and someone must venture beyond its borders for answers. The show features songs including 'Woman of the World', 'Somebody Will' and 'Independently Owned'. It is recommended for ages 10+ and contains adult themes, some adult language and corny innuendo; tickets are sold only through HammonsHall.com or MissouriStateTix.com.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "description": "Watch the Broadway musical comedy SHUCKED, where a wedding is threatened when the corn protecting Cob County starts to die and an unlikely hero heads out for answers. It features songs like 'Woman of the World', 'Somebody Will' and 'Independently Owned'. It's recommended for ages 10+ and contains adult themes, adult language and corny innuendo.",
+  "display_title": "SHUCKED",
+  "hook": "Watch a Broadway musical comedy about a small town whose corn is dying, with corny innuendo. Recommended for ages 10+; runs three nights.",
+  "suits": "teens_up",
   "start": "2027-01-20T01:30:00+00:00",
   "end": "2027-01-22T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4083"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "shucked-2027-01-19",
   "city_slug": "springfield",
   "path": "/events/springfield/shucked-2027-01-19/",

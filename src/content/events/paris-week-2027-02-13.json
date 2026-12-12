@@ -2,10 +2,10 @@
   "id": "b8bc2ac7-aa8c-4580-a56c-bb41d4d86668",
   "slug": "paris-week",
   "title": "Paris Week",
-  "seo_title": "Paris Week: 7th Annual Parisian Celebration",
-  "description": "Paris Week is a 7th annual celebration of all things Parisian, with vendors serving freshly baked macarons, baguettes and Parisian sandwiches, sweet and savory crepes from La Creperie de Marche, plus cocktails and coffee. You can also pose at a Paris-themed photo booth. It's a chance to brighten a dull winter day with a taste of Paris without leaving town.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Paris Week at Joplin Empire Market",
+  "description": "Wander the market for a Paris-themed day with freshly baked macarons, baguettes and Parisian sandwiches, sweet and savory crepes, cocktails, coffee, and a Paris-themed photo booth. It's the 7th annual celebration of all things Parisian, with vendors going all out.",
+  "display_title": "Paris Week",
+  "hook": "Eat macarons, baguettes and sweet or savory crepes, sip coffee or cocktails, and pose at a Paris-themed photo booth at the 7th annual celebration.",
   "suits": null,
   "start": "2027-02-13T16:00:00+00:00",
   "end": "2027-02-13T20:00:00+00:00",
@@ -33,7 +33,7 @@
   "source_urls": [
     "https://happeningnext.com/event/paris-week-eid3a0efaoo8i"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "paris-week-2027-02-13",
   "city_slug": "joplin",
   "path": "/events/joplin/paris-week-2027-02-13/",

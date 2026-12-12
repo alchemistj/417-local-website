@@ -2,10 +2,10 @@
   "id": "206e8e23-eabd-4bcb-8649-dc8a90920f9e",
   "slug": "mobility-and-core",
   "title": "Mobility and Core",
-  "seo_title": "Mobility and Core Fitness Class",
-  "description": "Mobility and Core is a fitness class where you work on overall movement and build an extended range of motion through dynamic movement and core exercises. It is a one-hour session held in a fitness center setting.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "Mobility and Core Class at Big Cedar Fitness Center",
+  "description": "A one-hour fitness class focused on mobility and core work. It runs from 10:00 to 11:00 AM.",
+  "display_title": "Mobility and Core",
+  "hook": "Work on mobility and core strength in a one-hour fitness class at a local gym.",
   "suits": null,
   "start": "2026-12-30T16:00:00+00:00",
   "end": "2026-12-30T17:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/mobility-core"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "mobility-and-core-2026-12-30",
   "city_slug": "branson",
   "path": "/events/branson/mobility-and-core-2026-12-30/",

@@ -3,9 +3,9 @@
   "slug": "king-of-roasting",
   "title": "King Of Roasting",
   "seo_title": "King Of Roasting Comedy Tournament",
-  "description": "King Of Roasting is a monthly comedy competition where four comedians face off in a round-robin roast tournament to see who earns the title. Come watch the matchups and see who comes out on top.",
-  "display_title": null,
-  "hook": null,
+  "description": "Four comedians face off each month in a round-robin roasting tournament to see who takes the title of King Of Roasting. It runs about two hours.",
+  "display_title": "King Of Roasting",
+  "hook": "Watch four comedians trade roasts in a round-robin tournament until one is crowned King Of Roasting. It runs about two hours.",
   "suits": null,
   "start": "2027-01-10T02:00:00+00:00",
   "end": "2027-01-10T04:00:00+00:00",
@@ -31,7 +31,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/king-of-roasting-tickets-2006014192450"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "king-of-roasting-2027-01-09",
   "city_slug": "joplin",
   "path": "/events/joplin/king-of-roasting-2027-01-09/",

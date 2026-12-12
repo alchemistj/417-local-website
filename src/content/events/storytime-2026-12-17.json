@@ -3,9 +3,9 @@
   "slug": "storytime",
   "title": "Storytime",
   "seo_title": "Storytime for Kids at Lebanon-Laclede County Library",
-  "description": "Storytime is a kids' program at the library. It runs for about an hour.",
+  "description": "Storytime is a kids' program at the library, running about an hour. It is aimed at young children.",
   "display_title": "Storytime",
-  "hook": "Sit in on a library storytime made for kids. It runs about an hour.",
+  "hook": "Hear stories read aloud at the library with other little kids. It runs about an hour.",
   "suits": "young_kids",
   "start": "2026-12-17T16:00:00+00:00",
   "end": "2026-12-17T17:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/storytime5232542223232432223223223"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "storytime-2026-12-17",
   "city_slug": "lebanon",
   "path": "/events/lebanon/storytime-2026-12-17/",

@@ -2,9 +2,9 @@
   "id": "27fd0d4b-011a-4ade-a98c-e477c3764628",
   "slug": "pals-course",
   "title": "PALS Course",
-  "seo_title": "PALS Course",
-  "description": "PALS Course is scheduled for February 8, 2027, Time TBD at Cox North - Education Center - K400, Classroom #1/Enter on Robberson St. side labeled Northwest Entrance, 1423 N Jefferson Ave, Springfield, MO, 65802, Springfield.",
-  "display_title": null,
+  "seo_title": "PALS Course at Cox North Education Center",
+  "description": "This is a Pediatric Advanced Life Support (PALS) course, held as a class in Classroom #1 of the Education Center. Enter on the Robberson St. side at the door labeled Northwest Entrance.",
+  "display_title": "PALS Course",
   "hook": null,
   "suits": null,
   "start": "2027-02-08",
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/pals-course-tickets-2001243903387"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "pals-course-2027-02-08",
   "city_slug": "springfield",
   "path": "/events/springfield/pals-course-2027-02-08/",

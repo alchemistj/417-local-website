@@ -2,9 +2,9 @@
   "id": "2780a7cf-6632-4acf-8c3a-5d362c65764b",
   "slug": "the-glo-market",
   "title": "The GLO Market",
-  "seo_title": "The GLO Market – Community Market by The GLO Center",
-  "description": "The GLO Market is a community market hosted by The GLO Center, where you can come by, browse, and connect with others in the community. The facts available don't include details on vendors, pricing, or reservations.",
-  "display_title": null,
+  "seo_title": "The GLO Market",
+  "description": "A community market hosted by The GLO Center, where you can browse and shop with local vendors.",
+  "display_title": "The GLO Market",
   "hook": null,
   "suits": null,
   "start": "2026-12-19T18:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/the-glo-market/200031207900229"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "glo-market-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/glo-market-2026-12-19/",

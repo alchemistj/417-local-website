@@ -2,10 +2,10 @@
   "id": "adad7743-48f5-465e-939b-2fb6310f0286",
   "slug": "a-soulful-christmas-concert",
   "title": "A Soulful Christmas Concert",
-  "seo_title": "A Soulful Christmas Concert in Springfield, MO",
-  "description": "A Soulful Christmas Concert is an evening of holiday music presented in partnership with The Melody Room and Mosaic Arts Collective. It takes place on Sunday, December 20, 2026 at 7:00 PM at The Venue on Sunset in Springfield, MO, with doors opening at 6:00 PM. Tickets are held under the purchaser's name at the door.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "A Soulful Christmas Concert | Mosaic Arts Collective",
+  "description": "A holiday concert of soulful Christmas music, presented by Mosaic Arts Collective in partnership with The Melody Room. Tickets are held under the purchaser's name at the door, and doors open at 6pm.",
+  "display_title": "A Soulful Christmas Concert",
+  "hook": "Hear soulful Christmas music live, presented with The Melody Room. Doors open at 6pm, and tickets are held under the buyer's name at the door.",
   "suits": null,
   "start": "2026-12-21T01:00:00+00:00",
   "end": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/a-soulful-christmas-concert/200031027664745"
   ],
-  "updated_at": "2026-12-11T23:53:07.391Z",
+  "updated_at": "2026-12-12T00:11:34.796Z",
   "public_slug": "soulful-christmas-concert-2026-12-20",
   "city_slug": "springfield",
   "path": "/events/springfield/soulful-christmas-concert-2026-12-20/",
