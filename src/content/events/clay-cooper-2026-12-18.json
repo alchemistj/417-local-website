@@ -2,8 +2,8 @@
   "id": "942f6566-ff5d-4c4a-a3a5-768748dcbec6",
   "slug": "clay-cooper",
   "title": "Clay Cooper",
-  "seo_title": "Clay Cooper Show",
-  "description": "Catch a Clay Cooper performance on stage at the theatre.",
+  "seo_title": "Clay Cooper Show in Branson, MO",
+  "description": "A theater performance featuring Clay Cooper.",
   "display_title": "Clay Cooper",
   "hook": null,
   "suits": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-18&event=clay-cooper&time=1400"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "clay-cooper-2026-12-18",
   "city_slug": "branson",
   "path": "/events/branson/clay-cooper-2026-12-18/",

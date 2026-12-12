@@ -2,9 +2,9 @@
   "id": "490295e9-df62-472a-a9f3-4e25e681a407",
   "slug": "twilight-in-concert",
   "title": "TWILIGHT in Concert",
-  "seo_title": "TWILIGHT in Concert: Live Score to Film",
-  "description": "Watch the original Twilight film on a full-size cinema screen while a 12-piece ensemble of rock and orchestral musicians plays the score live, with over a thousand candles lighting the stage. It suits devoted Twilight fans and newcomers alike, with Bella's Lullaby and the battle-scene music played live.",
-  "display_title": "TWILIGHT in Concert",
+  "seo_title": "Twilight in Concert: Film with Live Score",
+  "description": "The original Twilight film plays on a full-size cinema screen while a 12-piece ensemble of rock and orchestral musicians performs the score live. More than a thousand candles light the stage. It suits devoted Twilight fans and newcomers alike.",
+  "display_title": "Twilight in Concert",
   "hook": "Watch Twilight on a big screen while a 12-piece band plays the score live among a thousand candles. Fans and newcomers both welcome.",
   "suits": null,
   "start": "2027-03-11T01:30:00+00:00",
@@ -15,7 +15,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Missouri State University",
+    "name": "Juanita K. Hammons Hall for the Performing Arts",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4087"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "twilight-in-concert-2027-03-10",
   "city_slug": "springfield",
   "path": "/events/springfield/twilight-in-concert-2027-03-10/",

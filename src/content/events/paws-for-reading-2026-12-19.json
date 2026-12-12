@@ -3,9 +3,9 @@
   "slug": "paws-for-reading",
   "title": "Paws for Reading",
   "seo_title": "Paws for Reading with Therapy Dog Levi",
-  "description": "Paws for Reading is a library program where children read with Levi, a certified Therapy Dog, and his handler, library volunteer Autumn Burrows. The program aims to help reluctant readers build confidence while improving their reading skills.",
-  "display_title": null,
-  "hook": null,
+  "description": "Read with library volunteer Autumn Burrows and Levi, her certified therapy dog. The program helps reluctant readers build confidence and improve their reading skills.",
+  "display_title": "Paws for Reading",
+  "hook": "Read aloud with Levi, a certified therapy dog, and his handler. Built to help reluctant readers gain confidence; runs about an hour.",
   "suits": null,
   "start": "2026-12-19T17:00:00+00:00",
   "end": "2026-12-19T18:00:00+00:00",
@@ -24,11 +24,12 @@
   "price": null,
   "is_free": null,
   "registration_url": "https://www.visitlebanonmo.org/events/2020/paws-for-reading222222222222223222",
-  "image_url": null,
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy84MDlhY2FkMDU3NWQ0OGJhYzg3NGFiZDc3NDEyYmZhMGVmOGJkZWVmNTI5NDc5NWQwYjQzM2RlOWNiNTE2ZGVjLXJpbWctdzEyMDAtaDYzMC1kY2U4ZDhjOC1nbWlyP3Y9MTc5Njk0OTI2MQ.avif",
   "source_urls": [
-    "https://www.visitlebanonmo.org/events/2020/paws-for-reading222222222222223222"
+    "https://www.visitlebanonmo.org/events/2020/paws-for-reading222222222222223222",
+    "https://allevents.in/lebanon/paws-for-reading/200031266417921"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "paws-for-reading-2026-12-19",
   "city_slug": "lebanon",
   "path": "/events/lebanon/paws-for-reading-2026-12-19/",

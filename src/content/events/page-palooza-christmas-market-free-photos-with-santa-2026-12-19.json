@@ -3,9 +3,9 @@
   "slug": "page-a-palooza-christmas-market-free-photos-with-santa",
   "title": "PAGE-A-PALOOZA CHRISTMAS MARKET & FREE PHOTOS WITH SANTA",
   "seo_title": "Page-A-Palooza Christmas Market & Free Santa Photos",
-  "description": "Shop local vendors for unique gifts, handmade crafts and holiday goodies, and grab food and treats from the food trucks. Santa is inside from 1:00 PM to 3:00 PM, and photos with him are free. It suits the whole family, and admission and parking are free.",
-  "display_title": "Page-A-Palooza Christmas Market & Santa Photos",
-  "hook": "Shop local vendors for handmade gifts, eat from food trucks, and get free photos with Santa from 1 to 3 PM. Free admission and parking.",
+  "description": "Shop a Christmas market with local vendors selling unique gifts, handmade crafts and holiday goodies, with food trucks serving food and treats. Santa is there from 1:00 PM to 3:00 PM for free photos, which makes it an easy outing for the whole family. Admission and parking are free.",
+  "display_title": "Page-A-Palooza Christmas Market & Free Santa Photos",
+  "hook": "Shop local vendors for handmade gifts and holiday treats, grab food truck eats, and get a free photo with Santa 1-3 PM. Free admission and parking.",
   "suits": "whole_family",
   "start": "2026-12-19T19:00:00+00:00",
   "end": "2026-12-19T23:00:00+00:00",
@@ -19,21 +19,19 @@
     "website": null
   },
   "categories": [
-    "classes-and-workshops",
     "festivals",
-    "food-and-drink",
     "holiday"
   ],
-  "price": "Free",
-  "is_free": true,
+  "price": null,
+  "is_free": null,
   "registration_url": "https://happeningnext.com/event/page-a-palooza-christmas-market-andamp-free-photos-with-santa-eid3a0efhon64",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82MmIxNWM0Yjc5MjFkOWNjMzU2NWQxY2EzMzgxYzZjYzZiZDlhNTAxMjNmNmU4M2ZiNTY0NmE5NDJlNDlmMWJjLXJpbWctdzEyMDAtaDE1NTMtZGNmOGY4ZTgtZ21pcj92PTE3OTY3ODU3Nzk.avif",
   "source_urls": [
     "https://happeningnext.com/event/page-a-palooza-christmas-market-andamp-free-photos-with-santa-eid3a0efhon64"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "page-palooza-christmas-market-free-photos-with-santa-2026-12-19",
   "city_slug": "joplin",
   "path": "/events/joplin/page-palooza-christmas-market-free-photos-with-santa-2026-12-19/",
-  "action_type": "show_up"
+  "action_type": "details"
 }

@@ -2,10 +2,10 @@
   "id": "dcd5972a-5b3a-4d9a-ac0e-e98a0a065c08",
   "slug": "1-hits-of-the-60s",
   "title": "1 Hits of the 60s",
-  "seo_title": "#1 Hits of the 60s at Clay Cooper Theatre",
-  "description": "A live theater show built around the chart-topping hits of the 1960s. It's a music-and-nostalgia outing for anyone who grew up with that era's songs.",
+  "seo_title": "#1 Hits of the 60s Show at Clay Cooper Theatre",
+  "description": "A theater show built around the hit songs of the 1960s, performed live on stage.",
   "display_title": "#1 Hits of the 60s",
-  "hook": "Catch a live theater show of 1960s chart-topping hits, a nostalgic afternoon of music for anyone who loves that era's songs.",
+  "hook": null,
   "suits": null,
   "start": "2026-12-12T20:00:00+00:00",
   "end": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-12&event=1-hits-of-the-60s&time=1400"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "1-hits-of-60s-2026-12-12",
   "city_slug": "branson",
   "path": "/events/branson/1-hits-of-60s-2026-12-12/",

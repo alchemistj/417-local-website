@@ -1,0 +1,36 @@
+{
+  "id": "e5058e5b-e697-4692-8ff8-11796cf068e8",
+  "slug": "storytime-with-mrs-claus",
+  "title": "Storytime with Mrs. Claus",
+  "seo_title": "Storytime with Mrs. Claus in Branson",
+  "description": "Listen to holiday stories read by Mrs. Claus. It's a kids event, a good fit for families with little ones.",
+  "display_title": "Storytime with Mrs. Claus",
+  "hook": "Listen to Mrs. Claus read holiday stories, a kids event that runs about two hours in the evening.",
+  "suits": "young_kids",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-19T02:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Hilton Branson Convention Center",
+  "address": "200 East Main Street Branson, Missouri, 65616 United States",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "kids"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.experience-branson.com/calendar/3wcrcfstsj96w4f2lmkwlc2zmd79yc",
+  "image_url": null,
+  "source_urls": [
+    "https://www.experience-branson.com/calendar/3wcrcfstsj96w4f2lmkwlc2zmd79yc"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "storytime-with-mrs-claus-2026-12-18",
+  "city_slug": "branson",
+  "path": "/events/branson/storytime-with-mrs-claus-2026-12-18/",
+  "action_type": "details"
+}

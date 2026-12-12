@@ -3,10 +3,10 @@
   "slug": "heart-of-christmas-celebration",
   "title": "Heart of Christmas Celebration",
   "seo_title": "Heart of Christmas Celebration at Big Cedar Lodge",
-  "description": "This is a holiday celebration listed as the Heart of Christmas Celebration, with a program that runs about 30 minutes. The source doesn't say who it is best for or what is included, so check with the lodge before planning around it.",
+  "description": "A reimagined Christmas tradition built around a heartwarming holiday story, live performances, and festive characters. It's pitched as a gathering for family and friends. The program runs about 30 minutes.",
   "display_title": "Heart of Christmas Celebration",
-  "hook": null,
-  "suits": null,
+  "hook": "Watch a holiday story come to life with live performances and festive characters, in a short show of about 30 minutes that works for family and",
+  "suits": "whole_family",
   "start": "2026-12-12T23:00:00+00:00",
   "end": "2026-12-12T23:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/tree-lighting-ceremony"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "heart-of-christmas-celebration-2026-12-12",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/heart-of-christmas-celebration-2026-12-12/",

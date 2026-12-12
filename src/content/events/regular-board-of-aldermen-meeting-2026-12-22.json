@@ -3,9 +3,9 @@
   "slug": "regular-board-of-aldermen-meeting",
   "title": "Regular Board of Aldermen Meeting",
   "seo_title": "Branson Board of Aldermen Meeting",
-  "description": "Sit in on the city's regular Board of Aldermen meeting in the Council Chambers at City Hall, or watch it streamed live and replay it anytime. The agenda is posted on the City's website the Friday before each meeting.",
+  "description": "This is the city's regular Board of Aldermen meeting, held in the Council Chambers at City Hall. The agenda is posted on the City's website the Friday before each meeting, and meetings are streamed live and can be replayed anytime.",
   "display_title": "Board of Aldermen Meeting",
-  "hook": "Watch city government at work in person or on the live stream. The agenda goes up on the city website the Friday before.",
+  "hook": "Sit in on Branson's city council meeting in person or watch the live stream. The agenda is posted the Friday before, and replays are available.",
   "suits": "adults",
   "start": "2026-12-23T00:00:00+00:00",
   "end": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bransonmo.gov/Calendar.aspx?EID=6456"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "regular-board-of-aldermen-meeting-2026-12-22",
   "city_slug": "branson",
   "path": "/events/branson/regular-board-of-aldermen-meeting-2026-12-22/",

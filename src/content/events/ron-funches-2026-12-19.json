@@ -3,10 +3,10 @@
   "slug": "ron-funches",
   "title": "Ron Funches",
   "seo_title": "Ron Funches Comedy Show at Springfield Comedy Club",
-  "description": "Catch comedian Ron Funches perform live stand-up at a comedy club. It's a night out for grown-ups who like live comedy.",
+  "description": "Catch a stand-up comedy show with Ron Funches at a local comedy club.",
   "display_title": "Ron Funches",
-  "hook": "Watch stand-up comedian Ron Funches perform live at a comedy club, a good pick for a date night or a night out with friends.",
-  "suits": "adults",
+  "hook": null,
+  "suits": null,
   "start": "2026-12-20T00:00:00+00:00",
   "end": "2026-12-20T04:45:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/ron-funches/3200030369423558"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "ron-funches-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/ron-funches-2026-12-19/",

@@ -2,9 +2,9 @@
   "id": "dab9b586-e0cb-4955-8944-2f972312c778",
   "slug": "haygoods",
   "title": "Haygoods",
-  "seo_title": "Haygoods Show at Clay Cooper Theatre",
-  "description": "A live stage show by the Haygoods, performed at the Clay Cooper Theatre in Branson.",
-  "display_title": "Haygoods",
+  "seo_title": "Haygoods at Clay Cooper Theatre in Branson",
+  "description": "A live show at the Clay Cooper Theatre featuring the Haygoods.",
+  "display_title": "The Haygoods",
   "hook": null,
   "suits": null,
   "start": "2026-12-27T01:30:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-26&event=haygoods&time=1930"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "haygoods-2026-12-26",
   "city_slug": "branson",
   "path": "/events/branson/haygoods-2026-12-26/",

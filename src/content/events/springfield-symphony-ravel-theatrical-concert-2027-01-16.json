@@ -3,10 +3,10 @@
   "slug": "springfield-symphony-ravel-a-theatrical-concert",
   "title": "SPRINGFIELD SYMPHONY: Ravel – A Theatrical Concert",
   "seo_title": "Springfield Symphony: Ravel – A Theatrical Concert",
-  "description": "Actors, singers, and the orchestra bring composer Maurice Ravel and his contemporaries Claude Debussy and George Gershwin to life in a theatrical concert created by Alice Wiley Pickett. It follows Ravel's rise to fame in early 20th century Paris, with both comic and poignant moments.",
+  "description": "Actors, singers, and the orchestra bring composer Maurice Ravel and his contemporaries Claude Debussy and George Gershwin to life in a comic and poignant theatrical concert created by Alice Wiley Pickett. It follows Ravel's rise to fame in the arts-rich Paris of the early 20th century, and suits grown-ups who like their orchestral music with a story.",
   "display_title": "Springfield Symphony: Ravel – A Theatrical Concert",
-  "hook": "Watch actors, singers, and the orchestra stage the life of composer Maurice Ravel, with Debussy and Gershwin joining him onstage in 1920s-era Paris.",
-  "suits": null,
+  "hook": "Watch actors, singers, and the orchestra act out Ravel's life alongside Debussy and Gershwin in a comic, poignant theatrical concert.",
+  "suits": "adults",
   "start": "2027-01-17T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4076"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "springfield-symphony-ravel-theatrical-concert-2027-01-16",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-ravel-theatrical-concert-2027-01-16/",

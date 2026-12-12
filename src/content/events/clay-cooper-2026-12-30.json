@@ -2,8 +2,8 @@
   "id": "9d2e2062-69b5-4c94-9929-88bb1545abba",
   "slug": "clay-cooper",
   "title": "Clay Cooper",
-  "seo_title": "Clay Cooper Live at Clay Cooper Theatre",
-  "description": "A live show headlined by Clay Cooper at his own theatre in Branson's entertainment district.",
+  "seo_title": "Clay Cooper Live Show at Clay Cooper Theatre",
+  "description": "A live show featuring Clay Cooper, performed at his namesake theatre on Branson's 76 Country Blvd.",
   "display_title": "Clay Cooper",
   "hook": null,
   "suits": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-30&event=clay-cooper&time=1930"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "clay-cooper-2026-12-30",
   "city_slug": "branson",
   "path": "/events/branson/clay-cooper-2026-12-30/",

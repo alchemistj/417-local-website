@@ -2,26 +2,26 @@
   "id": "13418325-0df8-40d9-af49-32500ed42e9d",
   "slug": "santa-dive",
   "title": "Santa Dive",
-  "seo_title": "Santa Dive at Chesterfield Family Center and Park",
-  "description": "A holiday Santa Dive event at the Chesterfield Family Center and Park, with Santa as the draw. It's set up for kids from 6 months to 12 years old.",
+  "seo_title": "Santa Dive at Chesterfield Family Center",
+  "description": "Kids get a holiday-themed Santa Dive at the Chesterfield Family Center. It is set up for children from 6 months to 12 years old, so families with babies through preteens can go together.",
   "display_title": "Santa Dive",
-  "hook": "Kids from 6 months to 12 years can take part in a holiday Santa Dive at the family center's pool.",
+  "hook": "Take babies through preteens to a holiday Santa Dive; open to kids from 6 months to 12 years old.",
   "suits": "young_kids",
   "start": "2026-12-12T23:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
-  "venue": "Chesterfield Family Center and Park",
+  "venue": "Chesterfield Family Center",
   "address": "2511 W. Republic Road, Springfield, MO",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Chesterfield Family Center and Park",
-    "website": "https://allevents.in/org/chesterfield-family-center-and-park/12959814"
+    "name": null,
+    "website": null
   },
   "categories": [
+    "holiday",
     "family",
-    "kids",
-    "holiday"
+    "kids"
   ],
   "price": null,
   "is_free": null,
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9941"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "santa-dive-2026-12-12-2",
   "city_slug": "springfield",
   "path": "/events/springfield/santa-dive-2026-12-12-2/",

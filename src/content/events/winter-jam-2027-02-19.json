@@ -2,21 +2,21 @@
   "id": "4bc4719a-cd9f-4576-a116-ffcec146b8e1",
   "slug": "winter-jam",
   "title": "Winter Jam",
-  "seo_title": "Winter Jam 2027: Christian Music Night in Springfield",
-  "description": "Hear a night of Christian music and worship with Crowder, Anne Wilson, Andy Mineo, Red, NewSong and more, plus a message from speaker Zane Black and a Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair. Entry is a $15 donation at the door with no advance tickets required, and parking is $20 or $50 for premium parking.",
+  "seo_title": "Winter Jam 2027 Christian Music Night in Springfield",
+  "description": "A night of Christian music and worship with Crowder, Anne Wilson, Andy Mineo, Strings & Heart, Terrian, Red and NewSong, plus a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous and Mary-Clair opens the evening. Entry is a $15 donation at the door with no advance tickets required, and parking is $20 or $50 for premium.",
   "display_title": "Winter Jam",
-  "hook": "Hear Crowder, Anne Wilson, Andy Mineo and more in a night of Christian music and worship. $15 donation at the door, no advance tickets needed.",
-  "suits": null,
+  "hook": "Hear Crowder, Anne Wilson, NewSong and more, plus a speaker and pre-show party. $15 donation at the door, no advance tickets needed; parking is $20.",
+  "suits": "teens_up",
   "start": "2027-02-20T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": "901 S. National Ave.",
+  "address": null,
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Great Southern Bank Arena",
-    "website": "https://greatsouthernbankarena.com/"
+    "name": "Missouri State University",
+    "website": null
   },
   "categories": [
     "networking",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "winter-jam-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/winter-jam-2027-02-19/",

@@ -2,8 +2,8 @@
   "id": "f4cc2bfe-9e61-4118-8f1c-0c26394907d7",
   "slug": "tournament-of-champions",
   "title": "Tournament of Champions",
-  "seo_title": "Bass Pro Tournament of Champions at Great Southern Bank Aren",
-  "description": "The Bass Pro Tournament of Champions is a three-day event held at Great Southern Bank Arena. It runs from Thursday afternoon through Saturday afternoon.",
+  "seo_title": "Bass Pro Tournament of Champions | Great Southern Bank Arena",
+  "description": "The Bass Pro Tournament of Champions is a three-day sporting event held at Great Southern Bank Arena, running from Thursday through Saturday.",
   "display_title": "Bass Pro Tournament of Champions",
   "hook": null,
   "suits": null,
@@ -11,7 +11,7 @@
   "end": "2027-01-16T20:00:00+00:00",
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": "901 S. National Ave.",
+  "address": null,
   "city": "Springfield",
   "state": "MO",
   "organizer": {
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4095"
   ],
-  "updated_at": "2026-12-12T00:11:34.796Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "tournament-of-champions-2027-01-14",
   "city_slug": "springfield",
   "path": "/events/springfield/tournament-of-champions-2027-01-14/",
