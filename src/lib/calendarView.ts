@@ -1,4 +1,5 @@
 import type { EventData } from "./eventSchema";
+import { dayListOrder } from "./familyFilter";
 import { requiresTickets, TICKETED_VENUES } from "./eventAction";
 import { eventPath, eventCitySlug, cityDisplayName, cityWeekendPath, hasWeekendPage, WEEKEND_CITY_SLUGS } from "./eventPaths";
 import {
@@ -622,7 +623,7 @@ export function groupEventsByDay(events: EventData[]): WeekendDayGroup[] {
   return dates.map((date) => ({
     date,
     heading: formatDayHeading(date),
-    events: sortByStart(events.filter((event) => eventChicagoDate(event) === date)),
+    events: dayListOrder(events.filter((event) => eventChicagoDate(event) === date)),
   }));
 }
 

@@ -175,7 +175,8 @@ describe("grouped event lists", () => {
     const groups = groupEventsByDay([saturday, saturdayNight, nutcracker]);
     expect(groups.map((group) => [group.date, group.heading, group.events.map((event) => event.id)])).toEqual([
       ["2026-11-13", "Friday, November 13", ["nutcracker"]],
-      ["2026-11-14", "Saturday, November 14", ["market", "late"]],
+      // Timed rows lead the day; all-day rows follow (Human QA, Dec 12: untimed rows led Friday).
+      ["2026-11-14", "Saturday, November 14", ["late", "market"]],
     ]);
     expect(eventListTime(nutcracker)).toBe("7:00 PM");
     expect(eventListTime(saturday)).toBe("All day");

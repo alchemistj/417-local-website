@@ -28,7 +28,7 @@ describe("useful event list cards", () => {
     expect(listScanPrice(freeWithExtras)).toBe("Free");
   });
 
-  it("renders a scan line with Free, a price, or Price not listed", () => {
+  it("renders a scan line with Free, a price, or nothing when no price is known", () => {
     const freeFlag = ev({ id: "free-flag", title: "Park lights", is_free: true });
     const freeWord = ev({ id: "free-word", title: "Cinema Sunday", price: "FREE" });
     const freeLead = ev({ id: "free-lead", title: "Pop-up con", price: "Free admission; optional VIP tickets $15" });
@@ -51,8 +51,8 @@ describe("useful event list cards", () => {
     expect(listScanPrice(cents)).toBe("$42.50-$128");
     expect(listScanPrice(usd)).toBe("$41");
     expect(listScanPrice(numbered)).toBe("$25");
-    expect(listScanPrice(missing)).toBe("Price not listed");
-    expect(listScanPrice(prose)).toBe("Price not listed");
+    expect(listScanPrice(missing)).toBe("");
+    expect(listScanPrice(prose)).toBe("");
     expect(scan(kidsFree, "6:00 PM", "springfield")).toBe("$15-$20 · 6:00 PM");
     expect(listScanPrice(ev({ id: "comp", title: "Chapel", price: "Complimentary" }))).toBe("Free");
     expect(listScanPrice(ev({ id: "flag-wins", title: "Flag", is_free: true, price: "$25" }))).toBe("$25");
@@ -60,8 +60,8 @@ describe("useful event list cards", () => {
 
   it("says Time not listed when the time is unknown and keeps a listed time", () => {
     const show = ev({ id: "show", title: "Lion King" });
-    expect(scan(show, "Time TBA")).toBe("Price not listed · Time not listed");
-    expect(scan(show, "")).toBe("Price not listed · Time not listed");
+    expect(scan(show, "Time TBA")).toBe("Time not listed");
+    expect(scan(show, "")).toBe("Time not listed");
     expect(listScanTime("7:30 PM")).toBe("7:30 PM");
     expect(listScanTime("All day")).toBe("All day");
   });
@@ -161,5 +161,24 @@ describe("eventHookText cut-off hooks", () => {
   });
   it("keeps a finished hook", () => {
     expect(eventHookText({ ...base, hook: "Dance to hip hop until 1:30 AM." })).toBe("Dance to hip hop until 1:30 AM.");
+  });
+});
+
+describe("price from the robot's own words (Human QA, Dec 12)", () => {
+  const one = (over: Partial<EventData>): EventData => ev({ id: "x", title: "X", ...over });
+  it("uses a dollar amount in the hook when the price field is empty", () => {
+    expect(listScanPrice(one({ price: null, hook: "Dueling pianos take requests all night, with a $5 cover." }))).toBe("$5");
+    expect(listScanPrice(one({ price: null, hook: "Play Magic in a sealed-deck tournament. Entry is $30." }))).toBe("$30");
+  });
+  it("reads free admission but not a free extra", () => {
+    expect(listScanPrice(one({ price: null, hook: "Skate under the lights with free admission." }))).toBe("Free");
+    expect(listScanPrice(one({ price: null, hook: "Swim with Santa and take home a free pool pass." }))).toBe("");
+  });
+  it("labels listing sites and map searches honestly", () => {
+    const action = (url: string) => listCardAction(one({ venue: "Somewhere Long Enough To Skip", source_urls: [url], registration_url: null }))?.label;
+    expect(action("https://www.google.com/maps/search/?api=1&query=Wienermobile")).toBe("Map");
+    expect(action("https://allevents.in/springfield/some-event/123")).toBe("Event listing");
+    expect(action("https://www.happeningnext.com/event/x")).toBe("Event listing");
+    expect(action("https://www.parkboard.org/events/lights")).toBe("Official page");
   });
 });

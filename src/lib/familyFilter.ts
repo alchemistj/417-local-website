@@ -24,8 +24,20 @@ export function normalizedTitle(title: string): string {
     .trim();
 }
 
+/**
+ * "Juanita K. Hammons Hall" and "Juanita K. Hammons Hall for the Performing Arts" are one hall:
+ * drop a leading "the" and "for the performing arts", then compare the first three words.
+ */
 function venueKey(event: EventData): string {
-  return placeName(event.venue).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return placeName(event.venue)
+    .toLowerCase()
+    .replace(/\bfor the performing arts\b/g, " ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .replace(/^the\s+/, "")
+    .split(" ")
+    .slice(0, 3)
+    .join(" ");
 }
 
 /**
@@ -47,4 +59,28 @@ export function dedupeListings(events: EventData[]): EventData[] {
     out.push(event);
   }
   return out;
+}
+
+/**
+ * Not something to go to: city meetings and weekly worship services (Branson's Board of Aldermen
+ * and Garden Chapel Service were on the Dec 12 lists). Their event pages stay; lists skip them.
+ */
+const NOT_AN_OUTING = /\b(board of aldermen|city council|council meeting|board meeting|planning (?:and|&) zoning|commission meeting|work session|public hearing|chapel service|worship service|sunday service)\b/i;
+
+export function isNotAnOuting(event: EventData): boolean {
+  return NOT_AN_OUTING.test(event.title);
+}
+
+/**
+ * A day's rows in the order a person scans for tonight: timed events by start time, then
+ * all-day rows and multi-week runs with no clock time (a date-only start parses as the night
+ * before, so it used to lead the day). One row per real event; no meetings or services.
+ */
+export function dayListOrder(events: EventData[]): EventData[] {
+  const timed = events.filter((event) => eventHasClockTime(event) && event.time_tbd !== true);
+  const untimed = events.filter((event) => !(eventHasClockTime(event) && event.time_tbd !== true));
+  const byStart = (a: EventData, b: EventData) =>
+    Date.parse(a.start) - Date.parse(b.start) || a.title.localeCompare(b.title);
+  const ordered = [...timed.sort(byStart), ...untimed.sort((a, b) => a.title.localeCompare(b.title))];
+  return dedupeListings(ordered.filter((event) => !isNotAnOuting(event)));
 }
