@@ -6,13 +6,13 @@ import {
   type EventData,
 } from "./eventSchema";
 import { eventAction } from "./eventAction";
+import { listScanPrice } from "./eventListCard";
 import { formatChicagoOffset, isAllDayEvent } from "./eventCalendar";
 import { eventCardImagePath, eventCityName, eventCitySlug, eventPath } from "./eventPaths";
 import { absoluteUrl } from "./site";
 import {
   DEFAULT_TIMEZONE,
   eventChicagoDate,
-  formatPrice,
   isDateOnly,
   isUpcoming,
   multiDayRangeLabel,
@@ -311,7 +311,20 @@ export function eventPlaceLine(venue: string, address: string, city: string, sta
   if (place && !line.toLowerCase().includes(place.toLowerCase())) {
     line = line ? `${place}, ${line}` : place;
   }
-  return dropRepeatedTrailingLocality(line, cityName, stateName);
+  return collapseAdjacentCity(dropRepeatedTrailingLocality(line, cityName, stateName), cityName);
+}
+
+/** "Springfield, Springfield" is the city once. A venue that merely starts with the city stays. */
+function collapseAdjacentCity(line: string, city: string): string {
+  if (!city.trim()) return line;
+  const parts = line.split(",").map((part) => part.trim()).filter(Boolean);
+  const out: string[] = [];
+  for (const part of parts) {
+    const previous = out[out.length - 1];
+    if (previous && isCityPart(previous, city) && isCityPart(part, city)) continue;
+    out.push(part);
+  }
+  return out.join(", ");
 }
 
 const COUNTRY_PART = /^(?:united states|usa|u\.s\.a\.|u\.s\.)$/i;
@@ -359,7 +372,7 @@ export function eventRowPlace(venue: string, address: string, city: string): str
 /** Place text for a list row. A cross-city "in City" label stays; the page's own city is not repeated. */
 export function listRowPlace(event: EventData): string {
   const cityName = eventCityName(event);
-  let core = eventRowPlace(placeName(event.venue), placeName(event.address), cityName);
+  let core = collapseAdjacentCity(eventRowPlace(placeName(event.venue), placeName(event.address), cityName), cityName);
   const label = typeof event.city === "string" ? event.city.trim() : "";
   const cross = /^in\s+/i.test(label);
   if (cross && cityName) core = core.replace(new RegExp(`,\\s*${escapeRegExp(cityName)}$`, "i"), "");
@@ -546,9 +559,10 @@ export function eventBreadcrumbLd(crumbs: { name: string; path: string }[]): Rec
   };
 }
 
-/** Price text for the page. Blank when the export does not state one. */
+/** "Price: $15" or "Price: Free", using the same value as the list. Blank when the price is unknown. */
 export function eventPriceText(event: EventData): string {
-  return formatPrice(event);
+  const price = listScanPrice(event);
+  return price ? `Price: ${price}` : "";
 }
 
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

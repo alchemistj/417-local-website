@@ -12,8 +12,8 @@ import { cityWeekendCopy, cityWeekendPage } from "../src/data/staticPages";
 import { WEEKEND_INTRO } from "../src/data/weekendCities";
 import { eventSectionRoutes, listedCategories } from "../src/lib/eventRoutes";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, eventCitySlug, eventPath } from "../src/lib/eventPaths";
-import { eventDisplayTitle } from "../src/lib/eventPage";
-import { dedupeListings, isAdultNight } from "../src/lib/familyFilter";
+import { eventDescriptionBody, eventDisplayTitle } from "../src/lib/eventPage";
+import { dedupeListings, isAdultNight, normalizedTitle } from "../src/lib/familyFilter";
 import { filterJunk } from "../src/lib/eventQuality";
 import { classifyEvent } from "../src/lib/eventTaxonomy";
 import { chicagoYmd, thisWeekendView } from "../src/lib/events";
@@ -104,13 +104,22 @@ describe.skipIf(!built)("built site", () => {
       const desc = p.html.match(/<meta name="description" content="([^"]*)"/)?.[1];
       expect(title, `${p.route} title`).toBeTruthy();
       expect(desc, `${p.route} description`).toBeTruthy();
-      expect(titles.get(title as string), `duplicate title on ${p.route}`).toBeUndefined();
+      const previousRoute = titles.get(title as string);
+      if (previousRoute) {
+        const here = siteEvents.find((item) => eventPath(item) === p.route);
+        const there = siteEvents.find((item) => eventPath(item) === previousRoute);
+        // Two sources of one show share a page title once the display title is cleaned.
+        const sameShow = Boolean(here && there && normalizedTitle(here.title) === normalizedTitle(there.title));
+        expect(sameShow, `duplicate title on ${p.route} and ${previousRoute}`).toBe(true);
+      }
       const previous = descriptions.get(desc as string);
       if (previous) {
         const here = siteEvents.find((item) => eventPath(item) === p.route);
         const there = siteEvents.find((item) => eventPath(item) === previous);
         const sameTitle = Boolean(here && there && here.title.trim().toLowerCase() === there.title.trim().toLowerCase());
-        expect(sameTitle, `duplicate description on ${p.route} and ${previous}`).toBe(true);
+        // Two classes can share a write-up once the date sentence is removed.
+        const sameWriteup = Boolean(here && there && eventDescriptionBody(here) && eventDescriptionBody(here) === eventDescriptionBody(there));
+        expect(sameTitle || sameWriteup, `duplicate description on ${p.route} and ${previous}`).toBe(true);
       } else {
         descriptions.set(desc as string, p.route);
       }
@@ -386,7 +395,7 @@ describe.skipIf(!built)("built site", () => {
     if (dontMissAt !== -1 && upcomingAt !== -1) expect(dontMissAt).toBeLessThan(upcomingAt);
     const unique = uniqueUpcomingEvents(springfield, [], "springfield", builtAt);
     if (unique.length > 0) expect(headings).toContain(eventsCopy.hub.upcomingHeading);
-    for (const event of unique) expect(decode(cityHub)).toContain(eventDisplayTitle(event));
+    for (const event of dedupeListings(unique)) expect(decode(cityHub)).toContain(eventDisplayTitle(event));
 
     const builtCategories = listedCategories(springfield, builtAt);
     for (const slug of GENERAL_EVENT_CATEGORIES) {
@@ -427,6 +436,16 @@ describe.skipIf(!built)("built site", () => {
 
     const bransonHub = decode(pages.find((page) => page.route === "/events/branson/")?.html ?? "");
     expect(bransonHub).toContain("This weekend in Branson");
+    expect(bransonHub).not.toMatch(/class="[^"]*\bskyline\b/);
+    const springfieldWeekend = pages.find((page) => page.route === "/events/springfield/this-weekend/")?.html ?? "";
+    expect(springfieldWeekend).toMatch(/class="[^"]*\bskyline\b/);
+    expect(springfieldWeekend).toContain(".compact-hero .skyline");
+    for (const slug of ["branson", "joplin", "lebanon", "bolivar"]) {
+      const hub = pages.find((page) => page.route === `/events/${slug}/`)?.html ?? "";
+      const weekendPage = pages.find((page) => page.route === `/events/${slug}/this-weekend/`)?.html ?? "";
+      expect(hub, slug).not.toMatch(/class="[^"]*\bskyline\b/);
+      expect(weekendPage, slug).not.toMatch(/class="[^"]*\bskyline\b/);
+    }
     expect(bransonHub).not.toContain("Things to do in Branson, MO this weekend");
     // A multi-day run shows its date range (the exact run changes with the export).
     expect(bransonHub).toMatch(/Runs [A-Z][a-z]{2} \d{1,2}–/);

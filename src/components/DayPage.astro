@@ -5,6 +5,8 @@ import EventsLayout from "../layouts/EventsLayout.astro";
 import type { StaticPageMeta } from "../data/staticPages";
 import type { EventChip } from "../lib/eventRoutes";
 import type { EventData } from "../lib/eventSchema";
+import { hasEveningBand } from "../lib/eventListGroups";
+import { dedupeListings } from "../lib/familyFilter";
 import { recurringPlace, recurringWhen, seriesPath, type RecurringItem } from "../lib/recurring";
 
 interface Props {
@@ -27,6 +29,8 @@ interface Props {
   onDate?: string;
 }
 const { meta, h1, cityName, hubPath, events, weekly, prev, next, chips, city, intro, indexable = false, crumbName, emptyState, onDate } = Astro.props;
+const listed = dedupeListings(events);
+const evening = hasEveningBand(listed, onDate);
 
 /** Short enough to stay on one line at 390px: "Fri, Nov 13". */
 function shortDayLabel(ymdDate: string): string {
@@ -45,6 +49,7 @@ function shortDayLabel(ymdDate: string): string {
 <EventsLayout
   meta={meta}
   h1={h1}
+  compactHero
   intro={intro ?? `What is happening in ${cityName} on this day. One-off events are listed by start time.`}
   chips={chips}
   noindex={!indexable}
@@ -59,9 +64,10 @@ function shortDayLabel(ymdDate: string): string {
     {prev ? <a href={`/events/${city}/${prev}/`}>← {shortDayLabel(prev)}</a> : <span></span>}
     {next && <a href={`/events/${city}/${next}/`}>{shortDayLabel(next)} →</a>}
   </nav>
-  {events.length === 0 && weekly.length === 0 && emptyState && <p>{emptyState}</p>}
-  {events.length > 0 && <EventFilters />}
-  {events.length > 0 && <EventList events={events} headings={false} idPrefix="day" onDate={onDate} pageCity={city} />}
+  {listed.length === 0 && weekly.length === 0 && emptyState && <p>{emptyState}</p>}
+  {evening && <p class="jump-evening"><a href="#evening-day">Jump to evening</a></p>}
+  {listed.length > 0 && <EventFilters />}
+  {listed.length > 0 && <EventList events={listed} headings={false} idPrefix="day" onDate={onDate} pageCity={city} bands="day" />}
   {weekly.length > 0 && (
     <section id="weekly" aria-labelledby="weekly-heading">
       <h2 id="weekly-heading">Weekly happenings this day</h2>
@@ -84,4 +90,6 @@ function shortDayLabel(ymdDate: string): string {
   .day-nav { flex-wrap: nowrap; align-items: center; }
   .day-nav a { white-space: nowrap; }
   .day-nav a:last-child { margin-left: auto; }
+  .jump-evening { margin: 0 0 0.35rem; }
+  .jump-evening a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 </style>

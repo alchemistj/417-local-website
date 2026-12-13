@@ -5,7 +5,7 @@ import { eventChicagoDate } from "./events";
  * Site-side junk filter. The event JSON is robot data and is never edited; these rules decide what the
  * site lists. A hidden event keeps its own page (noindex) but leaves every list and the sitemap.
  */
-export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "duplicate";
+export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "civic" | "duplicate";
 
 function venueText(event: EventData): string {
   const part = (value: EventData["venue"]) => (!value ? "" : typeof value === "string" ? value : value.name ?? "");
@@ -59,10 +59,19 @@ export function isOnlineOnly(event: EventData): boolean {
   return ONLINE_DESC.test(event.description ?? "");
 }
 
+const CIVIC_TITLE =
+  /\b(?:board of aldermen|city council|council meeting|planning\s+(?:and|&)\s+zoning|commission meeting|board meeting|public hearing|work session|school board|board of education)\b/i;
+
+/** City business (aldermen, zoning, a school board), not a night out. The event page can stay. */
+export function isCivicMeeting(event: EventData): boolean {
+  return CIVIC_TITLE.test(`${event.title} ${event.display_title ?? ""}`);
+}
+
 function withoutDuplicateCheck(event: EventData): JunkReason | null {
   if (isStorePromo(event)) return "store-promo";
   if (isResortGuestEvent(event)) return "resort-guests";
   if (isOnlineOnly(event)) return "online-only";
+  if (isCivicMeeting(event)) return "civic";
   return null;
 }
 
@@ -72,6 +81,17 @@ function citySlug(event: EventData): string {
 
 function keepRank(event: EventData): number {
   return (event.time_tbd || /^\d{4}-\d{2}-\d{2}$/.test(event.start) ? 0 : 2) + (venueText(event).trim() ? 1 : 0);
+}
+
+/** A later copy replaces the one already kept only when it is a better listing of the same event. */
+function betterDuplicate(candidate: EventData, current: EventData): boolean {
+  if (keepRank(candidate) !== keepRank(current)) return keepRank(candidate) > keepRank(current);
+  const length = (value: string | null | undefined) => value?.trim().length ?? 0;
+  if (length(candidate.description) !== length(current.description)) {
+    return length(candidate.description) > length(current.description);
+  }
+  if (length(candidate.hook) !== length(current.hook)) return length(candidate.hook) > length(current.hook);
+  return false;
 }
 
 /** Reason each hidden event is hidden, keyed by event id. */
@@ -88,7 +108,7 @@ export function junkReasons(events: EventData[]): Map<string, JunkReason> {
     const current = best.get(key);
     if (!current) {
       best.set(key, event);
-    } else if (keepRank(event) > keepRank(current)) {
+    } else if (betterDuplicate(event, current)) {
       reasons.set(current.id, "duplicate");
       best.set(key, event);
     } else {

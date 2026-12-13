@@ -329,7 +329,7 @@ function spreadWeekendPicks(list: EventData[], days: readonly string[], limit: n
 export function worthTheDrive(events: EventData[], recurring: RecurringItem[], city: string, now: Date, limit = 6): EventData[] {
   const days = weekendDateStrings(now);
   const [start, , end] = days;
-  const away = new Set(WEEKEND_CITY_SLUGS.filter((slug) => slug !== city));
+  const away = new Set<string>(WEEKEND_CITY_SLUGS.filter((slug) => slug !== city));
   const context: SignificantContext = { peers: events, recurring, now };
   const pool = events.filter((event) => {
     if (!away.has(eventCitySlug(event)) || !isUpcoming(event, now) || startAlreadyPassed(event, now)) return false;

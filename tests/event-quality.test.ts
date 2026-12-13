@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { displayTitle, filterJunk, junkReasons, withDisplayTitle } from "../src/lib/eventQuality";
+import { displayTitle, filterJunk, isCivicMeeting, junkReasons, withDisplayTitle } from "../src/lib/eventQuality";
 import { readEventDir } from "./helpers/events";
 import { ROOT } from "./helpers/posts";
 
@@ -42,6 +42,15 @@ describe("junk filter on current data", () => {
   it("hides online-only events and webinars", () => {
     expect(reasonOf("From Fog To Focus")).toBe("online-only");
     expect(all.filter((event) => event.title.startsWith("Aligning Passion with Profession")).every((event) => reasons.get(event.id) === "online-only")).toBe(true);
+  });
+
+  it("keeps civic meetings off the lists", () => {
+    const aldermen = all.find((event) => event.public_slug === "regular-board-of-aldermen-meeting-2026-12-22");
+    expect(aldermen, "Branson Dec 22 aldermen").toBeTruthy();
+    expect(isCivicMeeting(aldermen!)).toBe(true);
+    expect(reasons.get(aldermen!.id)).toBe("civic");
+    expect(filterJunk([aldermen!])).toEqual([]);
+    expect(isCivicMeeting({ title: "The Lion King" } as never)).toBe(false);
   });
 
   it("keeps ordinary local events", () => {

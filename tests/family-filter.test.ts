@@ -41,3 +41,32 @@ describe("family stopgap filter, venue spelled two ways", () => {
     expect(dedupeListings(rows).map((row) => row.id)).toEqual(["1", "3"]);
   });
 });
+
+describe("one row per real event", () => {
+  it("merges the walk's duplicate shows and keeps two shows at different times", () => {
+    const night = "2026-12-15T19:30:00-06:00";
+    const haygoods = [
+      ev("hay", "Haygoods", "Clay Cooper Theatre", night),
+      ev("xmas", "The Haygoods Christmas Show", "Clay Cooper Theatre", night),
+    ];
+    expect(dedupeListings(haygoods)).toHaveLength(1);
+
+    const drew = [
+      { ...ev("untimed", "Drew Lynch", "Springfield Comedy Club", "2026-12-12"), hook: "Watch comedian Drew Lynch." },
+      ev("timed", "Drew Lynch Live", "Springfield Comedy Club", "2026-12-12T20:45:00-06:00"),
+    ];
+    expect(dedupeListings(drew).map((row) => row.id)).toEqual(["timed"]);
+
+    const symphony = [
+      ev("hollywood", "A Hollywood Christmas - December Symhony", "Hammons Hall", night),
+      { ...ev("holiday", "Springfield Symphony: A Holiday Christmas", "Juanita K. Hammons Hall", night), hook: "Hear the orchestra." },
+    ];
+    expect(dedupeListings(symphony).map((row) => row.id)).toEqual(["holiday"]);
+
+    const twoShows = [
+      ev("early", "The Haygoods", "Clay Cooper Theatre", "2026-12-15T14:00:00-06:00"),
+      ev("late", "A Magical Christmas", "Clay Cooper Theatre", "2026-12-15T19:30:00-06:00"),
+    ];
+    expect(dedupeListings(twoShows).map((row) => row.id)).toEqual(["early", "late"]);
+  });
+});

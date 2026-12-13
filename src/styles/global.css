@@ -266,6 +266,12 @@ h3 { font-size: 1.25rem; }
 .skyline-band .container { position: relative; z-index: 1; }
 .skyline-band h1 { color: var(--white); font-size: clamp(1.75rem, 5.5vw, 3.125rem); line-height: 1.3; }
 .skyline { position: absolute; left: 50%; bottom: 40px; transform: translateX(-50%); width: max(100%, 1000px); height: auto; max-width: none; pointer-events: none; }
+/* Phone lists: hide the hero photo and shrink the band so the first card starts inside 844px. */
+@media (max-width: 600px) {
+  .compact-hero.page-band { padding-block: 0.75rem 0.5rem; }
+  .compact-hero.page-band.skyline-band { min-height: 0; padding-bottom: 0.75rem; }
+  .compact-hero .skyline { display: none; }
+}
 .card-band { padding-block: clamp(2rem, 5vw, 3rem) clamp(2rem, 5vw, 3rem); }
 .landing-card { background: var(--white); color: var(--ink); max-width: 970px; margin-inline: auto; padding: 1.5rem clamp(1.25rem, 4vw, 2.5rem) 2rem; text-align: center; }
 .landing-card h1 { color: var(--ink); font-size: clamp(1.6rem, 4.6vw, 2.75rem); }

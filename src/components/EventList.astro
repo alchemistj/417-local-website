@@ -1,11 +1,13 @@
 ---
 import type { EventData } from "../lib/eventSchema";
-import { eventRun, groupEventsByDay, eventListTime, isKidsEvent, runRangeLabel, showsFreeTag } from "../lib/calendarView";
+import { eventRun, groupEventsByDay, eventListTime, isKidsEvent, runRangeLabel } from "../lib/calendarView";
 import { cardPaletteForCategory, eventCardDate, eventCardHasTime, eventShownDate } from "../lib/eventCard";
-import { listCardAction, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../lib/eventListCard";
+import { listCardAction, listScanCityLead, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../lib/eventListCard";
+import { bandedEvents } from "../lib/eventListGroups";
 import { eventDisplayTitle, eventHookText, eventWhoChip, listRowPlace } from "../lib/eventPage";
 import { eventChicagoDate, multiDayRangeLabel, primaryCategory } from "../lib/events";
-import { eventCityName, eventPath } from "../lib/eventPaths";
+import { dedupeListings } from "../lib/familyFilter";
+import { eventCityName, eventCitySlug, eventPath } from "../lib/eventPaths";
 import { getSiteEvents } from "../lib/loadEvents";
 
 interface Props {
@@ -22,13 +24,30 @@ interface Props {
   showAudience?: boolean;
   /** The day this list is for. A multi-day run shows this day, not only its opening date. */
   onDate?: string;
-  /** Page city slug. A row in another city adds "about N min" to the scan line. */
+  /** Page city slug. A row in another city leads the scan line with the city and drive. */
   pageCity?: string;
+  /** "day" adds Morning, Afternoon, and Evening. "timed" puts clock times ahead of "Time not listed". */
+  bands?: "day" | "timed";
 }
-const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, onDate, pageCity } = Astro.props;
+const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, onDate, pageCity, bands } = Astro.props;
 const now = new Date();
 const pool = allEvents ?? (await getSiteEvents());
-const groups = groupEventsByDay(events);
+const listed = dedupeListings(events);
+const sections = bands
+  ? bandedEvents(listed, bands, onDate).map((band) => ({
+      key: `${band.id}-${idPrefix}`,
+      labelId: `${band.id}-${idPrefix}`,
+      heading: band.heading,
+      part: true,
+      events: band.events,
+    }))
+  : groupEventsByDay(listed).map((group) => ({
+      key: group.date,
+      labelId: `day-${idPrefix}-${group.date}`,
+      heading: headings ? group.heading : null,
+      part: false,
+      events: group.events,
+    }));
 
 /** A street number is not a venue. Show the city, and keep a cross-city "in City" label. */
 function rowVenue(event: EventData): string {
@@ -37,8 +56,9 @@ function rowVenue(event: EventData): string {
   if (!place) return "";
   const parts = place.split(" · ");
   const core = parts[0] ?? "";
-  if (!/^\d+\s/.test(core)) return place;
-  return parts.slice(1).join(" · ") || cityName;
+  const line = /^\d+\s/.test(core) ? parts.slice(1).join(" · ") || cityName : place;
+  if (pageCity && eventCitySlug(event) !== pageCity) return line.replace(/\s·\s+in\s+.*/i, "");
+  return line;
 }
 ---
 
@@ -54,9 +74,10 @@ function rowVenue(event: EventData): string {
     )}
   </div>
 ) : (
-  groups.map((group) => (
-    <section class="event-day" data-event-day aria-labelledby={headings ? `day-${idPrefix}-${group.date}` : undefined}>
-      {headings && <h2 id={`day-${idPrefix}-${group.date}`} class="event-day-head">{group.heading}</h2>}
+  sections.map((group) => (
+    <section class="event-day" data-event-day aria-labelledby={group.heading ? group.labelId : undefined}>
+      {group.heading && group.part && <h3 id={group.labelId} class="event-part-head">{group.heading}</h3>}
+      {group.heading && !group.part && <h2 id={group.labelId} class="event-day-head">{group.heading}</h2>}
       <ul class="event-rows">
         {group.events.map((event) => {
           const place = rowVenue(event);
@@ -77,7 +98,8 @@ function rowVenue(event: EventData): string {
           const who = eventWhoChip(event);
           const price = listScanPrice(event);
           const time = listScanTime(when);
-          const drive = listScanDrive(pageCity, event);
+          const lead = listScanCityLead(pageCity, event);
+          const drive = lead ? "" : listScanDrive(pageCity, event);
           const action = listCardAction(event);
           const free = price === "Free";
           const tile = cardPaletteForCategory(primaryCategory(event)).solid;
@@ -85,7 +107,7 @@ function rowVenue(event: EventData): string {
             <li
               class="event-row"
               data-event-row
-              data-free={showsFreeTag(event) ? "true" : undefined}
+              data-free={free ? "true" : undefined}
               data-kids={isKidsEvent(event) ? "true" : undefined}
             >
               <div class="event-row-link">
@@ -95,7 +117,7 @@ function rowVenue(event: EventData): string {
                 </span>
                 <span class="event-row-text">
                   <a class="event-title" href={href}>{title}</a>
-                  <span class="event-scan event-when">{listScanLine(price, time, drive)}</span>
+                  <span class="event-scan event-when">{listScanLine(price, time, drive, lead)}</span>
                   {hook && <span class="event-hook">{hook}</span>}
                   {(who || free) && (
                     <span class="event-tags">
@@ -131,6 +153,7 @@ function rowVenue(event: EventData): string {
   .event-runs { color: var(--muted); }
   .event-go { flex-wrap: nowrap; margin-top: 8px; }
   .event-go .btn { flex: 1 1 0; min-width: 0; padding-inline: 0.5rem; line-height: 1.15; text-align: center; white-space: normal; }
+  .event-part-head { margin: 0.85rem 0 0; color: var(--muted); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.02em; scroll-margin-top: calc(var(--header-h) + 8px); }
   /* Phone (390): date tile stays in the left column. Title clamps to 3 lines, hook to 2, buttons sit side by side. */
   @media (max-width: 600px) {
     .event-row-link { grid-template-columns: 56px minmax(0, 1fr); grid-template-areas: "tile text"; gap: 4px 12px; }

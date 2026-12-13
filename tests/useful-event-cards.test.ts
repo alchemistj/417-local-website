@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { listCardAction, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../src/lib/eventListCard";
+import { listCardAction, listScanCityLead, listScanDrive, listScanLine, listScanPrice, listScanTime } from "../src/lib/eventListCard";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
 import { eventHookText } from "../src/lib/eventPage";
 
@@ -28,7 +28,7 @@ describe("useful event list cards", () => {
     expect(listScanPrice(freeWithExtras)).toBe("Free");
   });
 
-  it("renders a scan line with Free, a price, or Price not listed", () => {
+  it("renders a scan line with Free or a price, and leaves an unknown price out", () => {
     const freeFlag = ev({ id: "free-flag", title: "Park lights", is_free: true });
     const freeWord = ev({ id: "free-word", title: "Cinema Sunday", price: "FREE" });
     const freeLead = ev({ id: "free-lead", title: "Pop-up con", price: "Free admission; optional VIP tickets $15" });
@@ -51,17 +51,39 @@ describe("useful event list cards", () => {
     expect(listScanPrice(cents)).toBe("$42.50-$128");
     expect(listScanPrice(usd)).toBe("$41");
     expect(listScanPrice(numbered)).toBe("$25");
-    expect(listScanPrice(missing)).toBe("Price not listed");
-    expect(listScanPrice(prose)).toBe("Price not listed");
+    expect(listScanPrice(missing)).toBe("");
+    expect(listScanPrice(prose)).toBe("");
     expect(scan(kidsFree, "6:00 PM", "springfield")).toBe("$15-$20 · 6:00 PM");
     expect(listScanPrice(ev({ id: "comp", title: "Chapel", price: "Complimentary" }))).toBe("Free");
     expect(listScanPrice(ev({ id: "flag-wins", title: "Flag", is_free: true, price: "$25" }))).toBe("$25");
   });
 
+  it("reads a price from the hook, then the description, and does not treat a free extra as free", () => {
+    expect(listScanPrice(ev({ id: "pianos", title: "Dueling Pianos", price: null, hook: "Request songs and sing along. $5 cover, doors open at 7." }))).toBe("$5");
+    expect(listScanPrice(ev({ id: "mtg", title: "Mandalors MTG", price: null, hook: "Play casual Commander. Entry is $30, RSVP needed." }))).toBe("$30");
+    expect(listScanPrice(ev({ id: "soul", title: "Soul Sister Christmas", price: null, description: "A Christmas evening. Tickets are $15 per person." }))).toBe("$15");
+    expect(listScanPrice(ev({
+      id: "skate",
+      title: "Festival of Lights Free Ice Skating",
+      price: null,
+      hook: "Skate outdoors at the ice park during the holiday festival of lights. Free, and open to all ages.",
+    }))).toBe("Free");
+    expect(listScanPrice(ev({ id: "park", title: "Lights", price: "Free; $5 parking" }))).toBe("Free");
+    expect(listScanPrice(ev({ id: "photos", title: "Race", price: null, description: "Every finisher gets free race photos." }))).toBe("");
+    expect(listScanPrice(ev({ id: "photos-price", title: "Race", price: "free race photos" }))).toBe("");
+  });
+
+  it("leads a cross-city scan line with the city and the drive", () => {
+    const show = ev({ id: "away", title: "Symphony", price: "$35", city_slug: "springfield", city: "Springfield" });
+    expect(listScanCityLead("branson", show)).toBe("In Springfield · about 50 min");
+    expect(listScanLine("$35", "7:00 PM", "", listScanCityLead("branson", show))).toBe("In Springfield · about 50 min · $35 · 7:00 PM");
+    expect(listScanCityLead("springfield", show)).toBe("");
+  });
+
   it("says Time not listed when the time is unknown and keeps a listed time", () => {
     const show = ev({ id: "show", title: "Lion King" });
-    expect(scan(show, "Time TBA")).toBe("Price not listed · Time not listed");
-    expect(scan(show, "")).toBe("Price not listed · Time not listed");
+    expect(scan(show, "Time TBA")).toBe("Time not listed");
+    expect(scan(show, "")).toBe("Time not listed");
     expect(listScanTime("7:30 PM")).toBe("7:30 PM");
     expect(listScanTime("All day")).toBe("All day");
   });
@@ -110,7 +132,7 @@ describe("useful event list cards", () => {
       title: "Expo",
       venue: "Springfield Expo Center",
       action_type: "tickets",
-      registration_url: "https://tickets.example.com/expo",
+      registration_url: "https://www.ticketmaster.com/expo",
     });
 
     expect(listCardAction(tickets)).toEqual({
@@ -127,6 +149,31 @@ describe("useful event list cards", () => {
       href: "https://www.visitlebanonmo.org/parade",
     });
     expect(listCardAction(nowhere)).toBeNull();
+    expect(listCardAction(ev({
+      id: "maps",
+      title: "Parade",
+      action_type: "details",
+      source_urls: ["https://www.google.com/maps/search/?api=1&query=park"],
+    }))).toBeNull();
+    expect(listCardAction(ev({
+      id: "goo",
+      title: "Parade",
+      action_type: "details",
+      source_urls: ["https://maps.app.goo.gl/abc"],
+    }))).toBeNull();
+    expect(listCardAction(ev({
+      id: "listing",
+      title: "Pianos",
+      venue: "Biggs",
+      action_type: "details",
+      source_urls: ["https://allevents.in/springfield/dueling-pianos/1"],
+    }))).toEqual({ label: "Event listing", href: "https://allevents.in/springfield/dueling-pianos/1" });
+    expect(listCardAction(ev({
+      id: "fb",
+      title: "Market",
+      action_type: "details",
+      source_urls: ["https://www.facebook.com/events/123"],
+    }))?.label).toBe("Event listing");
     expect(listCardAction(ev({ id: "novenue", title: "No venue", action_type: "tickets", venue: "", registration_url: "https://tickets.example.com/x" }))?.label).toBe("Official page");
 
     const list = readFileSync(new URL("../src/components/EventList.astro", import.meta.url), "utf8");

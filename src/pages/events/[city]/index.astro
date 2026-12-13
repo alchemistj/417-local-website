@@ -37,22 +37,25 @@ const anyUpcoming = events.some((event) => isUpcoming(event, now));
 const page = cityHubCopy(city);
 const meta = cityHubPage(city);
 const weekendHref = cityWeekendPath(city);
-// Same photo and crop as the homepage hero, inlined once at build time.
-const photo = await inlineHeroAvif({
-  file: "src/assets/home/fountain-square.jpg",
-  crop: { left: 0, top: 150, width: 1440, height: 330 },
-  width: 1280,
-  quality: 60,
-});
+const ownCity = city === "springfield";
+// Springfield uses its own skyline. Other cities have no city photo in the repo, so they get none.
+const photo = ownCity
+  ? await inlineHeroAvif({
+      file: "src/assets/home/fountain-square.jpg",
+      crop: { left: 0, top: 150, width: 1440, height: 330 },
+      width: 1280,
+      quality: 60,
+    })
+  : null;
 const showFilters = dontMiss.length + comingUp.length + upcoming.length > 0;
 ---
 
 <EventsLayout
   meta={meta}
   h1={page.h1}
-  skyline
+  skyline={ownCity}
   hero={{
-    photo,
+    ...(photo ? { photo } : {}),
     actions: [
       ...(hasWeekendPage(city) ? [{ label: `This weekend in ${name}`, href: weekendHref }] : []),
       { label: "Calendar", href: `/events/${city}/calendar/` },

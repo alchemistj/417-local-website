@@ -237,6 +237,33 @@ function calendarDayNumber(ymdDate: string): number | null {
   return Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])) / 86_400_000;
 }
 
+/**
+ * One listing that covers more than three days (Chiefs Watch Party, Dec 13–27; Finally Friday Karaoke).
+ * It is not a nightly show time. Weekend lists show it once. Day pages keep it in the bottom group.
+ */
+export function isLongSpanListing(event: EventData): boolean {
+  const bounds = multiDayBounds(event);
+  if (!bounds) return false;
+  const start = calendarDayNumber(bounds.first);
+  const end = calendarDayNumber(bounds.last);
+  if (start === null || end === null) return false;
+  return end - start > 3;
+}
+
+/** Keep a long span on its first visible day only, so it does not repeat in every day group. */
+export function showLongSpanOnce<T extends { date: string; events: EventData[] }>(days: T[]): T[] {
+  const seen = new Set<string>();
+  return days.map((day) => ({
+    ...day,
+    events: day.events.filter((event) => {
+      if (!isLongSpanListing(event)) return true;
+      if (seen.has(event.id)) return false;
+      seen.add(event.id);
+      return true;
+    }),
+  }));
+}
+
 /** Chicago calendar days from the event date to `now`. Negative when the event is still ahead. */
 export function calendarDaysAfter(event: EventData, now: Date): number {
   const eventDay = calendarDayNumber(eventChicagoDate(event));

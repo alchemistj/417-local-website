@@ -21,7 +21,7 @@ export async function getAllSiteEvents(): Promise<EventData[]> {
 
 /**
  * Events for lists, the sitemap and indexable pages: junk (store promos, resort guest activities,
- * online-only events, exact duplicates) removed. Passed events stay for their own pages; lists filter them out.
+ * online-only events, civic meetings, exact duplicates) removed. Passed events stay for their own pages; lists filter them out.
  * Two files for the same title, place and day collapse to one event.
  */
 export async function getSiteEvents(): Promise<EventData[]> {

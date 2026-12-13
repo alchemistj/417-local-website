@@ -13,7 +13,7 @@ import EventsLayout from "../layouts/EventsLayout.astro";
 import { uniqueUpcomingEvents, weekendRangeLabel, worthTheDrive } from "../lib/calendarView";
 import { eventChips } from "../lib/eventRoutes";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, cityWeekendPath, eventCitySlug } from "../lib/eventPaths";
-import { emptyWeekendDaysLine, weekendPageDays } from "../lib/events";
+import { emptyWeekendDaysLine, showLongSpanOnce, weekendPageDays } from "../lib/events";
 import { getRecurring, getSiteEvents } from "../lib/loadEvents";
 
 interface Props {
@@ -41,10 +41,11 @@ const days = weekendPageDays(
   events.filter((event) => cleanIds.has(event.id) && !isBusiness(event) && !isCeremony(event) && !isAdultNight(event)),
   now,
 ).map((day) => ({ ...day, events: dedupeListings(day.events) }));
+const visibleDays = showLongSpanOnce(days);
 const showFriday = city === "springfield" && fridayListIsCurrent(now);
-const filled = days.filter((day) => day.events.length > 0);
-const emptyLine = emptyWeekendDaysLine(days);
-const listed = days.flatMap((day) => day.events);
+const filled = visibleDays.filter((day) => day.events.length > 0);
+const emptyLine = emptyWeekendDaysLine(visibleDays);
+const listed = visibleDays.flatMap((day) => day.events);
 const drive = dedupeListings(worthTheDrive(allEvents, recurring, city, now).filter((event) => !isAdultNight(event))).map((event) => withCityLabel(event, city));
 const shown = new Set(listed.map((event) => event.id));
 const also = listed.length < 3
@@ -63,7 +64,8 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
   meta={meta}
   h1={page.h1}
   intro={page.intro}
-  skyline
+  skyline={city === "springfield"}
+  compactHero
   crumbs={[
     { name: "Home", path: "/" },
     { name: "Events", path: "/events/" },
@@ -74,7 +76,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
   <h2 class="weekend-range">{weekendRangeLabel(now)}</h2>
   {days.length > 0 && (
     <nav class="weekend-jump" aria-label="Friday, Saturday and Sunday">
-      {days.map((day) => {
+      {visibleDays.map((day) => {
         const name = day.heading.split(",")[0] ?? day.heading;
         const label = jumpName[name] ?? name.slice(0, 3);
         return day.events.length > 0 ? (
@@ -97,6 +99,7 @@ const jumpName: Record<string, string> = { Friday: "Fri", Saturday: "Sat", Sunda
         allEvents={allEvents}
         onDate={day.date}
         pageCity={city}
+        bands="timed"
       />
     </section>
   ))}
