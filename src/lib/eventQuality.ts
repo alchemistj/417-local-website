@@ -5,7 +5,7 @@ import { eventChicagoDate } from "./events";
  * Site-side junk filter. The event JSON is robot data and is never edited; these rules decide what the
  * site lists. A hidden event keeps its own page (noindex) but leaves every list and the sitemap.
  */
-export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "civic" | "duplicate";
+export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "civic" | "worship" | "duplicate";
 
 function venueText(event: EventData): string {
   const part = (value: EventData["venue"]) => (!value ? "" : typeof value === "string" ? value : value.name ?? "");
@@ -67,11 +67,19 @@ export function isCivicMeeting(event: EventData): boolean {
   return CIVIC_TITLE.test(`${event.title} ${event.display_title ?? ""}`);
 }
 
+const WORSHIP_TITLE = /\b(?:chapel service|worship service|sunday service|sunday worship|weekly worship)\b/i;
+
+/** A weekly church service (Branson's Garden Chapel Service, every Sunday) is not an outing. A Christmas Eve candlelight service stays. */
+export function isWeeklyWorship(event: EventData): boolean {
+  return WORSHIP_TITLE.test(`${event.title} ${event.display_title ?? ""}`);
+}
+
 function withoutDuplicateCheck(event: EventData): JunkReason | null {
   if (isStorePromo(event)) return "store-promo";
   if (isResortGuestEvent(event)) return "resort-guests";
   if (isOnlineOnly(event)) return "online-only";
   if (isCivicMeeting(event)) return "civic";
+  if (isWeeklyWorship(event)) return "worship";
   return null;
 }
 

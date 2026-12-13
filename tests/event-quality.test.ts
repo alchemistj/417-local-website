@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { displayTitle, filterJunk, isCivicMeeting, junkReasons, withDisplayTitle } from "../src/lib/eventQuality";
+import { displayTitle, filterJunk, isCivicMeeting, isWeeklyWorship, junkReasons, withDisplayTitle } from "../src/lib/eventQuality";
 import { readEventDir } from "./helpers/events";
 import { ROOT } from "./helpers/posts";
 
@@ -51,6 +51,11 @@ describe("junk filter on current data", () => {
     expect(reasons.get(aldermen!.id)).toBe("civic");
     expect(filterJunk([aldermen!])).toEqual([]);
     expect(isCivicMeeting({ title: "The Lion King" } as never)).toBe(false);
+  });
+
+  it("keeps weekly worship services off the lists, not Christmas Eve services", () => {
+    expect(isWeeklyWorship({ title: "The Garden Chapel Service" } as never)).toBe(true);
+    expect(isWeeklyWorship({ title: "Christmas Eve Candlelight Service" } as never)).toBe(false);
   });
 
   it("keeps ordinary local events", () => {

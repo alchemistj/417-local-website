@@ -210,3 +210,11 @@ describe("eventHookText cut-off hooks", () => {
     expect(eventHookText({ ...base, hook: "Dance to hip hop until 1:30 AM." })).toBe("Dance to hip hop until 1:30 AM.");
   });
 });
+
+describe("primary category (LHS Choir tagged networking)", () => {
+  it("skips a business category the title doesn't support", async () => {
+    const { primaryCategory } = await import("../src/lib/events");
+    expect(primaryCategory(ev({ id: "lhs", title: "LHS Winter Choir Concert", categories: ["networking", "live-music"] }))).toBe("live-music");
+    expect(primaryCategory(ev({ id: "bni", title: "Business Networking Breakfast", categories: ["networking", "food"] }))).toBe("networking");
+  });
+});

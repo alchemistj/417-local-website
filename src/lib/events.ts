@@ -286,8 +286,17 @@ export function isIndexableEvent(event: EventData, now: Date): boolean {
 }
 
 /** The first category is the one used in breadcrumbs and the "more in this category" block. */
+const BUSINESS_WORDS = /network|business|chamber|mixer|entrepreneur|professional|referral|mastermind/i;
+
+/**
+ * The first category, unless the robot put a business one first on an event that isn't one
+ * ("LHS Winter Choir Concert" tagged networking, live-music). Then the first consumer category.
+ */
 export function primaryCategory(event: EventData): string | null {
-  return event.categories[0] ?? null;
+  const first = event.categories[0] ?? null;
+  if (!first || !(BUSINESS_EVENT_CATEGORIES as readonly string[]).includes(first)) return first;
+  if (BUSINESS_WORDS.test(`${event.title} ${event.description ?? ""}`)) return first;
+  return event.categories.find((c) => !(BUSINESS_EVENT_CATEGORIES as readonly string[]).includes(c)) ?? first;
 }
 
 export function formatDayHeading(ymdDate: string): string {
