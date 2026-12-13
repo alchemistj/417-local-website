@@ -228,5 +228,12 @@ describe("primary category (LHS Choir tagged networking)", () => {
     const { primaryCategory } = await import("../src/lib/events");
     expect(primaryCategory(ev({ id: "lhs", title: "LHS Winter Choir Concert", categories: ["networking", "live-music"] }))).toBe("live-music");
     expect(primaryCategory(ev({ id: "bni", title: "Business Networking Breakfast", categories: ["networking", "food"] }))).toBe("networking");
+    // The real LHS row says "Chamber" (a chamber choir); that is not a Chamber of Commerce event.
+    expect(
+      primaryCategory(ev({ id: "lhs2", title: "LHS Winter Choir Concert", description: "Concert Choir, Chamber Choir and alumni sing.", categories: ["networking", "live-music"] })),
+    ).toBe("live-music");
+    expect(
+      primaryCategory(ev({ id: "coc", title: "Holiday Open House", description: "Hosted by the Lebanon Area Chamber of Commerce.", categories: ["networking", "food"] })),
+    ).toBe("networking");
   });
 });

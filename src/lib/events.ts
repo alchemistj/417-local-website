@@ -303,7 +303,7 @@ export function isIndexableEvent(event: EventData, now: Date): boolean {
 }
 
 /** The first category is the one used in breadcrumbs and the "more in this category" block. */
-const BUSINESS_WORDS = /network|business|chamber|mixer|entrepreneur|professional|referral|mastermind/i;
+const BUSINESS_WORDS = /network|business|chamber of commerce|mixer|entrepreneur|professional|referral|mastermind/i;
 
 /**
  * The first category, unless the robot put a business one first on an event that isn't one

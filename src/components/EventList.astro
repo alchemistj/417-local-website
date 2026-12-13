@@ -26,10 +26,12 @@ interface Props {
   onDate?: string;
   /** Page city slug. A row in another city leads the scan line with the city and drive. */
   pageCity?: string;
+  /** Scan-line price when none is known. Blank on long lists; "Price not listed" on short pick lists. */
+  unknownPrice?: string;
   /** "day" adds Morning, Afternoon, and Evening. "timed" puts clock times ahead of "Time not listed". */
   bands?: "day" | "timed";
 }
-const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, onDate, pageCity, bands } = Astro.props;
+const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, onDate, pageCity, bands, unknownPrice = "" } = Astro.props;
 const now = new Date();
 const pool = allEvents ?? (await getSiteEvents());
 const listed = dedupeListings(events, onDate);
@@ -96,7 +98,8 @@ function rowVenue(event: EventData): string {
           const title = eventDisplayTitle(event);
           const hook = eventHookText(event);
           const who = eventWhoChip(event);
-          const price = listScanPrice(event);
+          // Short lists (Friday picks) say "Price not listed" so a blank next to "$5" never reads as free.
+          const price = listScanPrice(event) || unknownPrice;
           const time = listScanTime(when);
           const lead = listScanCityLead(pageCity, event);
           const drive = lead ? "" : listScanDrive(pageCity, event);

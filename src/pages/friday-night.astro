@@ -4,6 +4,7 @@ import EventsLayout from "../layouts/EventsLayout.astro";
 import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, formatCheckedAt, fridayListIsCurrent, fridayNightMeta } from "../data/fridayNight";
 import { cityWeekendPath } from "../lib/eventPaths";
 import { comingFridayYmd, fridayNightFallback } from "../lib/fridayText";
+import { formatDayHeading } from "../lib/events";
 import { getRecurring, getSiteEvents } from "../lib/loadEvents";
 
 // Static page: the daily event export rebuilds the site, so "now" is that morning.
@@ -13,9 +14,13 @@ const current = fridayListIsCurrent(now, list);
 const meta = fridayNightMeta(now, list);
 const fallback = current ? [] : fridayNightFallback(await getSiteEvents(), await getRecurring(), now);
 const fridayDate = comingFridayYmd(now);
+// "Friday, December 18": the fallback rows are for the coming Friday, which may be next week.
+const fridayLabel = formatDayHeading(fridayDate);
 const intro = current
   ? `${list.dateLabel}. ${list.picks.length} picks in and near Springfield, best first. Checked ${formatCheckedAt(list.checkedAt)}.`
-  : "This week's picks go up by Tuesday morning, checked against each event's own page.";
+  : fallback.length > 0
+    ? `What's listed so far for ${fridayLabel}. The hand-picked list goes up by Tuesday morning, checked against each event's own page.`
+    : `The hand-picked list for ${fridayLabel} goes up by Tuesday morning, checked against each event's own page.`;
 // Absolute on the Vercel host until 417local.com points here (DNS cutover): then use "/share/friday-night.png".
 const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png";
 ---
@@ -31,13 +36,14 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
     { name: "Friday night", path: FRIDAY_NIGHT_PATH },
   ]}
 >
+  {!current && fallback.length > 0 && (<>
+    <h2 class="friday-date">{fridayLabel}</h2>
+    <EventList events={fallback} headings={false} onDate={fridayDate} idPrefix="friday" pageCity="springfield" unknownPrice="Price not listed" />
+  </>)}
   {!current && (
     <div class="btn-row">
-      <a class="btn" href={cityWeekendPath("springfield")}>Springfield this weekend</a>
+      <a class="btn" href={cityWeekendPath("springfield")}>Everything in Springfield this weekend</a>
     </div>
-  )}
-  {!current && fallback.length > 0 && (
-    <EventList events={fallback} headings={false} onDate={fridayDate} idPrefix="friday" pageCity="springfield" />
   )}
   {current && (<>
   <div class="btn-row share-row">
@@ -88,6 +94,7 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
 </EventsLayout>
 
 <style>
+  .friday-date { margin: 0 0 0.5rem; font-size: 1.3rem; }
   .share-row { align-items: center; gap: 0.75rem; }
   .share-note { color: var(--muted); font-size: 0.95rem; }
   .picks { list-style: none; margin: 0; padding: 0; }
