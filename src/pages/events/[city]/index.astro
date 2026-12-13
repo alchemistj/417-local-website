@@ -37,22 +37,25 @@ const anyUpcoming = events.some((event) => isUpcoming(event, now));
 const page = cityHubCopy(city);
 const meta = cityHubPage(city);
 const weekendHref = cityWeekendPath(city);
-// Same photo and crop as the homepage hero, inlined once at build time.
-const photo = await inlineHeroAvif({
-  file: "src/assets/home/fountain-square.jpg",
-  crop: { left: 0, top: 150, width: 1440, height: 330 },
-  width: 1280,
-  quality: 60,
-});
+const ownCity = city === "springfield";
+// Springfield uses its own skyline. Other cities have no city photo in the repo, so they get none.
+const photo = ownCity
+  ? await inlineHeroAvif({
+      file: "src/assets/home/fountain-square.jpg",
+      crop: { left: 0, top: 150, width: 1440, height: 330 },
+      width: 1280,
+      quality: 60,
+    })
+  : null;
 const showFilters = dontMiss.length + comingUp.length + upcoming.length > 0;
 ---
 
 <EventsLayout
   meta={meta}
   h1={page.h1}
-  skyline
+  skyline={ownCity}
   hero={{
-    photo,
+    ...(photo ? { photo } : {}),
     actions: [
       ...(hasWeekendPage(city) ? [{ label: `This weekend in ${name}`, href: weekendHref }] : []),
       { label: "Calendar", href: `/events/${city}/calendar/` },
@@ -71,20 +74,20 @@ const showFilters = dontMiss.length + comingUp.length + upcoming.length > 0;
   {dontMiss.length > 0 && (
     <section aria-labelledby="dont-miss-heading">
       <h2 id="dont-miss-heading">Don't miss: the next 4 weeks</h2>
-      <EventList events={dontMiss.map((event) => withCityLabel(event, city))} idPrefix="miss" allEvents={allEvents} />
+      <EventList events={dontMiss.map((event) => withCityLabel(event, city))} idPrefix="miss" allEvents={allEvents} pageCity={city} />
     </section>
   )}
   {comingUp.length > 0 && (
     <section aria-labelledby="coming-up-heading">
       <h2 id="coming-up-heading">{page.upcomingHeading}</h2>
-      <EventList events={comingUp} idPrefix="coming" />
+      <EventList events={comingUp} idPrefix="coming" pageCity={city} />
     </section>
   )}
   <section id="upcoming" aria-labelledby={upcoming.length > 0 ? "upcoming-heading" : undefined}>
     {upcoming.length > 0 && (
       <>
         <h2 id="upcoming-heading">Upcoming</h2>
-        <EventList events={upcoming} idPrefix="upcoming" />
+        <EventList events={upcoming} idPrefix="upcoming" pageCity={city} />
       </>
     )}
     <p><a class="more-link" href={`/events/${city}/calendar/`}>See the full calendar</a></p>

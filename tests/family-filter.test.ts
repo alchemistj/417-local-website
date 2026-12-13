@@ -41,3 +41,74 @@ describe("family stopgap filter, venue spelled two ways", () => {
     expect(dedupeListings(rows).map((row) => row.id)).toEqual(["1", "3"]);
   });
 });
+
+describe("one row per real event", () => {
+  it("merges the walk's duplicate shows and keeps two shows at different times", () => {
+    const night = "2026-12-15T19:30:00-06:00";
+    const haygoods = [
+      ev("hay", "Haygoods", "Clay Cooper Theatre", night),
+      ev("xmas", "The Haygoods Christmas Show", "Clay Cooper Theatre", night),
+    ];
+    expect(dedupeListings(haygoods)).toHaveLength(1);
+
+    const drew = [
+      { ...ev("untimed", "Drew Lynch", "Springfield Comedy Club", "2026-12-12"), hook: "Watch comedian Drew Lynch." },
+      ev("timed", "Drew Lynch Live", "Springfield Comedy Club", "2026-12-12T20:45:00-06:00"),
+    ];
+    expect(dedupeListings(drew).map((row) => row.id)).toEqual(["timed"]);
+
+    const symphony = [
+      ev("hollywood", "A Hollywood Christmas - December Symhony", "The Hammons Hall for the Performing Arts", night),
+      { ...ev("holiday", "Springfield Symphony: A Holiday Christmas", "Juanita K. Hammons Hall", night), hook: "Hear the orchestra." },
+    ];
+    expect(dedupeListings(symphony).map((row) => row.id)).toEqual(["holiday"]);
+
+    const twoShows = [
+      ev("early", "The Haygoods", "Clay Cooper Theatre", "2026-12-15T14:00:00-06:00"),
+      ev("late", "A Magical Christmas", "Clay Cooper Theatre", "2026-12-15T19:30:00-06:00"),
+    ];
+    expect(dedupeListings(twoShows).map((row) => row.id)).toEqual(["early", "late"]);
+  });
+
+  it("on a day list, merges a run that opened earlier with that day's own listing of the show", () => {
+    // Ron Funches, Dec 19: one row runs Dec 17-19, the other is the Dec 19 show at 6 PM.
+    const funches = [
+      { ...ev("run", "Ron Funches", "Springfield Comedy Club", "2026-12-18T00:00:00+00:00"), end: "2026-12-20T04:45:00+00:00" },
+      { ...ev("dec19", "Ron Funches", "Springfield Comedy Club", "2026-12-20T00:00:00+00:00"), end: "2026-12-20T04:45:00+00:00" },
+    ] as EventData[];
+    expect(dedupeListings(funches, "2026-12-19").map((row) => row.id)).toEqual(["dec19"]);
+    // Without a day, they are two different opening days and stay two rows.
+    expect(dedupeListings(funches)).toHaveLength(2);
+    // The Nutcracker, Dec 20: a Dec 19-21 run and the Dec 20 2 PM show, venue named two ways.
+    const nutcracker = [
+      { ...ev("run", "The Nutcracker 2026", "Landers Theatre", "2026-12-19T18:00:00+00:00"), end: "2026-12-21T18:00:00+00:00" },
+      ev("dec20", "The Nutcracker 2026 - December 20, 2pm", "The Landers Theatre", "2026-12-20T20:00:00+00:00"),
+    ] as EventData[];
+    expect(dedupeListings(nutcracker, "2026-12-20").map((row) => row.id)).toEqual(["dec20"]);
+    // Two different shows on the same day stay two rows.
+    const twoComics = [
+      { ...ev("a", "Ron Funches", "Springfield Comedy Club", "2026-12-18T00:00:00+00:00"), end: "2026-12-20T04:45:00+00:00" },
+      ev("b", "Drew Lynch Live", "Springfield Comedy Club", "2026-12-20T02:45:00+00:00"),
+    ] as EventData[];
+    expect(dedupeListings(twoComics, "2026-12-19")).toHaveLength(2);
+  });
+
+  it("merges two listings at the same street number and minute when one title is inside the other", () => {
+    const familyNight = [
+      { ...ev("cafe", "Family Night Out", "Carmen's Market Cafe", "2026-12-17T23:00:00+00:00"), city: "Lebanon", address: "229 W. Commercial Street, Lebanon, MO, 65536" },
+      { ...ev("addr", "Family Night Out - Christmas Cookies & Cocoa", "229 Commercial Street, Lebanon, MO 65536", "2026-12-17T23:00:00+00:00"), city: "Lebanon" },
+    ] as EventData[];
+    expect(dedupeListings(familyNight)).toHaveLength(1);
+    const paint = [
+      { ...ev("judes", "Paint and Sip", "Café Judes", "2026-12-15T20:00:00+00:00"), city: "Lebanon", address: "116 W. Commercial Street, Lebanon, MO, 65536" },
+      { ...ev("addr", "Sip and Paint- Christmas Cards", "116 W. Commercial Street, 65536", "2026-12-15T20:00:00+00:00"), city: "Lebanon" },
+    ] as EventData[];
+    expect(dedupeListings(paint)).toHaveLength(1);
+    // Different programs in two rooms of one building at the same minute stay two rows.
+    const twoRooms = [
+      { ...ev("a", "Storytime", "Kids Corner", "2026-12-17T16:00:00+00:00"), address: "4653 S Campbell Ave" },
+      { ...ev("b", "Lego Club", "Teen Space", "2026-12-17T16:00:00+00:00"), address: "4653 S Campbell Ave" },
+    ] as EventData[];
+    expect(dedupeListings(twoRooms)).toHaveLength(2);
+  });
+});

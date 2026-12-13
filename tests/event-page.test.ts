@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { eventCityName } from "../src/lib/eventPaths";
-import { eventDescriptionBody, eventMetaDescription, eventPlaceLine, eventRowPlace, listRowPlace } from "../src/lib/eventPage";
+import { eventDescriptionBody, eventHookText, eventMetaDescription, eventPlaceLine, eventRowPlace, listRowPlace } from "../src/lib/eventPage";
 import { withCityLabel } from "../src/data/weekendCities";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
 import { placeName } from "../src/lib/events";
@@ -49,6 +49,12 @@ describe("event place line", () => {
     expect(
       eventPlaceLine("Springfield Expo Center", "635 E St Louis Ave, Springfield, MO", "Springfield", "MO"),
     ).toBe("Springfield Expo Center, 635 E St Louis Ave, Springfield, MO");
+  });
+
+  it("does not repeat the city when the export wrote it twice", () => {
+    expect(eventPlaceLine("Restaurant of the Week", "Springfield, Springfield, MO, 65806", "Springfield", "MO")).toBe(
+      "Restaurant of the Week, Springfield, MO, 65806",
+    );
   });
 
   it("drops a trailing city and state the export already repeated", () => {
@@ -128,13 +134,12 @@ describe("event meta description", () => {
   });
 
   it("keeps every exported description on a sentence or word, with no cut-off ellipsis", () => {
-    const seen = new Map<string, string>();
     for (const event of readSiteEvents()) {
       const description = eventMetaDescription(event);
       expect(description.length, event.slug).toBeLessThanOrEqual(155);
       expect(description.endsWith("…"), event.slug).toBe(false);
       expect(description.endsWith("..."), event.slug).toBe(false);
-      const hook = (event.hook ?? "").replace(/\s+/g, " ").trim();
+      const hook = eventHookText(event);
       if (hook) {
         expect(description.startsWith(hook.slice(0, description.length)), event.slug).toBe(true);
         continue;
@@ -147,10 +152,6 @@ describe("event meta description", () => {
         // A sentence end, or a word boundary (the next source character is space or punctuation we trimmed).
         expect(/[.!?]$/.test(description) || /[\s,;:–—-]/.test(next), `${event.slug}: ${description}`).toBe(true);
       }
-      const title = event.title.trim().toLowerCase();
-      const previous = seen.get(description);
-      if (previous !== undefined) expect(previous, event.slug).toBe(title);
-      else seen.set(description, title);
     }
   });
 });

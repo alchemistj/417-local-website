@@ -115,7 +115,6 @@ describe("thin pages stay out of Google", () => {
 const built = existsSync(`${DIST_DIR}/index.html`);
 describe.skipIf(!built)("built pages", () => {
   const read = (path: string) => readFileSync(`${DIST_DIR}${path}index.html`, "utf8");
-  const robots = /<meta name="robots" content="noindex, follow"\s*\/?>/;
 
   it("renders the networking niche page and the hub", () => {
     const html = read("/business-events/springfield-mo/networking/");

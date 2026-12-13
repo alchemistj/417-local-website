@@ -28,7 +28,7 @@ interface Props {
    * `photo` stays on the prop so the hub can keep passing it, and is not painted:
    * every events page uses this one header.
    */
-  hero?: { photo: InlineHero; actions: { label: string; href: string }[] };
+  hero?: { photo?: InlineHero; actions: { label: string; href: string }[] };
   /**
    * Region hub only. Replaces the blue band with this photo behind the heading.
    * The image stays in this section. It is not passed up as the site hero slot,
@@ -41,6 +41,11 @@ interface Props {
    * The region hub keeps photoHero and does not use this.
    */
   skyline?: boolean;
+  /**
+   * Weekend, Today, and day pages. On a phone the skyline photo is hidden and the
+   * blue band shrinks so the first event card starts on the first screen.
+   */
+  compactHero?: boolean;
   /**
    * Shared blue header. The event page passes false so the card stays the header;
    * the breadcrumb still shows, with the chips under it.
@@ -66,6 +71,7 @@ const {
   hero,
   photoHero,
   skyline = false,
+  compactHero = false,
   titleBand = true,
   ogImagePath,
   noindex = false,
@@ -99,7 +105,7 @@ const crumbLd = {
       <div class="container"><slot name="top" /></div>
     </section>
   )}
-  <section class:list={[photoHero ? "events-hub-hero" : titleBand ? "band band-blue page-band" : "event-crumb-row", skyline && titleBand && !photoHero && "landing-band skyline-band"]}>
+  <section class:list={[photoHero ? "events-hub-hero" : titleBand ? "band band-blue page-band" : "event-crumb-row", skyline && titleBand && !photoHero && "landing-band skyline-band", compactHero && "compact-hero"]}>
     {skyline && titleBand && !photoHero && (
       <Image class="skyline" src={skylineArt} alt="" widths={[800, 1600, 2001]} sizes="100vw" format="webp" loading="eager" decoding="async" />
     )}

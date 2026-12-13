@@ -86,7 +86,7 @@ describe("family and evening filters", () => {
     expect(isEveningFriendly(market)).toBe(true);
     expect(isEveningFriendly(morningFair)).toBe(false);
     expect(isEveningFriendly(cleanup)).toBe(false);
-    expect(pickFridayEvents([atFour, before, fair, market, morningFair, cleanup], [], NOW).map((item) => item.id)).toEqual(["fair", "market", "four"]);
+    expect(pickFridayEvents([atFour, before, fair, market, morningFair, cleanup], [], NOW).map((item) => item.id)).toEqual(["fair", "four", "market"]);
   });
 });
 

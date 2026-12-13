@@ -5,7 +5,7 @@ import { eventChicagoDate } from "./events";
  * Site-side junk filter. The event JSON is robot data and is never edited; these rules decide what the
  * site lists. A hidden event keeps its own page (noindex) but leaves every list and the sitemap.
  */
-export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "duplicate";
+export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "civic" | "worship" | "private" | "duplicate";
 
 function venueText(event: EventData): string {
   const part = (value: EventData["venue"]) => (!value ? "" : typeof value === "string" ? value : value.name ?? "");
@@ -59,10 +59,42 @@ export function isOnlineOnly(event: EventData): boolean {
   return ONLINE_DESC.test(event.description ?? "");
 }
 
+const CIVIC_TITLE =
+  /\b(?:board of aldermen|city council|council meeting|planning\s+(?:and|&)\s+zoning|commission meeting|board meeting|public hearing|work session|school board|board of education)\b/i;
+
+/** City business (aldermen, zoning, a school board), not a night out. The event page can stay. */
+export function isCivicMeeting(event: EventData): boolean {
+  return CIVIC_TITLE.test(`${event.title} ${event.display_title ?? ""}`);
+}
+
+const WORSHIP_TITLE = /\b(?:chapel service|worship service|sunday service|sunday worship|weekly worship)\b/i;
+
+/** A weekly church service (Branson's Garden Chapel Service, every Sunday) is not an outing. A Christmas Eve candlelight service stays. */
+export function isWeeklyWorship(event: EventData): boolean {
+  return WORSHIP_TITLE.test(`${event.title} ${event.display_title ?? ""}`);
+}
+
+/**
+ * A family's own milestone ("Gary & Betty's 55th Anniversary Celebration" at the Elks Lodge) is a private party.
+ * A business's anniversary ("Bass Pro's 50th Anniversary") has no "Name & Name's" or "Name's 80th birthday".
+ */
+const PRIVATE_TITLE =
+  /^(?:[A-Z][a-z]+\s+(?:&|and)\s+[A-Z][a-z]+(?:['’]s)?\s+\d{1,3}(?:st|nd|rd|th)\s+(?:[Ww]edding\s+)?(?:[Aa]nniversary|[Bb]irthday)|[A-Z][a-z]+\s+(?:&|and)\s+[A-Z][a-z]+['’]s\s+(?:[Ww]edding|[Vv]ow [Rr]enewal|[Rr]eception)|[A-Z][a-z]+['’]s\s+\d{1,3}(?:st|nd|rd|th)\s+[Bb]irthday)\b/;
+
+/** Show words that make a titled anniversary a public event ("Rock and Roll 50th Anniversary Tour"). */
+const PUBLIC_WORDS = /\b(?:tour|concert|show|festival|sale|open house|expo)\b/i;
+
+export function isPrivateParty(event: EventData): boolean {
+  return [event.title, event.display_title ?? ""].some((title) => PRIVATE_TITLE.test(title.trim()) && !PUBLIC_WORDS.test(title));
+}
+
 function withoutDuplicateCheck(event: EventData): JunkReason | null {
   if (isStorePromo(event)) return "store-promo";
   if (isResortGuestEvent(event)) return "resort-guests";
   if (isOnlineOnly(event)) return "online-only";
+  if (isCivicMeeting(event)) return "civic";
+  if (isWeeklyWorship(event)) return "worship";
+  if (isPrivateParty(event)) return "private";
   return null;
 }
 
@@ -72,6 +104,17 @@ function citySlug(event: EventData): string {
 
 function keepRank(event: EventData): number {
   return (event.time_tbd || /^\d{4}-\d{2}-\d{2}$/.test(event.start) ? 0 : 2) + (venueText(event).trim() ? 1 : 0);
+}
+
+/** A later copy replaces the one already kept only when it is a better listing of the same event. */
+function betterDuplicate(candidate: EventData, current: EventData): boolean {
+  if (keepRank(candidate) !== keepRank(current)) return keepRank(candidate) > keepRank(current);
+  const length = (value: string | null | undefined) => value?.trim().length ?? 0;
+  if (length(candidate.description) !== length(current.description)) {
+    return length(candidate.description) > length(current.description);
+  }
+  if (length(candidate.hook) !== length(current.hook)) return length(candidate.hook) > length(current.hook);
+  return false;
 }
 
 /** Reason each hidden event is hidden, keyed by event id. */
@@ -88,7 +131,7 @@ export function junkReasons(events: EventData[]): Map<string, JunkReason> {
     const current = best.get(key);
     if (!current) {
       best.set(key, event);
-    } else if (keepRank(event) > keepRank(current)) {
+    } else if (betterDuplicate(event, current)) {
       reasons.set(current.id, "duplicate");
       best.set(key, event);
     } else {

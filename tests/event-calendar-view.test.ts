@@ -171,11 +171,12 @@ describe("grouped event lists", () => {
     const nutcracker = ev({ id: "nutcracker", title: "The Nutcracker", start: "2026-11-14T01:00:00Z" });
     const saturday = ev({ id: "market", title: "Saturday Market", start: "2026-11-14" });
     const saturdayNight = ev({ id: "late", title: "Late Show", start: "2026-11-15T02:00:00Z" });
-    expect(sortByStart([nutcracker, saturday]).map((event) => event.id)).toEqual(["market", "nutcracker"]);
+    // "2026-11-14" is Saturday, not 6 PM Friday. The Friday show stays on Friday and sorts first.
+    expect(sortByStart([nutcracker, saturday]).map((event) => event.id)).toEqual(["nutcracker", "market"]);
     const groups = groupEventsByDay([saturday, saturdayNight, nutcracker]);
     expect(groups.map((group) => [group.date, group.heading, group.events.map((event) => event.id)])).toEqual([
       ["2026-11-13", "Friday, November 13", ["nutcracker"]],
-      ["2026-11-14", "Saturday, November 14", ["market", "late"]],
+      ["2026-11-14", "Saturday, November 14", ["late", "market"]],
     ]);
     expect(eventListTime(nutcracker)).toBe("7:00 PM");
     expect(eventListTime(saturday)).toBe("All day");

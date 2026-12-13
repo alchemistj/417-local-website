@@ -5,6 +5,7 @@ import {
   addDaysToYmd,
   chicagoDateParts,
   chicagoYmd,
+  compareByStart,
   eventChicagoDate,
   eventOccursOn,
   eventHasClockTime,
@@ -297,7 +298,7 @@ function isWorthTheDrive(event: EventData, context: SignificantContext): boolean
  */
 function spreadWeekendPicks(list: EventData[], days: readonly string[], limit: number, significant: ReadonlySet<string>): EventData[] {
   const buckets = days.map((day) => list.filter((event) => eventChicagoDate(event) === day).sort((a, b) => (
-    driveRank(b, significant) - driveRank(a, significant) || Date.parse(a.start) - Date.parse(b.start) || a.title.localeCompare(b.title)
+    driveRank(b, significant) - driveRank(a, significant) || compareByStart(a, b)
   )));
   const picked: EventData[] = [];
   const used = new Set<string>();
@@ -329,7 +330,7 @@ function spreadWeekendPicks(list: EventData[], days: readonly string[], limit: n
 export function worthTheDrive(events: EventData[], recurring: RecurringItem[], city: string, now: Date, limit = 6): EventData[] {
   const days = weekendDateStrings(now);
   const [start, , end] = days;
-  const away = new Set(WEEKEND_CITY_SLUGS.filter((slug) => slug !== city));
+  const away = new Set<string>(WEEKEND_CITY_SLUGS.filter((slug) => slug !== city));
   const context: SignificantContext = { peers: events, recurring, now };
   const pool = events.filter((event) => {
     if (!away.has(eventCitySlug(event)) || !isUpcoming(event, now) || startAlreadyPassed(event, now)) return false;
@@ -354,7 +355,7 @@ export function topWeekendEvents(events: EventData[], city: string, now: Date, l
       const date = eventChicagoDate(event);
       return date >= start && date <= end;
     })
-    .sort((a, b) => eventChicagoDate(a).localeCompare(eventChicagoDate(b)) || Date.parse(a.start) - Date.parse(b.start) || a.title.localeCompare(b.title))
+    .sort(compareByStart)
     .slice(0, limit);
 }
 

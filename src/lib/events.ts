@@ -44,8 +44,25 @@ export function startAlreadyPassed(event: EventData, now: Date): boolean {
   return time < now.getTime();
 }
 
+/**
+ * Soonest Chicago day first. A date-only start is that written day, not UTC midnight
+ * (6 PM Central the night before). On one day, rows with a clock time come first.
+ */
+export function compareByStart(a: EventData, b: EventData): number {
+  const day = eventChicagoDate(a).localeCompare(eventChicagoDate(b));
+  if (day !== 0) return day;
+  const untimed = (event: EventData) => (isDateOnly(event.start) || event.time_tbd === true ? 1 : 0);
+  const order = untimed(a) - untimed(b);
+  if (order !== 0) return order;
+  if (untimed(a) === 0) {
+    const delta = Date.parse(a.start) - Date.parse(b.start);
+    if (delta !== 0 && !Number.isNaN(delta)) return delta;
+  }
+  return a.title.localeCompare(b.title);
+}
+
 export function sortByStart(events: EventData[]): EventData[] {
-  return [...events].sort((a, b) => Date.parse(a.start) - Date.parse(b.start) || a.title.localeCompare(b.title));
+  return [...events].sort(compareByStart);
 }
 
 export function isBusinessEvent(event: EventData): boolean {
@@ -205,10 +222,36 @@ export function multiDayBounds(event: EventData): { first: string; last: string 
 }
 
 /** True when `date` is the start day, or a day inside a multi-day run. */
+const WEEKDAY_NAMES = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"] as const;
+
+/**
+ * The one weekday a long listing's title names ("Finally Friday Karaoke", "Fishing Fridays"), as 0-6.
+ * Null when the title names none, or more than one.
+ */
+/** A long listing named for one weekday ("Finally Friday Karaoke") happens on that weekday each week. */
+export function isWeekdayListing(event: EventData): boolean {
+  return isLongSpanListing(event) && titleWeekday(event.title) !== null;
+}
+
+function titleWeekday(title: string): number | null {
+  const names = new Set<string>();
+  for (const match of title.toLowerCase().matchAll(/\b(sunday|monday|tuesday|wednesday|thursday|friday|saturday)s?\b/g)) {
+    if (match[1]) names.add(match[1]);
+  }
+  if (names.size !== 1) return null;
+  const [name] = [...names];
+  return WEEKDAY_NAMES.indexOf(name as (typeof WEEKDAY_NAMES)[number]);
+}
+
 export function eventOccursOn(event: EventData, date: string): boolean {
   const bounds = multiDayBounds(event);
   if (!bounds) return eventChicagoDate(event) === date;
-  return date >= bounds.first && date <= bounds.last;
+  if (date < bounds.first || date > bounds.last) return false;
+  // "Finally Friday Karaoke", listed Dec 4-18, is on Fridays, not every day of the listing.
+  const weekday = isLongSpanListing(event) ? titleWeekday(event.title) : null;
+  if (weekday === null) return true;
+  const day = calendarDayNumber(date);
+  return day === null ? true : new Date(day * 86_400_000).getUTCDay() === weekday;
 }
 
 function monthDayLabel(ymdDate: string): { month: string; day: string } {
@@ -237,6 +280,33 @@ function calendarDayNumber(ymdDate: string): number | null {
   return Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])) / 86_400_000;
 }
 
+/**
+ * One listing that covers more than three days (Chiefs Watch Party, Dec 13–27; Finally Friday Karaoke).
+ * It is not a nightly show time. Weekend lists show it once. Day pages keep it in the bottom group.
+ */
+export function isLongSpanListing(event: EventData): boolean {
+  const bounds = multiDayBounds(event);
+  if (!bounds) return false;
+  const start = calendarDayNumber(bounds.first);
+  const end = calendarDayNumber(bounds.last);
+  if (start === null || end === null) return false;
+  return end - start > 3;
+}
+
+/** Keep a long span on its first visible day only, so it does not repeat in every day group. */
+export function showLongSpanOnce<T extends { date: string; events: EventData[] }>(days: T[]): T[] {
+  const seen = new Set<string>();
+  return days.map((day) => ({
+    ...day,
+    events: day.events.filter((event) => {
+      if (!isLongSpanListing(event)) return true;
+      if (seen.has(event.id)) return false;
+      seen.add(event.id);
+      return true;
+    }),
+  }));
+}
+
 /** Chicago calendar days from the event date to `now`. Negative when the event is still ahead. */
 export function calendarDaysAfter(event: EventData, now: Date): number {
   const eventDay = calendarDayNumber(eventChicagoDate(event));
@@ -259,8 +329,17 @@ export function isIndexableEvent(event: EventData, now: Date): boolean {
 }
 
 /** The first category is the one used in breadcrumbs and the "more in this category" block. */
+const BUSINESS_WORDS = /network|business|chamber of commerce|mixer|entrepreneur|professional|referral|mastermind/i;
+
+/**
+ * The first category, unless the robot put a business one first on an event that isn't one
+ * ("LHS Winter Choir Concert" tagged networking, live-music). Then the first consumer category.
+ */
 export function primaryCategory(event: EventData): string | null {
-  return event.categories[0] ?? null;
+  const first = event.categories[0] ?? null;
+  if (!first || !(BUSINESS_EVENT_CATEGORIES as readonly string[]).includes(first)) return first;
+  if (BUSINESS_WORDS.test(`${event.title} ${event.description ?? ""}`)) return first;
+  return event.categories.find((c) => !(BUSINESS_EVENT_CATEGORIES as readonly string[]).includes(c)) ?? first;
 }
 
 export function formatDayHeading(ymdDate: string): string {
