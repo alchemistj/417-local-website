@@ -3,9 +3,9 @@
   "slug": "paint-pour",
   "title": "Paint & Pour",
   "seo_title": "Paint & Pour Painting Workshop",
-  "description": "A one-hour painting class and workshop.",
+  "description": "A painting workshop in a paint studio setting. The session runs one hour.",
   "display_title": "Paint & Pour",
-  "hook": null,
+  "hook": "Take a painting workshop in a studio setting; the session runs one hour.",
   "suits": null,
   "start": "2027-01-01T16:00:00+00:00",
   "end": "2027-01-01T17:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/paint-pour"
   ],
-  "updated_at": "2026-12-12T10:47:19.626Z",
+  "updated_at": "2026-12-13T10:51:43.663Z",
   "public_slug": "paint-pour-2027-01-01",
   "city_slug": "branson",
   "path": "/events/branson/paint-pour-2027-01-01/",

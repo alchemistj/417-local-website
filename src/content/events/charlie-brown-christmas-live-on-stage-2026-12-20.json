@@ -3,19 +3,19 @@
   "slug": "a-charlie-brown-christmas-live-on-stage",
   "title": "A Charlie Brown Christmas Live on Stage",
   "seo_title": "A Charlie Brown Christmas Live on Stage",
-  "description": "Watch Charlie Brown, Snoopy, Lucy, Linus and the Peanuts gang put on their own Christmas play in this touring stage version of the classic animated special, set to the music of Vince Guaraldi. It suits all ages, and every patron needs a ticket regardless of age. A clear bag policy applies, so review it before arriving.",
+  "description": "Charlie Brown, Snoopy, Lucy, Linus and the Peanuts gang put on their own Christmas play on stage, set to Vince Guaraldi's music. It's adapted from Charles M. Schulz's Emmy and Peabody Award-winning animated special and suits the whole family, with every patron needing a ticket regardless of age. A clear bag policy applies.",
   "display_title": "A Charlie Brown Christmas Live on Stage",
-  "hook": "Watch the Peanuts gang stage their Christmas play to Vince Guaraldi's music. Every guest needs a ticket, no matter their age.",
+  "hook": "Watch the Peanuts gang stage their own Christmas play to Vince Guaraldi's music. All ages welcome, but every guest needs a ticket, and a clear bag",
   "suits": "whole_family",
   "start": "2026-12-21T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
   "venue": "Juanita K. Hammons Hall for the Performing Arts",
-  "address": null,
+  "address": "901 S. National Ave.",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Juanita K. Hammons Hall for the Performing Arts",
+    "name": "Juanita K. Hammons Hall for the Performing Arts, Missouri State University",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -31,7 +31,7 @@
     "https://www.hammonshall.com/viewshow.aspx?ID=3691",
     "https://allevents.in/springfield/a-charlie-brown-christmas/2300030969688057"
   ],
-  "updated_at": "2026-12-12T10:47:19.626Z",
+  "updated_at": "2026-12-13T10:51:43.663Z",
   "public_slug": "charlie-brown-christmas-live-on-stage-2026-12-20",
   "city_slug": "springfield",
   "path": "/events/springfield/charlie-brown-christmas-live-on-stage-2026-12-20/",

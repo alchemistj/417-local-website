@@ -1,0 +1,41 @@
+{
+  "id": "290b749b-687e-4eb8-9201-799e643dacc6",
+  "slug": "jeepin-through-the-lights",
+  "title": "Jeepin Through The Lights",
+  "seo_title": "Jeepin Through The Lights – Joplin Jeep Junkies",
+  "description": "A holiday lights outing organized by Joplin Jeep Junkies, where Jeeps head out together to see the lights. It is tagged as a family and community event.",
+  "display_title": "Jeepin Through The Lights",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-14T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Quick Trip east 32nd street joplin mo",
+  "address": "6601 E 32nd St, Joplin, MO 64804, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin Jeep Junkies",
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/jeepin-through-the-lights-eid3a0e7n1uh4",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9iNTU0YmUwZWUzYjU5ZDQyMzJlZjk4N2Y2MTQ4YTI1NmI1NTM2YjA1YjEwZGFlYjlhMGU3MTc5MTI1MjBmNzMxLXJpbWctdzEyMDAtaDkwOS1kYzM4NjgzOC1nbWlyP3Y9MTc5Mjc5NzUxOA.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/jeepin-through-the-lights-eid3a0e7n1uh4"
+  ],
+  "updated_at": "2026-12-13T10:51:43.663Z",
+  "public_slug": "jeepin-through-lights-2026-12-13",
+  "city_slug": "joplin",
+  "path": "/events/joplin/jeepin-through-lights-2026-12-13/",
+  "action_type": "details"
+}

@@ -2,11 +2,11 @@
   "id": "c6492430-09ad-4612-bca6-d51c719b1864",
   "slug": "jo-koy-koy-meets-world-tour",
   "title": "JO KOY – Koy Meets World Tour",
-  "seo_title": "Jo Koy – Koy Meets World Tour in Springfield, MO",
-  "description": "Catch stand-up comedian Jo Koy, known for energetic storytelling and humor about family, culture and everyday life. Tickets run $42.50–$128, with applicable fees added.",
+  "seo_title": "Jo Koy – Koy Meets World Tour at Hammons Hall",
+  "description": "Watch stand-up comedian Jo Koy, known for energetic storytelling and humor about family, culture and everyday life. Tickets run $42.50–$128, with applicable fees added.",
   "display_title": "Jo Koy – Koy Meets World Tour",
-  "hook": "Watch Jo Koy's stand-up built on family, culture and everyday-life stories. Tickets run $42.50–$128 plus fees.",
-  "suits": "adults",
+  "hook": "Laugh through Jo Koy's stand-up on family, culture and everyday life, from a Netflix and Comedy Central regular. Tickets run $42.50–$128 plus fees.",
+  "suits": null,
   "start": "2027-04-03T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -15,7 +15,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Missouri State University",
+    "name": "Juanita K. Hammons Hall for the Performing Arts, Missouri State University",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4088"
   ],
-  "updated_at": "2026-12-12T10:47:19.626Z",
+  "updated_at": "2026-12-13T10:51:43.663Z",
   "public_slug": "jo-koy-koy-meets-2027-04-02",
   "city_slug": "springfield",
   "path": "/events/springfield/jo-koy-koy-meets-2027-04-02/",

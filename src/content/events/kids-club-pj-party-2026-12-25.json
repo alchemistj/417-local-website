@@ -2,10 +2,10 @@
   "id": "e138ffba-3ecc-41e0-919a-4e716c370344",
   "slug": "kids-club-pj-party",
   "title": "Kids’ Club PJ Party",
-  "seo_title": "Kids’ Club PJ Party at Kids’ Nature Discovery Center",
-  "description": "A pajama party for kids at the Kids’ Nature Discovery Center, running for three hours in the evening on Christmas Day. It suits children and the families who bring them.",
-  "display_title": "Kids’ Club PJ Party",
-  "hook": "Kids can come in their pajamas for a three-hour evening party at a nature discovery center on Christmas Day.",
+  "seo_title": "Kids' Club PJ Party at Fun Mountain",
+  "description": "A holiday pajama party for the Kids' Club. It runs for three hours, and it's aimed at kids.",
+  "display_title": "Kids' Club PJ Party",
+  "hook": null,
   "suits": "young_kids",
   "start": "2026-12-25T23:00:00+00:00",
   "end": "2026-12-26T02:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/kids-club-pj-party"
   ],
-  "updated_at": "2026-12-12T10:47:19.626Z",
+  "updated_at": "2026-12-13T10:51:43.663Z",
   "public_slug": "kids-club-pj-party-2026-12-25",
   "city_slug": "branson",
   "path": "/events/branson/kids-club-pj-party-2026-12-25/",

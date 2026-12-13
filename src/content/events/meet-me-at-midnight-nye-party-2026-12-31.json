@@ -1,0 +1,41 @@
+{
+  "id": "f1973583-c31d-4544-8994-4819379ef2ce",
+  "slug": "meet-me-at-midnight-nye-party",
+  "title": "MEET ME AT MIDNIGHT!! NYE PARTY!!",
+  "seo_title": "Meet Me at Midnight NYE Party at Club 609",
+  "description": "A New Year's Eve party hosted by Club 609, counting down to midnight.",
+  "display_title": "Meet Me at Midnight NYE Party",
+  "hook": null,
+  "suits": null,
+  "start": "2027-01-01T04:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "609 S Main St, Joplin, MO",
+  "address": "609 S Main St, Joplin, MO 64801-2315, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Club 609",
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/meet-me-at-midnight-nye-party-eid3a0eg3bkn3",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8yZTIwY2Q3Yzk2MjMzNWE4NGNjOGEzMjkwMmY0YjM0YzkwZTcwYTg1YjQzNmU0NGNhMTdlYTU0M2QwOGNhNTIwLXJpbWctdzEyMDAtaDY3NS1kYzE4MTgxOC1nbWlyP3Y9MTc5NzAzMjExNw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/meet-me-at-midnight-nye-party-eid3a0eg3bkn3"
+  ],
+  "updated_at": "2026-12-13T10:51:43.663Z",
+  "public_slug": "meet-me-at-midnight-nye-party-2026-12-31",
+  "city_slug": "joplin",
+  "path": "/events/joplin/meet-me-at-midnight-nye-party-2026-12-31/",
+  "action_type": "details"
+}

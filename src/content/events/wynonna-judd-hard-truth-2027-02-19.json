@@ -1,12 +1,12 @@
 {
   "id": "ead6fab6-a4c0-4050-901d-a8b61a32c19b",
   "slug": "wynonna-judd-the-hard-truth-tour",
-  "title": "Wynonna Judd – The Hard Truth Tour",
-  "seo_title": "Wynonna Judd: The Hard Truth Tour in Springfield, MO",
-  "description": "Country star Wynonna Judd performs her powerful voice and personal songs from The Hard Truth. She first rose to fame with her mother, Naomi, as one half of The Judds, scoring eight consecutive No. 1 hits before going solo. Fans of classic country and The Judds will find plenty to love.",
-  "display_title": "Wynonna Judd – The Hard Truth Tour",
-  "hook": "Hear Wynonna Judd sing her solo work from The Hard Truth and The Judds hits, from a star with eight straight No. 1 hits.",
-  "suits": "adults",
+  "title": "WYNONNA JUDD – The Hard Truth Tour",
+  "seo_title": "Wynonna Judd: The Hard Truth Tour in Springfield",
+  "description": "Country star Wynonna Judd performs songs from her latest project, The Hard Truth, alongside music from her solo career and her years in The Judds. The Judds scored eight consecutive No. 1 hits, and her show leans on raw emotion and that unmistakable voice.",
+  "display_title": "Wynonna Judd: The Hard Truth Tour",
+  "hook": "Hear Wynonna Judd sing her most personal songs, plus Judds-era hits, live in a concert hall. Tickets only through HammonsHall.com or",
+  "suits": null,
   "start": "2027-02-20T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -15,7 +15,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Missouri State University",
+    "name": "Juanita K. Hammons Hall for the Performing Arts",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4096"
   ],
-  "updated_at": "2026-12-12T10:47:19.626Z",
+  "updated_at": "2026-12-13T10:51:43.663Z",
   "public_slug": "wynonna-judd-hard-truth-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/wynonna-judd-hard-truth-2027-02-19/",

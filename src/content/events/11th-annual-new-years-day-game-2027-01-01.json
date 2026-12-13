@@ -1,0 +1,39 @@
+{
+  "id": "888f9f47-79ac-4c71-a6b9-2aed055559cc",
+  "slug": "11th-annual-new-years-day-game",
+  "title": "11th Annual New Years Day game",
+  "seo_title": "11th Annual New Years Day Airsoft Game in Bolivar",
+  "description": "This is the 11th annual New Year's Day game hosted by The ROCK Airsoft, a community airsoft gathering to start the year.",
+  "display_title": "11th Annual New Years Day Game",
+  "hook": null,
+  "suits": null,
+  "start": "2027-01-01T15:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "annual": true,
+  "venue": "4151 S 95th Rd, Bolivar, MO, United States, Missouri 65613",
+  "address": "4151 S 95th Rd, Bolivar, MO 65613-8014, United States, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "The ROCK Airsoft",
+    "website": null
+  },
+  "categories": [
+    "community",
+    "family",
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/11th-annual-new-years-day-game-eid3a0eg6m7uv",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8xMGY5YjVkMDBmODRiMDNjOWY0MDc4ZTBkMGY5YzgxNGEzZDJlMTI0YTdjYmRhZDk3OGJiODgxNjNiZDEzNGFjLXJpbWctdzEyMDAtaDE4MDAtZGMxODE4MjgtZ21pcj92PTE3OTcxMjU5NDc.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/11th-annual-new-years-day-game-eid3a0eg6m7uv"
+  ],
+  "updated_at": "2026-12-13T10:51:43.663Z",
+  "public_slug": "11th-annual-new-years-day-game-2027-01-01",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/11th-annual-new-years-day-game-2027-01-01/",
+  "action_type": "details"
+}

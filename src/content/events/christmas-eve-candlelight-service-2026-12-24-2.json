@@ -1,0 +1,37 @@
+{
+  "id": "e31c1117-69aa-4c77-872d-985c42bf9499",
+  "slug": "christmas-eve-candlelight-service",
+  "title": "Christmas Eve Candlelight Service",
+  "seo_title": "Christmas Eve Candlelight Service in Joplin",
+  "description": "A Christmas Eve candlelight worship service hosted by Christ the King Presbyterian Church.",
+  "display_title": "Christmas Eve Candlelight Service",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-24T23:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "5803 E 20th St, Joplin, MO 64801-8768, United States",
+  "address": "5803 E 20th St, Joplin, MO 64801-8768, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Christ the King Presbyterian Church",
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/christmas-eve-candlelight-service-eid3a0effidct",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82NTczNWQyYzcwNDhmYTU5MTZlNTM3YTI3NmRkYjQ1YTA4NjYyYTMwYjc2YjdiODkwNDg1NDczMDAxZDY3MzRmLXJpbWctdzEyMDAtaDY3NS1kYzA4MDgwOC1nbWlyP3Y9MTc5Njc1NDczMw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/christmas-eve-candlelight-service-eid3a0effidct"
+  ],
+  "updated_at": "2026-12-13T10:51:43.663Z",
+  "public_slug": "christmas-eve-candlelight-service-2026-12-24-2",
+  "city_slug": "joplin",
+  "path": "/events/joplin/christmas-eve-candlelight-service-2026-12-24-2/",
+  "action_type": "details"
+}

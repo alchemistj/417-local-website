@@ -2,11 +2,11 @@
   "id": "10cecd22-bc12-4099-8c63-3c365c1ca6c5",
   "slug": "its-a-wonderful-life-2026",
   "title": "It's A Wonderful Life 2026",
-  "seo_title": "It's A Wonderful Life Free Screening 2026",
-  "description": "Watch the holiday classic It's A Wonderful Life on the big screen, with free hot chocolate while supplies last and free photo ops with Mr. & Mrs. Claus. The showing is free with general admission seating, and reservations are required by phone at 417-863-9491 or in person at the Gillioz box office; reserved tickets must be redeemed at least 15 minutes before showtime.",
+  "seo_title": "It's A Wonderful Life Free Screening at Gillioz Theatre",
+  "description": "Watch the holiday classic It's A Wonderful Life on the big screen, with free hot chocolate while supplies last and free photo ops with Mr. and Mrs. Claus. It's free, with general admission seating, and doors open an hour before the movie starts. Reservations are required by phone at 417-863-9491 or in person at the Gillioz box office, and reserved tickets must be redeemed at least 15 minutes before showtime; tickets will also be available at the door.",
   "display_title": "It's A Wonderful Life Free Screening",
-  "hook": "Watch the holiday classic on the big screen, with free hot chocolate and photos with Mr. & Mrs. Claus. Free, but reserve by phone at 417-863-9491.",
-  "suits": null,
+  "hook": "Watch the holiday classic on the big screen, with free hot chocolate and photos with Mr. and Mrs. Claus. Free; reserve by phone at 417-863-9491.",
+  "suits": "whole_family",
   "start": "2026-12-13T20:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -21,6 +21,7 @@
   "categories": [
     "film",
     "arts-and-theater",
+    "family",
     "holiday"
   ],
   "price": "Free",
@@ -31,7 +32,7 @@
     "https://gillioztheatre.com/event/its-a-wonderful-life-2026",
     "https://allevents.in/springfield/free-screening-its-a-wonderful-life-2026/200031059612908"
   ],
-  "updated_at": "2026-12-12T10:47:19.626Z",
+  "updated_at": "2026-12-13T10:51:43.663Z",
   "public_slug": "it-s-wonderful-life-2026-12-13",
   "city_slug": "springfield",
   "path": "/events/springfield/it-s-wonderful-life-2026-12-13/",

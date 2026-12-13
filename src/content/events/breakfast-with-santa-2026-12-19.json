@@ -1,0 +1,36 @@
+{
+  "id": "2710dcdf-34ff-4ba7-ac93-257c88bc4476",
+  "slug": "breakfast-with-santa",
+  "title": "Breakfast with Santa",
+  "seo_title": "Breakfast with Santa at Worman House",
+  "description": "Have breakfast with Santa at the Worman House. The event runs for several hours in the morning.",
+  "display_title": "Breakfast with Santa",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-19T13:00:00+00:00",
+  "end": "2026-12-19T17:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Worman House",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "networking"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/breakfast-with-santa",
+  "image_url": null,
+  "source_urls": [
+    "https://bigcedar.com/activity/breakfast-with-santa"
+  ],
+  "updated_at": "2026-12-13T10:51:43.663Z",
+  "public_slug": "breakfast-with-santa-2026-12-19",
+  "city_slug": "branson",
+  "path": "/events/branson/breakfast-with-santa-2026-12-19/",
+  "action_type": "details"
+}
