@@ -14,6 +14,10 @@ describe("Dec 12 re-walk fixes", () => {
     expect(isPrivateParty(ev({ id: "b", title: "Linda's 80th Birthday Party", start: "2026-12-19T23:30:00+00:00" }))).toBe(true);
     expect(isPrivateParty(ev({ id: "c", title: "Bass Pro Shops 50th Anniversary Celebration", start: "2026-12-19T23:30:00+00:00" }))).toBe(false);
     expect(isPrivateParty(ev({ id: "d", title: "Anniversary Sale at Barnes & Noble", start: "2026-12-19T23:30:00+00:00" }))).toBe(false);
+    // The export's own title has no apostrophe; the robot's display title does.
+    expect(isPrivateParty(ev({ id: "e", title: "Gary & Betty 55th Anniversary Celebration", start: "2026-12-19T23:30:00+00:00" }))).toBe(true);
+    expect(isPrivateParty(ev({ id: "f", title: "Rock and Roll 50th Anniversary Tour", start: "2026-12-19T23:30:00+00:00" }))).toBe(false);
+    expect(isPrivateParty(ev({ id: "g", title: "Hope & Faith Christmas Wedding Expo", start: "2026-12-19T23:30:00+00:00" }))).toBe(false);
   });
 
   it("puts a weekday-named long listing on that weekday only", () => {

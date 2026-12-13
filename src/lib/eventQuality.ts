@@ -79,10 +79,13 @@ export function isWeeklyWorship(event: EventData): boolean {
  * A business's anniversary ("Bass Pro's 50th Anniversary") has no "Name & Name's" or "Name's 80th birthday".
  */
 const PRIVATE_TITLE =
-  /^(?:[A-Z][a-z]+\s+(?:&|and)\s+[A-Z][a-z]+['’]s?\b.*\b(?:[Aa]nniversary|[Ww]edding|[Bb]irthday|[Vv]ow [Rr]enewal|[Rr]eception)|[A-Z][a-z]+['’]s\s+\d{1,3}(?:st|nd|rd|th)\s+[Bb]irthday)\b/;
+  /^(?:[A-Z][a-z]+\s+(?:&|and)\s+[A-Z][a-z]+(?:['’]s)?\s+\d{1,3}(?:st|nd|rd|th)\s+(?:[Ww]edding\s+)?(?:[Aa]nniversary|[Bb]irthday)|[A-Z][a-z]+\s+(?:&|and)\s+[A-Z][a-z]+['’]s\s+(?:[Ww]edding|[Vv]ow [Rr]enewal|[Rr]eception)|[A-Z][a-z]+['’]s\s+\d{1,3}(?:st|nd|rd|th)\s+[Bb]irthday)\b/;
+
+/** Show words that make a titled anniversary a public event ("Rock and Roll 50th Anniversary Tour"). */
+const PUBLIC_WORDS = /\b(?:tour|concert|show|festival|sale|open house|expo)\b/i;
 
 export function isPrivateParty(event: EventData): boolean {
-  return PRIVATE_TITLE.test(event.title.trim());
+  return [event.title, event.display_title ?? ""].some((title) => PRIVATE_TITLE.test(title.trim()) && !PUBLIC_WORDS.test(title));
 }
 
 function withoutDuplicateCheck(event: EventData): JunkReason | null {
