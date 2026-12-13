@@ -73,6 +73,18 @@ describe("useful event list cards", () => {
     expect(listScanPrice(ev({ id: "photos-price", title: "Race", price: "free race photos" }))).toBe("");
   });
 
+  it("does not take a voucher, a deposit, an extra or a cut-off hook as the price", () => {
+    // Ewert Park ribbon cutting, Dec 12 export: the hook was cut right after "$9.97" (million).
+    expect(listScanPrice(ev({ id: "ewert", title: "Ewert Park Ribbon Cutting", price: null, hook: "See the reopened Ewert Park, with a new splash park and Ice Ribbon skating, after a $9.97" }))).toBe("");
+    // Christmas High Tea: a toy earns a $10 voucher. That is not the price.
+    expect(listScanPrice(ev({ id: "tea", title: "Christmas High Tea", price: null, description: "Enjoy a holiday high tea. Seating is pre-assigned; bringing a new toy for Santa's Toy Drive earns a $10 voucher to The Mill." }))).toBe("");
+    expect(listScanPrice(ev({ id: "kits", title: "DIY Pressed Flower Ornaments", price: null, hook: "Press flowers into two handmade ornaments. Extra ornament kits are $10 each on-site." }))).toBe("");
+    expect(listScanPrice(ev({ id: "rod", title: "Fishing Fridays", price: null, hook: "Rent a rod for $10 and get 25% off fishing vessels." }))).toBe("");
+    expect(listScanPrice(ev({ id: "sip", title: "Paint and Sip", price: null, hook: "Paint watercolor cards. $45 covers supplies and one beverage, with a $15 deposit to hold your spot." }))).toBe("$45");
+    expect(listScanPrice(ev({ id: "lunch", title: "Holiday Lunch", price: null, hook: "Eat a holiday lunch. Suggested donation is $4 for ages 60+, $8 for under 60." }))).toBe("$4-$8");
+    expect(listScanPrice(ev({ id: "skate-night", title: "Skate Night", price: null, hook: "Skate and play laser tag. $15 covers skating, skate rental, and laser tag." }))).toBe("$15");
+  });
+
   it("leads a cross-city scan line with the city and the drive", () => {
     const show = ev({ id: "away", title: "Symphony", price: "$35", city_slug: "springfield", city: "Springfield" });
     expect(listScanCityLead("branson", show)).toBe("In Springfield · about 50 min");

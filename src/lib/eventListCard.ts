@@ -66,12 +66,41 @@ function textSaysFree(text: string): boolean {
   return false;
 }
 
+/** A sentence has to say the amount is what it costs to go ("Tickets are $15", "$5 cover", "$10 per session"). */
+const PRICE_WORDS =
+  /\b(?:tickets?|admission|costs?|cover|covers|entry|fees?|prices?|priced|per|each|registration|register|donation|door)\b|\$\s*\d[\d,.]*\s*(?:\/\s*[a-z]|a\s+(?:person|head|seat|car|family|child|adult|kid)\b)/i;
+
+/** Money in a clause about something else is not the price: a voucher, a deposit, parking, a $9.97 million renovation. */
+const NOT_THE_PRICE =
+  /\b(?:voucher|deposit|extra|additional|add-?ons?|parking|rent|rental|million|billion|raised?|raising|prizes?|worth|off|discount|value|gift cards?|credit|upgrades?|renovation|grant|budget|goal)\b/i;
+
+/** Whole sentences only. A hook cut mid-phrase ("after a $9.97") loses its unfinished tail. */
+function wholeSentences(text: string): string {
+  if (!text || /[.!?)"”’]$/.test(text)) return text;
+  let end = -1;
+  for (const match of text.matchAll(/[.!?](?=\s)/g)) end = match.index ?? end;
+  return end >= 0 ? text.slice(0, end + 1) : "";
+}
+
+/** Dollar amounts the prose gives as the cost of going. */
+function proseAmounts(text: string): number[] {
+  const amounts: number[] = [];
+  for (const sentence of text.split(/(?<=[.!?])\s+/)) {
+    if (!PRICE_WORDS.test(sentence)) continue;
+    for (const clause of sentence.split(/[,;]\s+/)) {
+      if (NOT_THE_PRICE.test(clause)) continue;
+      amounts.push(...moneyAmounts(clause));
+    }
+  }
+  return amounts;
+}
+
 /** Dollar range, "Free", or null when this blob does not state a price. */
 function priceFromProse(text: string): string | null {
-  const flat = text.replace(/\s+/g, " ").trim();
+  const flat = wholeSentences(text.replace(/\s+/g, " ").trim());
   if (!flat) return null;
   if (sentenceStartsClearlyFree(flat)) return "Free";
-  const amounts = moneyAmounts(flat);
+  const amounts = proseAmounts(flat);
   if (amounts.length > 0) return formatRange(amounts);
   if (FREE_PHRASE.test(flat)) return "Free";
   return null;
