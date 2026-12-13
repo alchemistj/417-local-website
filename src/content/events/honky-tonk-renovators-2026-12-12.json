@@ -3,10 +3,10 @@
   "slug": "honky-tonk-renovators",
   "title": "Honky Tonk Renovators",
   "seo_title": "Honky Tonk Renovators Live Music, All Ages",
-  "description": "Honky Tonk Renovators is a live music event where you can come out and listen to the band perform. It is for all ages, so the whole family can attend.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "description": "A live music show featuring Honky Tonk Renovators. It's an all-ages event, so the whole family can go together.",
+  "display_title": "Honky Tonk Renovators",
+  "hook": "Catch a live music show from Honky Tonk Renovators, and it's all ages, so the whole family can come along.",
+  "suits": "whole_family",
   "start": "2026-12-13T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -19,7 +19,8 @@
     "website": null
   },
   "categories": [
-    "live-music"
+    "live-music",
+    "family"
   ],
   "price": null,
   "is_free": null,
@@ -28,7 +29,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9783"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "honky-tonk-renovators-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/honky-tonk-renovators-2026-12-12/",

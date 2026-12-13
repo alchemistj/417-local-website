@@ -1,0 +1,36 @@
+{
+  "id": "a5e10992-b534-4ed1-b777-fe99edc0ccd1",
+  "slug": "christmas-harp",
+  "title": "Christmas Harp",
+  "seo_title": "Christmas Harp at Movino Winery in Bolivar",
+  "description": "Hear Christmas harp music at a holiday event hosted by Movino Winery. It runs about two hours.",
+  "display_title": "Christmas Harp",
+  "hook": "Hear Christmas harp music at a winery; the event runs about two hours.",
+  "suits": "adults",
+  "start": "2026-12-12T21:00:00+00:00",
+  "end": "2026-12-12T23:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "4681 S. 140th Road, Bolivar, MO",
+  "address": "4681 S 140th Rd, Bolivar, MO 65613-8479, United States, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "Movino Winery",
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/christmas-harp-eid3a0eg2iulj",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy9jMDYyMDg5Nzk3MDc1ZDk0OGI4MDcxMTQ1NDA5MjVhYmIxZTQ5MTQyY2ZlZjA1ZTkzOTg0OTQ3ZTZkYWYxYTM2LXJpbWctdzEyMDAtaDkwMC1kY2E4YjhjOC1nbWlyP3Y9MTc5NzAxNzA1Nw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/christmas-harp-eid3a0eg2iulj"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "christmas-harp-2026-12-12",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/christmas-harp-2026-12-12/",
+  "action_type": "details"
+}

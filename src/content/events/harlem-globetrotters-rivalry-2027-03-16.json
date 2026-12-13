@@ -2,16 +2,16 @@
   "id": "f06b8f5c-d83f-44b5-ae71-ac4154d68702",
   "slug": "the-harlem-globetrotters",
   "title": "The Harlem Globetrotters",
-  "seo_title": "Harlem Globetrotters Rivalry Tour",
-  "description": "The Harlem Globetrotters bring their Rivalry Tour, part of their all-new 2027 world tour, to the court against the Washington Generals and a new lineup of rivals. Fans can help decide plays, get pulled onto the court, join the squad, and take over the jumbotron, and a free pre-game tip-off party starts when doors open at 6:00 PM. It is for all ages, including longtime fans and first-time families, and parking is $20 or $50 for premium, available in advance or by credit card at the lot entrance.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "seo_title": "Harlem Globetrotters Rivalry Tour in Springfield",
+  "description": "Watch the Harlem Globetrotters take on the Washington Generals in the Rivalry Tour, with fans pulled onto the court and a say in the action. It suits families and first-time fans of all ages, and a free pre-game tip-off party starts when doors open. Parking is $20, or $50 for premium, and can be bought in advance or by credit card at the lot entrance.",
+  "display_title": "The Harlem Globetrotters: Rivalry Tour",
+  "hook": "Watch the Globetrotters take on the Generals, with fans pulled onto the court. A free pre-game tip-off party starts at doors; all ages welcome.",
+  "suits": "whole_family",
   "start": "2027-03-17T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": "901 S. National Ave.",
+  "address": null,
   "city": "Springfield",
   "state": "MO",
   "organizer": {
@@ -23,16 +23,16 @@
     "sports",
     "family"
   ],
-  "price": "Parking $20; Premium Parking $50. Ticket price not stated on page.",
-  "is_free": true,
+  "price": "Parking $20; Premium Parking $50",
+  "is_free": false,
   "registration_url": "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4092",
   "image_url": null,
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4092"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "harlem-globetrotters-rivalry-2027-03-16",
   "city_slug": "springfield",
   "path": "/events/springfield/harlem-globetrotters-rivalry-2027-03-16/",
-  "action_type": "show_up"
+  "action_type": "details"
 }

@@ -3,9 +3,9 @@
   "slug": "candy-cane-course-springfield",
   "title": "Candy Cane Course- Springfield",
   "seo_title": "Candy Cane Course 5k/10k and Kids Dash in Springfield",
-  "description": "Run or walk the Candy Cane Course 5k or 10k, or send the little ones to the Kids Dash, with chip timing, live results and awards at the registration tent. It suits all paces and fitness levels, and the kids dash is for ages 10 and under. Youth 12 and under pay $22 for the 5k/10k, the adult price isn't listed, and packet pickup is 7:30-8:45am; finishers get a designer shirt, custom medal, free photos and treats.",
-  "display_title": "Candy Cane Course",
-  "hook": "Run or walk a chip-timed 5k or 10k, with a kids dash for ages 10 and under. Youth 12 and under pay $22 for the 5k/10k.",
+  "description": "Run or walk the Candy Cane Course 5k or 10k, with chip timing, live results, and a kids dash before the main start. Every finisher gets a designer shirt and custom medal, free photos, and treats at the finish line. It suits all paces and fitness levels, and youth 12 and under pay $22 for the 5k/10k; packet pickup runs 7:30-8:45am.",
+  "display_title": "Candy Cane Course 5k/10k",
+  "hook": "Run or walk a chip-timed holiday 5k or 10k, with a kids dash for ages 10 and under. Youth 12 and under pay $22; all paces welcome.",
   "suits": "whole_family",
   "start": "2026-12-12T15:00:00+00:00",
   "end": "2026-12-12T18:00:00+00:00",
@@ -29,9 +29,9 @@
   "source_urls": [
     "https://allevents.in/springfield/candy-cane-course-springfield/200030756060400"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "candy-cane-course-springfield-2026-12-12",
   "city_slug": "springfield",
   "path": "/events/springfield/candy-cane-course-springfield-2026-12-12/",
-  "action_type": "rsvp"
+  "action_type": "show_up"
 }

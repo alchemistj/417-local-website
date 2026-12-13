@@ -2,11 +2,11 @@
   "id": "b0c9fdee-7b76-4aff-a100-1c98152bd974",
   "slug": "springfield-symphony-an-american-hymn",
   "title": "SPRINGFIELD SYMPHONY: An American Hymn",
-  "seo_title": "An American Hymn: Springfield Symphony Orchestra",
-  "description": "An American Hymn is a symphony concert of sacred and reflective music by great American composers. The program includes Leonard Bernstein's Chichester Psalms, performed with the Combined University Choirs, Aaron Copland's Appalachian Spring built around the Shaker hymn Simple Gifts, and Jessie Montgomery's Starburst, a sparkling fanfare that closes the evening. Tickets should be bought only from HammonsHall.com or MissouriStateTix.com, as other sites may charge inflated prices.",
-  "display_title": null,
-  "hook": null,
-  "suits": null,
+  "seo_title": "Springfield Symphony: An American Hymn",
+  "description": "The Springfield Symphony plays sacred and reflective works by American composers, including Bernstein's Chichester Psalms with the Combined University Choirs, Copland's Appalachian Spring built on the Shaker hymn Simple Gifts, and Jessie Montgomery's Starburst. It suits listeners who enjoy classical concerts and choral music.",
+  "display_title": "Springfield Symphony: An American Hymn",
+  "hook": "Hear Bernstein's Chichester Psalms with university choirs, plus Copland's Appalachian Spring and its Simple Gifts theme, in an evening of sacred",
+  "suits": "adults",
   "start": "2027-02-14T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -15,7 +15,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Springfield Symphony Orchestra",
+    "name": "Juanita K. Hammons Hall for the Performing Arts",
     "website": null
   },
   "categories": [
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4077"
   ],
-  "updated_at": "2026-12-11T23:22:48.354Z",
+  "updated_at": "2026-12-12T10:47:19.626Z",
   "public_slug": "springfield-symphony-american-hymn-2027-02-13",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-american-hymn-2027-02-13/",

@@ -1,0 +1,37 @@
+{
+  "id": "7fec8873-217d-4664-88d2-370ff0a4daae",
+  "slug": "holiday-open-house",
+  "title": "Holiday Open House",
+  "seo_title": "Holiday Open House at Joplin Humane Society",
+  "description": "A holiday open house hosted by the Joplin Humane Society Animal Adoption & Resource Center. It runs for two hours on a Saturday afternoon.",
+  "display_title": "Holiday Open House at the Joplin Humane Society",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-12T20:00:00+00:00",
+  "end": "2026-12-12T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "140 East Emperor Lane, Joplin, MO, United States, Missouri 64801",
+  "address": "140 E Emperor Rd, Joplin, MO 64801-7402, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin Humane Society Animal Adoption & Resource Center",
+    "website": null
+  },
+  "categories": [
+    "community",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/holiday-open-house-eid3a0edpdnmx",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy82ZTIzODFjNDdlOGVjYTc1MzY0M2E0ZmU2OTk2NWYwMzYwMGU0ZGE5MDZiNDMyOWViODIzOTg1M2M5NTA3ZTlkLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZThkOC1nbWlyP3Y9MTc5NTk3NjU4OA.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/holiday-open-house-eid3a0edpdnmx"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "holiday-open-house-2026-12-12",
+  "city_slug": "joplin",
+  "path": "/events/joplin/holiday-open-house-2026-12-12/",
+  "action_type": "details"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "86708ef2-d52a-4f40-b7ee-6443a5a42a56",
+  "slug": "paint-pour",
+  "title": "Paint & Pour",
+  "seo_title": "Paint & Pour Painting Workshop",
+  "description": "A one-hour painting class and workshop.",
+  "display_title": "Paint & Pour",
+  "hook": null,
+  "suits": null,
+  "start": "2027-01-01T16:00:00+00:00",
+  "end": "2027-01-01T17:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Paint Studio – Recreation Building",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/paint-pour",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2023/01/Paint-and-Pour.jpg",
+  "source_urls": [
+    "https://bigcedar.com/activity/paint-pour"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "paint-pour-2027-01-01",
+  "city_slug": "branson",
+  "path": "/events/branson/paint-pour-2027-01-01/",
+  "action_type": "details"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "58c077be-8071-4889-a62e-6f3fd3739344",
+  "slug": "springfield-symphony-simply-swingin-great-american-crooners",
+  "title": "SPRINGFIELD SYMPHONY: Simply Swingin' – Great American Crooners",
+  "seo_title": "Simply Swingin' Great American Crooners | Springfield Sympho",
+  "description": "Singer Steve Lippia performs American standards made famous by crooners like Frank Sinatra, Bobby Darin and Tony Bennett, with the Springfield Symphony Orchestra. It suits grown-up music lovers who enjoy classic songbook favorites.",
+  "display_title": "Simply Swingin' – Great American Crooners",
+  "hook": "Hear Steve Lippia sing Sinatra, Bobby Darin and Tony Bennett standards with the Springfield Symphony, a good pick for a date night out.",
+  "suits": "adults",
+  "start": "2027-04-11T00:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Juanita K. Hammons Hall for the Performing Arts",
+  "address": "901 S. National Ave.",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Springfield Symphony Orchestra",
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.hammonshall.com/viewshow.aspx?ID=4079",
+  "image_url": null,
+  "source_urls": [
+    "https://www.hammonshall.com/viewshow.aspx?ID=4079"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "springfield-symphony-simply-swingin-great-american-crooners-2027-04-10",
+  "city_slug": "springfield",
+  "path": "/events/springfield/springfield-symphony-simply-swingin-great-american-crooners-2027-04-10/",
+  "action_type": "tickets"
+}
