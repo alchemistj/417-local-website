@@ -92,4 +92,23 @@ describe("one row per real event", () => {
     ] as EventData[];
     expect(dedupeListings(twoComics, "2026-12-19")).toHaveLength(2);
   });
+
+  it("merges two listings at the same street number and minute when one title is inside the other", () => {
+    const familyNight = [
+      { ...ev("cafe", "Family Night Out", "Carmen's Market Cafe", "2026-12-17T23:00:00+00:00"), city: "Lebanon", address: "229 W. Commercial Street, Lebanon, MO, 65536" },
+      { ...ev("addr", "Family Night Out - Christmas Cookies & Cocoa", "229 Commercial Street, Lebanon, MO 65536", "2026-12-17T23:00:00+00:00"), city: "Lebanon" },
+    ] as EventData[];
+    expect(dedupeListings(familyNight)).toHaveLength(1);
+    const paint = [
+      { ...ev("judes", "Paint and Sip", "Café Judes", "2026-12-15T20:00:00+00:00"), city: "Lebanon", address: "116 W. Commercial Street, Lebanon, MO, 65536" },
+      { ...ev("addr", "Sip and Paint- Christmas Cards", "116 W. Commercial Street, 65536", "2026-12-15T20:00:00+00:00"), city: "Lebanon" },
+    ] as EventData[];
+    expect(dedupeListings(paint)).toHaveLength(1);
+    // Different programs in two rooms of one building at the same minute stay two rows.
+    const twoRooms = [
+      { ...ev("a", "Storytime", "Kids Corner", "2026-12-17T16:00:00+00:00"), address: "4653 S Campbell Ave" },
+      { ...ev("b", "Lego Club", "Teen Space", "2026-12-17T16:00:00+00:00"), address: "4653 S Campbell Ave" },
+    ] as EventData[];
+    expect(dedupeListings(twoRooms)).toHaveLength(2);
+  });
 });

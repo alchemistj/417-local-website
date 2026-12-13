@@ -38,9 +38,9 @@ function venueKey(event: EventData): string {
   return cleanedVenueName(placeName(event.venue)).toLowerCase();
 }
 
-/** Title words that are not distinctive enough to call two listings the same show. */
+/** Title words that are not distinctive enough to call two listings the same show. "Candlelight" is a series name: each program is its own show. */
 const TITLE_STOP = new Set(
-  "christmas holiday holidays show concert live event night springfield branson joplin lebanon bolivar".split(" "),
+  "christmas holiday holidays show concert live event night springfield branson joplin lebanon bolivar candlelight".split(" "),
 );
 
 /** Venue words that show up in many different rooms. "hammons" and "cooper" are not in this set. */
@@ -79,6 +79,15 @@ function venueNameWords(event: EventData): Set<string> {
   if (!raw || /^\d/.test(raw)) return new Set();
   const name = cleanedVenueName((raw.split(",")[0] ?? raw));
   return distinctiveWords(name, VENUE_STOP);
+}
+
+/** "229" from "229 W. Commercial Street": the street number on the venue or the address, or blank. */
+function streetNumber(event: EventData): string {
+  for (const value of [placeName(event.venue), placeName(event.address)]) {
+    const match = /^\s*(\d{1,6})\s+[A-Za-z]/.exec(value);
+    if (match?.[1]) return match[1];
+  }
+  return "";
 }
 
 function hasClock(event: EventData): boolean {
@@ -148,6 +157,17 @@ function sameListing(a: EventData, b: EventData, onDate?: string): boolean {
   const venueB = venueKey(b);
   if (sameMinute(a, b) && venueA && venueA === venueB) return true;
   if (sameMinute(a, b) && oneContainsTheOther(venueNameWords(a), venueNameWords(b))) return true;
+  // Same minute at the same street number, one title inside the other: "Family Night Out" at Carmen's
+  // Market Cafe and "Family Night Out - Christmas Cookies & Cocoa" at "229 Commercial Street".
+  const street = streetNumber(a);
+  if (
+    sameMinute(a, b) &&
+    street &&
+    street === streetNumber(b) &&
+    oneContainsTheOther(distinctiveWords(a.title, TITLE_STOP), distinctiveWords(b.title, TITLE_STOP))
+  ) {
+    return true;
+  }
   const oneUntimed = !timedOn(a, onDate) || !timedOn(b, onDate);
   if (oneUntimed && sameVenue(a, b) && sharesWord(distinctiveWords(a.title, TITLE_STOP), distinctiveWords(b.title, TITLE_STOP))) {
     return true;
