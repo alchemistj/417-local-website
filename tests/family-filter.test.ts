@@ -69,4 +69,27 @@ describe("one row per real event", () => {
     ];
     expect(dedupeListings(twoShows).map((row) => row.id)).toEqual(["early", "late"]);
   });
+
+  it("on a day list, merges a run that opened earlier with that day's own listing of the show", () => {
+    // Ron Funches, Dec 19: one row runs Dec 17-19, the other is the Dec 19 show at 6 PM.
+    const funches = [
+      { ...ev("run", "Ron Funches", "Springfield Comedy Club", "2026-12-18T00:00:00+00:00"), end: "2026-12-20T04:45:00+00:00" },
+      { ...ev("dec19", "Ron Funches", "Springfield Comedy Club", "2026-12-20T00:00:00+00:00"), end: "2026-12-20T04:45:00+00:00" },
+    ] as EventData[];
+    expect(dedupeListings(funches, "2026-12-19").map((row) => row.id)).toEqual(["dec19"]);
+    // Without a day, they are two different opening days and stay two rows.
+    expect(dedupeListings(funches)).toHaveLength(2);
+    // The Nutcracker, Dec 20: a Dec 19-21 run and the Dec 20 2 PM show, venue named two ways.
+    const nutcracker = [
+      { ...ev("run", "The Nutcracker 2026", "Landers Theatre", "2026-12-19T18:00:00+00:00"), end: "2026-12-21T18:00:00+00:00" },
+      ev("dec20", "The Nutcracker 2026 - December 20, 2pm", "The Landers Theatre", "2026-12-20T20:00:00+00:00"),
+    ] as EventData[];
+    expect(dedupeListings(nutcracker, "2026-12-20").map((row) => row.id)).toEqual(["dec20"]);
+    // Two different shows on the same day stay two rows.
+    const twoComics = [
+      { ...ev("a", "Ron Funches", "Springfield Comedy Club", "2026-12-18T00:00:00+00:00"), end: "2026-12-20T04:45:00+00:00" },
+      ev("b", "Drew Lynch Live", "Springfield Comedy Club", "2026-12-20T02:45:00+00:00"),
+    ] as EventData[];
+    expect(dedupeListings(twoComics, "2026-12-19")).toHaveLength(2);
+  });
 });

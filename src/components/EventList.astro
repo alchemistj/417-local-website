@@ -32,7 +32,7 @@ interface Props {
 const { events, emptyMessage, idPrefix = "events", headings = true, allEvents, onDate, pageCity, bands } = Astro.props;
 const now = new Date();
 const pool = allEvents ?? (await getSiteEvents());
-const listed = dedupeListings(events);
+const listed = dedupeListings(events, onDate);
 const sections = bands
   ? bandedEvents(listed, bands, onDate).map((band) => ({
       key: `${band.id}-${idPrefix}`,

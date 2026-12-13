@@ -40,7 +40,7 @@ const businessCount = weekendPageDays(events.filter(isBusiness), now).reduce((su
 const days = weekendPageDays(
   events.filter((event) => cleanIds.has(event.id) && !isBusiness(event) && !isCeremony(event) && !isAdultNight(event)),
   now,
-).map((day) => ({ ...day, events: dedupeListings(day.events) }));
+).map((day) => ({ ...day, events: dedupeListings(day.events, day.date) }));
 const visibleDays = showLongSpanOnce(days);
 const showFriday = city === "springfield" && fridayListIsCurrent(now);
 const filled = visibleDays.filter((day) => day.events.length > 0);

@@ -97,9 +97,25 @@ function sameMinute(a: EventData, b: EventData): boolean {
   return minute !== "" && minute === clockMinute(b) && eventChicagoDate(a) === eventChicagoDate(b);
 }
 
+/**
+ * A clock time the visitor can use on this list's day. A run that opened on an earlier day
+ * ("Ron Funches", Dec 17-19, shown on Dec 19) has no show time for this day.
+ */
+function timedOn(event: EventData, onDate?: string): boolean {
+  if (!hasClock(event)) return false;
+  return !onDate || eventChicagoDate(event) === onDate;
+}
+
+/** Same venue string, or one venue name inside the other ("The Landers Theatre", "Landers Theatre"). */
+function sameVenue(a: EventData, b: EventData): boolean {
+  const venueA = venueKey(a);
+  if (venueA && venueA === venueKey(b)) return true;
+  return oneContainsTheOther(venueNameWords(a), venueNameWords(b));
+}
+
 /** Clock time, then a hook, then the longer description. A tie keeps the row already chosen. */
-function preferListing(candidate: EventData, current: EventData): boolean {
-  const clock = (event: EventData) => (hasClock(event) ? 1 : 0);
+function preferListing(candidate: EventData, current: EventData, onDate?: string): boolean {
+  const clock = (event: EventData) => (timedOn(event, onDate) ? 1 : 0);
   const hook = (event: EventData) => (event.hook?.trim() ? 1 : 0);
   const description = (event: EventData) => event.description?.trim().length ?? 0;
   if (clock(candidate) !== clock(current)) return clock(candidate) > clock(current);
@@ -108,17 +124,23 @@ function preferListing(candidate: EventData, current: EventData): boolean {
   return false;
 }
 
-function sameListing(a: EventData, b: EventData): boolean {
+/**
+ * With `onDate`, every row is already on that day (a day page, or one day of the weekend list),
+ * so a run that opened earlier still matches that day's own listing of the same show.
+ */
+function sameListing(a: EventData, b: EventData, onDate?: string): boolean {
   if (eventCitySlug(a) !== eventCitySlug(b)) return false;
-  const dayA = eventChicagoDate(a);
-  if (!dayA || dayA !== eventChicagoDate(b)) return false;
+  if (!onDate) {
+    const dayA = eventChicagoDate(a);
+    if (!dayA || dayA !== eventChicagoDate(b)) return false;
+  }
   if (normalizedTitle(a.title) === normalizedTitle(b.title)) return true;
   const venueA = venueKey(a);
   const venueB = venueKey(b);
   if (sameMinute(a, b) && venueA && venueA === venueB) return true;
   if (sameMinute(a, b) && oneContainsTheOther(venueNameWords(a), venueNameWords(b))) return true;
-  const oneUntimed = !hasClock(a) || !hasClock(b);
-  if (oneUntimed && venueA && venueA === venueB && sharesWord(distinctiveWords(a.title, TITLE_STOP), distinctiveWords(b.title, TITLE_STOP))) {
+  const oneUntimed = !timedOn(a, onDate) || !timedOn(b, onDate);
+  if (oneUntimed && sameVenue(a, b) && sharesWord(distinctiveWords(a.title, TITLE_STOP), distinctiveWords(b.title, TITLE_STOP))) {
     return true;
   }
   return false;
@@ -130,16 +152,16 @@ function sameListing(a: EventData, b: EventData): boolean {
  * the same day when one row has no clock time and the titles share a distinctive word. Keeps the row
  * with a clock time, then the one with a hook, then the one with the longer description.
  */
-export function dedupeListings(events: EventData[]): EventData[] {
+export function dedupeListings(events: EventData[], onDate?: string): EventData[] {
   const out: EventData[] = [];
   for (const event of events) {
-    const index = out.findIndex((kept) => sameListing(kept, event));
+    const index = out.findIndex((kept) => sameListing(kept, event, onDate));
     if (index === -1) {
       out.push(event);
       continue;
     }
     const current = out[index];
-    if (current && preferListing(event, current)) out[index] = event;
+    if (current && preferListing(event, current, onDate)) out[index] = event;
   }
   return out;
 }

@@ -475,7 +475,7 @@ describe.skipIf(!built)("built site", () => {
         // The weekend page is the family list: business, junk, 21+/bar and graduation rows are left off.
         const clean = new Set(filterJunk(group.events).map((event) => event.id));
         // Repeat listings of one event (two sources) merge to the first.
-        const shown = dedupeListings(group.events).filter(
+        const shown = dedupeListings(group.events, group.date).filter(
           (event) =>
             clean.has(event.id) &&
             classifyEvent(event).audience !== "B2B" &&

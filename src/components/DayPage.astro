@@ -7,6 +7,7 @@ import type { EventChip } from "../lib/eventRoutes";
 import type { EventData } from "../lib/eventSchema";
 import { hasEveningBand } from "../lib/eventListGroups";
 import { dedupeListings } from "../lib/familyFilter";
+import { classifyEvent } from "../lib/eventTaxonomy";
 import { recurringPlace, recurringWhen, seriesPath, type RecurringItem } from "../lib/recurring";
 
 interface Props {
@@ -29,7 +30,12 @@ interface Props {
   onDate?: string;
 }
 const { meta, h1, cityName, hubPath, events, weekly, prev, next, chips, city, intro, indexable = false, crumbName, emptyState, onDate } = Astro.props;
-const listed = dedupeListings(events);
+// Same family list as the weekend page: work trainings and job fairs (B2B) and graduations stay off.
+// They keep their own pages and the business events page.
+const forPeople = events.filter(
+  (event) => classifyEvent(event).audience !== "B2B" && !/\b(commencement|graduation)\b/i.test(event.title),
+);
+const listed = dedupeListings(forPeople, onDate);
 const evening = hasEveningBand(listed, onDate);
 
 /** Short enough to stay on one line at 390px: "Fri, Nov 13". */
