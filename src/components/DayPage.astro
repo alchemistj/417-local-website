@@ -8,7 +8,7 @@ import type { EventData } from "../lib/eventSchema";
 import { hasEveningBand } from "../lib/eventListGroups";
 import { dedupeListings } from "../lib/familyFilter";
 import { classifyEvent } from "../lib/eventTaxonomy";
-import { eventChicagoDate, isLongSpanListing, multiDayRangeLabel } from "../lib/events";
+import { eventChicagoDate, isLongSpanListing, isWeekdayListing, multiDayRangeLabel } from "../lib/events";
 import { eventDisplayTitle } from "../lib/eventPage";
 import { eventPath } from "../lib/eventPaths";
 import { recurringPlace, recurringWhen, seriesPath, type RecurringItem } from "../lib/recurring";
@@ -41,7 +41,9 @@ const forPeople = events.filter(
 const deduped = dedupeListings(forPeople, onDate);
 // A listing that runs more than 3 days (a two-week watch party) is a card on its first day only.
 // Later days name it once in an "Also running" line, so it doesn't repeat as a card every day.
-const laterDayOfRun = (event: EventData) => Boolean(onDate) && isLongSpanListing(event) && eventChicagoDate(event) !== onDate;
+// A weekday listing ("Finally Friday Karaoke") is a real night each week, so it stays a card.
+const laterDayOfRun = (event: EventData) =>
+  Boolean(onDate) && isLongSpanListing(event) && !isWeekdayListing(event) && eventChicagoDate(event) !== onDate;
 const listed = deduped.filter((event) => !laterDayOfRun(event));
 const alsoRunning = deduped.filter(laterDayOfRun);
 const evening = hasEveningBand(listed, onDate);

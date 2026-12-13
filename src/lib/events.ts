@@ -228,6 +228,11 @@ const WEEKDAY_NAMES = ["sunday", "monday", "tuesday", "wednesday", "thursday", "
  * The one weekday a long listing's title names ("Finally Friday Karaoke", "Fishing Fridays"), as 0-6.
  * Null when the title names none, or more than one.
  */
+/** A long listing named for one weekday ("Finally Friday Karaoke") happens on that weekday each week. */
+export function isWeekdayListing(event: EventData): boolean {
+  return isLongSpanListing(event) && titleWeekday(event.title) !== null;
+}
+
 function titleWeekday(title: string): number | null {
   const names = new Set<string>();
   for (const match of title.toLowerCase().matchAll(/\b(sunday|monday|tuesday|wednesday|thursday|friday|saturday)s?\b/g)) {

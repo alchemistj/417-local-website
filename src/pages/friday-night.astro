@@ -2,7 +2,6 @@
 import EventList from "../components/EventList.astro";
 import EventsLayout from "../layouts/EventsLayout.astro";
 import { FRIDAY_NIGHT, FRIDAY_NIGHT_PATH, formatCheckedAt, fridayListIsCurrent, fridayNightMeta } from "../data/fridayNight";
-import { cityWeekendPath } from "../lib/eventPaths";
 import { comingFridayYmd, fridayNightFallback } from "../lib/fridayText";
 import { formatDayHeading } from "../lib/events";
 import { getRecurring, getSiteEvents } from "../lib/loadEvents";
@@ -42,7 +41,9 @@ const SHARE_IMAGE = "https://417-local-website.vercel.app/share/friday-night.png
   </>)}
   {!current && (
     <div class="btn-row">
-      <a class="btn" href={cityWeekendPath("springfield")}>Everything in Springfield this weekend</a>
+      {fallback.length > 0
+        ? <a class="btn" href={`/events/springfield/${fridayDate}/`}>Everything in Springfield on {fridayLabel}</a>
+        : <a class="btn" href="/events/springfield/">All Springfield events</a>}
     </div>
   )}
   {current && (<>

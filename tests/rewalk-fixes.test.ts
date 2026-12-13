@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { EventData } from "../src/lib/eventSchema";
 import { isPrivateParty } from "../src/lib/eventQuality";
-import { eventOccursOn } from "../src/lib/events";
+import { eventOccursOn, isWeekdayListing } from "../src/lib/events";
 import { dedupeListings } from "../src/lib/familyFilter";
 
 function ev(fields: Partial<EventData> & { id: string; title: string; start: string }): EventData {
@@ -29,6 +29,8 @@ describe("Dec 12 re-walk fixes", () => {
     // A long listing with no weekday in its title still covers every day.
     const watch = ev({ id: "w", title: "Chiefs Watch Party", start: "2026-12-13T21:00:00+00:00", end: "2026-12-28T05:00:00+00:00" });
     expect(eventOccursOn(watch, "2026-12-16")).toBe(true);
+    expect(isWeekdayListing(karaoke)).toBe(true);
+    expect(isWeekdayListing(watch)).toBe(false);
   });
 
   it("merges a run with that day's listing of the show at a bare street address", () => {
