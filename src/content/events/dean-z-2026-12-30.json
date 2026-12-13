@@ -2,10 +2,10 @@
   "id": "8cc964c0-d87c-4560-83ab-d4cf0997be6a",
   "slug": "dean-z",
   "title": "Dean Z",
-  "seo_title": "Dean Z at Clay Cooper Theatre in Branson",
-  "description": "Dean Z performs a live show at the Clay Cooper Theatre in Branson's theater district.",
-  "display_title": "Dean Z",
-  "hook": null,
+  "seo_title": "Dean Z: The Ultimate Elvis at Clay Cooper Theatre",
+  "description": "Dean Z is an Elvis tribute artist who performs classic songs from every era of Elvis' career with a 15-person cast, including a four-piece rhythm section, four horn players and seven vocalists. He won the World's Greatest Elvis Tribute Artist title in 2013 and is officially endorsed by Elvis Presley Enterprises.",
+  "display_title": "Dean Z: The Ultimate Elvis",
+  "hook": "Hear Elvis hits from every era of his career, played by a 15-person cast with a horn section, from an officially endorsed tribute artist.",
   "suits": null,
   "start": "2026-12-30T20:00:00+00:00",
   "end": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-30&event=dean-z&time=1400"
   ],
-  "updated_at": "2026-12-13T19:32:42.304Z",
+  "updated_at": "2026-12-13T20:12:54.198Z",
   "public_slug": "dean-z-2026-12-30",
   "city_slug": "branson",
   "path": "/events/branson/dean-z-2026-12-30/",

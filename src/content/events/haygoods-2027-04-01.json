@@ -2,10 +2,10 @@
   "id": "bff05af2-83b7-4736-96c3-c2a55f061d7e",
   "slug": "the-haygoods",
   "title": "The Haygoods",
-  "seo_title": "The Haygoods Live at Clay Cooper Theatre",
-  "description": "The Haygoods perform a live show on stage at the Clay Cooper Theatre.",
+  "seo_title": "The Haygoods Live Music Show at Clay Cooper Theatre",
+  "description": "Watch five brothers and one sister play rock, country and pop hits live, switching between 20+ instruments amid big lighting, visuals and effects. The show is reimagined each year with new music and production, and it suits anyone who wants familiar songs delivered with fast-paced energy and family harmonies.",
   "display_title": "The Haygoods",
-  "hook": null,
+  "hook": "Watch a family band of six swap between 20+ instruments on rock, country and pop hits, with big lights and effects.",
   "suits": null,
   "start": "2027-04-02T00:30:00+00:00",
   "end": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://shows.thehaygoods.com/show/the-haygoods/2027-04-01T19:30:00"
   ],
-  "updated_at": "2026-12-13T19:32:42.304Z",
+  "updated_at": "2026-12-13T20:12:54.198Z",
   "public_slug": "haygoods-2027-04-01",
   "city_slug": "branson",
   "path": "/events/branson/haygoods-2027-04-01/",
