@@ -3,10 +3,10 @@
   "slug": "springfield-symphony-from-the-new-world",
   "title": "SPRINGFIELD SYMPHONY: From the New World",
   "seo_title": "Springfield Symphony: From the New World",
-  "description": "Hear the Springfield Symphony Orchestra play Dvořák's New World Symphony, Adolphus Hailstork's Three Spirituals for Orchestra, and Mendelssohn's Violin Concerto with soloist Fiona Shea, the Hellam Competition Winner. The program follows Dvořák's call for American composers to draw on African American spirituals.",
+  "description": "The Springfield Symphony Orchestra plays Dvořák's New World Symphony, inspired by his call to bring spirituals into the concert hall. The program also features Adolphus Hailstork's Three Spirituals for Orchestra and Mendelssohn's Violin Concerto with violinist Fiona Shea, the orchestra's Hellam Competition Winner.",
   "display_title": "Springfield Symphony: From the New World",
-  "hook": "Hear Dvořák's New World Symphony and Mendelssohn's Violin Concerto with soloist Fiona Shea, plus Hailstork's Three Spirituals for Orchestra.",
-  "suits": null,
+  "hook": "Hear Dvořák's New World Symphony, Hailstork's spirituals and Mendelssohn's Violin Concerto with Fiona Shea, played live by the Springfield Symphony.",
+  "suits": "adults",
   "start": "2027-03-07T01:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4078"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "springfield-symphony-from-new-world-2027-03-06",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-from-new-world-2027-03-06/",

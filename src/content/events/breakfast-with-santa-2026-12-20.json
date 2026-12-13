@@ -3,9 +3,9 @@
   "slug": "breakfast-with-santa",
   "title": "Breakfast with Santa",
   "seo_title": "Breakfast with Santa at Worman House",
-  "description": "Have breakfast and meet Santa at this morning holiday event. It runs from early morning to late morning.",
+  "description": "Share a morning breakfast with Santa at Worman House.",
   "display_title": "Breakfast with Santa",
-  "hook": "Eat breakfast and meet Santa at a morning holiday gathering that runs about four hours, so you can drop in anytime.",
+  "hook": null,
   "suits": null,
   "start": "2026-12-20T13:00:00+00:00",
   "end": "2026-12-20T17:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/breakfast-with-santa"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "breakfast-with-santa-2026-12-20",
   "city_slug": "branson",
   "path": "/events/branson/breakfast-with-santa-2026-12-20/",

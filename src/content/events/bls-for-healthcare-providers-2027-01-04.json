@@ -2,10 +2,10 @@
   "id": "8ab2b09a-d2fb-45ce-bd37-63970a6b48cc",
   "slug": "bls-for-healthcare-providers",
   "title": "BLS for Healthcare Providers",
-  "seo_title": "BLS for Healthcare Providers CPR and AED Course",
-  "description": "Learn CPR and AED skills in an in-person, hands-on AHA BLS Provider Course. It is built for healthcare professionals who need to train in lifesaving care.",
+  "seo_title": "BLS for Healthcare Providers CPR Course",
+  "description": "Learn CPR and AED skills in an American Heart Association BLS Provider Course built for healthcare professionals. The training is in person and hands-on.",
   "display_title": "BLS for Healthcare Providers",
-  "hook": "Practice CPR and AED skills hands-on in an AHA BLS Provider Course for healthcare professionals. In person, about four and a half hours.",
+  "hook": "Practice CPR and AED skills hands-on in the AHA BLS Provider Course for healthcare professionals.",
   "suits": "adults",
   "start": "2027-01-04T14:00:00+00:00",
   "end": "2027-01-04T18:30:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/bls-for-healthcare-providers-tickets-1993486758558"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "bls-for-healthcare-providers-2027-01-04",
   "city_slug": "springfield",
   "path": "/events/springfield/bls-for-healthcare-providers-2027-01-04/",

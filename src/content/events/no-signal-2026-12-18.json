@@ -3,10 +3,10 @@
   "slug": "no-signal",
   "title": "NO SIGNAL….",
   "seo_title": "No Signal: Underground House & Techno Night",
-  "description": "A late-night dance event dedicated to deep and dark underground house and techno. It suits grown-up club-goers who want a night of electronic music.",
+  "description": "A late night of deep, dark underground house and techno music. It runs until 1:30 AM.",
   "display_title": "No Signal",
-  "hook": "Dance to deep, dark underground house and techno at a late-night club show that runs until 1:30 AM.",
-  "suits": "21_plus",
+  "hook": "Dance to deep, dark underground house and techno, with the music running until 1:30 AM.",
+  "suits": null,
   "start": "2026-12-19T03:00:00+00:00",
   "end": "2026-12-19T07:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/no-signal-tickets-2005668050129"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "no-signal-2026-12-18",
   "city_slug": "springfield",
   "path": "/events/springfield/no-signal-2026-12-18/",

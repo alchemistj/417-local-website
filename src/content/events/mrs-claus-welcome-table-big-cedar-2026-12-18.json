@@ -3,7 +3,7 @@
   "slug": "mrs-claus-welcome-table-big-cedar",
   "title": "Mrs. Claus Welcome Table – Big Cedar",
   "seo_title": "Mrs. Claus Welcome Table at Big Cedar",
-  "description": "Stop by the Mrs. Claus Welcome Table for a holiday-themed visit at Big Cedar. It runs for one hour.",
+  "description": "Stop by the Mrs. Claus Welcome Table, a holiday stop at Big Cedar's Registration Building. It runs for one hour.",
   "display_title": "Mrs. Claus Welcome Table",
   "hook": null,
   "suits": null,
@@ -28,9 +28,9 @@
   "source_urls": [
     "https://bigcedar.com/activity/mrs-claus-welcome-table"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "mrs-claus-welcome-table-big-cedar-2026-12-18",
   "city_slug": "branson",
   "path": "/events/branson/mrs-claus-welcome-table-big-cedar-2026-12-18/",
-  "action_type": "details"
+  "action_type": "register"
 }

@@ -3,10 +3,10 @@
   "slug": "candlelight-valentines-day-special",
   "title": "Candlelight: Valentine’s Day Special",
   "seo_title": "Candlelight: Valentine's Day Special Concert",
-  "description": "A live music concert in the candlelit Stone Chapel, with a Valentine's Day theme.",
+  "description": "A candlelit live music concert with a Valentine's Day theme, set in a chapel. It suits couples or anyone looking for a quiet, romantic evening of music.",
   "display_title": "Candlelight: Valentine's Day Special",
-  "hook": null,
-  "suits": null,
+  "hook": "Listen to live music by candlelight in a stone chapel with a Valentine's Day program, a romantic night out for couples.",
+  "suits": "adults",
   "start": "2027-02-14",
   "end": null,
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/candlelight-valentines-day-special/2700030036628846"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "candlelight-valentine-s-day-special-2027-02-14",
   "city_slug": "springfield",
   "path": "/events/springfield/candlelight-valentine-s-day-special-2027-02-14/",

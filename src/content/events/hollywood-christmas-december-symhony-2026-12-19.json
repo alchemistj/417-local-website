@@ -2,10 +2,10 @@
   "id": "5aa9d5d8-4722-4945-859e-cc054e104cf7",
   "slug": "a-hollywood-christmas-december-symhony",
   "title": "A Hollywood Christmas - December Symhony",
-  "seo_title": "A Hollywood Christmas - December Symphony Concert",
-  "description": "A Hollywood Christmas is a holiday symphony concert presented by the Springfield Symphony Orchestra, where you can sit back and enjoy live orchestral music in the spirit of the season. It is part of the orchestra's current run of upcoming events, and a seat map is available to help you choose where to sit.",
-  "display_title": null,
-  "hook": null,
+  "seo_title": "A Hollywood Christmas with Springfield Symphony",
+  "description": "The Springfield Symphony Orchestra performs a holiday concert themed around Hollywood Christmas music as part of its December symphony program. It suits anyone who enjoys live orchestral music in a seasonal setting.",
+  "display_title": "A Hollywood Christmas with the Springfield Symphony",
+  "hook": "Hear the Springfield Symphony Orchestra play a Hollywood-themed Christmas program live in the concert hall.",
   "suits": null,
   "start": "2026-12-20T01:30:00+00:00",
   "end": "2026-12-20T03:30:00+00:00",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://allevents.in/springfield/a-hollywood-christmas-december-symhony/210003812170844"
   ],
-  "updated_at": "2026-12-13T10:51:43.663Z",
+  "updated_at": "2026-12-13T19:32:42.304Z",
   "public_slug": "hollywood-christmas-december-symhony-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/hollywood-christmas-december-symhony-2026-12-19/",
