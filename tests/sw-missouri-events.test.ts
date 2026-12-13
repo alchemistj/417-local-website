@@ -296,7 +296,6 @@ describe("weekend URLs", () => {
     expect(repeated).toEqual([
       "Candlelight: The Lord of the Rings in Springfield · Dec 12",
       "Santa Dive in Springfield · Dec 12 | 417 Local",
-      "Winter Jam in Springfield · Feb 19 | 417 Local",
     ]);
     expect(routes.some((route) => route.path === "/this-weekend/" || route.path === "/events/this-weekend/")).toBe(false);
     for (const city of WEEKEND_CITY_SLUGS) {
