@@ -58,7 +58,7 @@ describe("one row per real event", () => {
     expect(dedupeListings(drew).map((row) => row.id)).toEqual(["timed"]);
 
     const symphony = [
-      ev("hollywood", "A Hollywood Christmas - December Symhony", "Hammons Hall", night),
+      ev("hollywood", "A Hollywood Christmas - December Symhony", "The Hammons Hall for the Performing Arts", night),
       { ...ev("holiday", "Springfield Symphony: A Holiday Christmas", "Juanita K. Hammons Hall", night), hook: "Hear the orchestra." },
     ];
     expect(dedupeListings(symphony).map((row) => row.id)).toEqual(["holiday"]);

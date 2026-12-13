@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { bandedEvents, hasEveningBand } from "../src/lib/eventListGroups";
 import { eventPriceText } from "../src/lib/eventPage";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
-import { isLongSpanListing, showLongSpanOnce, weekendPageDays } from "../src/lib/events";
+import { eventChicagoDate, isLongSpanListing, showLongSpanOnce, sortByStart, weekendPageDays } from "../src/lib/events";
 import { readAllSiteEvents } from "./helpers/events";
 
 function ev(partial: Partial<EventData> & Pick<EventData, "id" | "title" | "start">): EventData {
@@ -23,6 +23,18 @@ describe("day and weekend list order", () => {
   const evening = ev({ id: "pm", title: "Show", start: "2026-12-12T17:00:00-06:00" });
   const lateAfternoon = ev({ id: "four", title: "Matinee", start: "2026-12-12T16:59:00-06:00" });
   const untimed = ev({ id: "tba", title: "Open house", start: "2026-12-12" });
+
+  it("keeps a date-only start on the written day, after that day's timed rows", () => {
+    const party = ev({ id: "party", title: "Watch party", start: "2026-12-18" });
+    const show = ev({ id: "show", title: "Show", start: "2026-12-18T19:00:00-06:00" });
+    const nightBefore = ev({ id: "eve", title: "Eve", start: "2026-12-17T20:00:00-06:00" });
+    expect(eventChicagoDate(party)).toBe("2026-12-18");
+    expect(sortByStart([party, show, nightBefore]).map((event) => event.id)).toEqual(["eve", "show", "party"]);
+    expect(bandedEvents([party, show], "day", "2026-12-18").map((band) => [band.id, band.events.map((event) => event.id)])).toEqual([
+      ["evening", ["show"]],
+      ["unlisted", ["party"]],
+    ]);
+  });
 
   it("puts timed rows first and files the rest under Time not listed", () => {
     const bands = bandedEvents([untimed, evening, morning], "timed", "2026-12-12");

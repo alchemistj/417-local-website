@@ -25,8 +25,17 @@ export function normalizedTitle(title: string): string {
     .trim();
 }
 
+/** Drop a leading "the" and "for the performing arts" before venue words are compared. */
+function cleanedVenueName(raw: string): string {
+  return raw
+    .replace(/\bfor the performing arts\b/gi, " ")
+    .replace(/[^a-z0-9]+/gi, " ")
+    .trim()
+    .replace(/^the\s+/i, "");
+}
+
 function venueKey(event: EventData): string {
-  return placeName(event.venue).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  return cleanedVenueName(placeName(event.venue)).toLowerCase();
 }
 
 /** Title words that are not distinctive enough to call two listings the same show. */
@@ -68,7 +77,7 @@ function oneContainsTheOther(a: Set<string>, b: Set<string>): boolean {
 function venueNameWords(event: EventData): Set<string> {
   const raw = placeName(event.venue).trim();
   if (!raw || /^\d/.test(raw)) return new Set();
-  const name = raw.split(",")[0] ?? raw;
+  const name = cleanedVenueName((raw.split(",")[0] ?? raw));
   return distinctiveWords(name, VENUE_STOP);
 }
 

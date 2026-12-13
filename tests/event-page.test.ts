@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { eventCityName } from "../src/lib/eventPaths";
-import { eventDescriptionBody, eventHookText, eventMetaDescription, eventPlaceLine, eventRowPlace, listRowPlace } from "../src/lib/eventPage";
+import { eventDescriptionBody, eventMetaDescription, eventPlaceLine, eventRowPlace, listRowPlace } from "../src/lib/eventPage";
 import { withCityLabel } from "../src/data/weekendCities";
 import { eventSchema, type EventData } from "../src/lib/eventSchema";
 import { placeName } from "../src/lib/events";
@@ -134,12 +134,13 @@ describe("event meta description", () => {
   });
 
   it("keeps every exported description on a sentence or word, with no cut-off ellipsis", () => {
+    const seen = new Map<string, string>();
     for (const event of readSiteEvents()) {
       const description = eventMetaDescription(event);
       expect(description.length, event.slug).toBeLessThanOrEqual(155);
       expect(description.endsWith("…"), event.slug).toBe(false);
       expect(description.endsWith("..."), event.slug).toBe(false);
-      const hook = eventHookText(event);
+      const hook = (event.hook ?? "").replace(/\s+/g, " ").trim();
       if (hook) {
         expect(description.startsWith(hook.slice(0, description.length)), event.slug).toBe(true);
         continue;
@@ -152,6 +153,10 @@ describe("event meta description", () => {
         // A sentence end, or a word boundary (the next source character is space or punctuation we trimmed).
         expect(/[.!?]$/.test(description) || /[\s,;:–—-]/.test(next), `${event.slug}: ${description}`).toBe(true);
       }
+      const title = event.title.trim().toLowerCase();
+      const previous = seen.get(description);
+      if (previous !== undefined) expect(previous, event.slug).toBe(title);
+      else seen.set(description, title);
     }
   });
 });

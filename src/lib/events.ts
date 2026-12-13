@@ -44,8 +44,25 @@ export function startAlreadyPassed(event: EventData, now: Date): boolean {
   return time < now.getTime();
 }
 
+/**
+ * Soonest Chicago day first. A date-only start is that written day, not UTC midnight
+ * (6 PM Central the night before). On one day, rows with a clock time come first.
+ */
+export function compareByStart(a: EventData, b: EventData): number {
+  const day = eventChicagoDate(a).localeCompare(eventChicagoDate(b));
+  if (day !== 0) return day;
+  const untimed = (event: EventData) => (isDateOnly(event.start) || event.time_tbd === true ? 1 : 0);
+  const order = untimed(a) - untimed(b);
+  if (order !== 0) return order;
+  if (untimed(a) === 0) {
+    const delta = Date.parse(a.start) - Date.parse(b.start);
+    if (delta !== 0 && !Number.isNaN(delta)) return delta;
+  }
+  return a.title.localeCompare(b.title);
+}
+
 export function sortByStart(events: EventData[]): EventData[] {
-  return [...events].sort((a, b) => Date.parse(a.start) - Date.parse(b.start) || a.title.localeCompare(b.title));
+  return [...events].sort(compareByStart);
 }
 
 export function isBusinessEvent(event: EventData): boolean {
