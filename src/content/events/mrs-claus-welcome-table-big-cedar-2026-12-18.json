@@ -1,0 +1,36 @@
+{
+  "id": "8504c8f2-e26a-4dd1-a5d8-b64c169b0323",
+  "slug": "mrs-claus-welcome-table-big-cedar",
+  "title": "Mrs. Claus Welcome Table – Big Cedar",
+  "seo_title": "Mrs. Claus Welcome Table at Big Cedar",
+  "description": "Stop by the Mrs. Claus Welcome Table for a holiday-themed visit at Big Cedar. The gathering runs for one hour.",
+  "display_title": "Mrs. Claus Welcome Table",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-18T21:00:00+00:00",
+  "end": "2026-12-18T22:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Registration Building",
+  "address": null,
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://bigcedar.com/activity/mrs-claus-welcome-table",
+  "image_url": "https://bigcedar.com/wp-content/uploads/2026/06/Web-JPG-2025_BCL_Events_Holidays_MrsClausWelcome-Table-3.jpg",
+  "source_urls": [
+    "https://bigcedar.com/activity/mrs-claus-welcome-table"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "mrs-claus-welcome-table-big-cedar-2026-12-18",
+  "city_slug": "branson",
+  "path": "/events/branson/mrs-claus-welcome-table-big-cedar-2026-12-18/",
+  "action_type": "details"
+}

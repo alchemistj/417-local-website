@@ -1,0 +1,36 @@
+{
+  "id": "a48f9fea-b959-4014-8bdd-4671fe3fd175",
+  "slug": "the-haygoods",
+  "title": "The Haygoods",
+  "seo_title": "The Haygoods Live at Clay Cooper Theatre",
+  "description": "The Haygoods perform a live show at the Clay Cooper Theatre, a family sibling act presented on stage in Branson's theater district.",
+  "display_title": "The Haygoods",
+  "hook": null,
+  "suits": null,
+  "start": "2027-03-24T00:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Clay Cooper Theatre",
+  "address": "3216 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "The Haygoods",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://shows.thehaygoods.com/show/the-haygoods/2027-03-23T19:30:00",
+  "image_url": null,
+  "source_urls": [
+    "https://shows.thehaygoods.com/show/the-haygoods/2027-03-23T19:30:00"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "haygoods-2027-03-23",
+  "city_slug": "branson",
+  "path": "/events/branson/haygoods-2027-03-23/",
+  "action_type": "details"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ff12bbe8-b5df-46b8-9aeb-5556500ea54d",
+  "slug": "blood-drive",
+  "title": "Blood Drive",
+  "seo_title": "Blood Drive with Community Blood Center of the Ozarks",
+  "description": "Give blood at a Community Blood Center of the Ozarks drive in the Mercy Hospital Lebanon conference room. Donors get snacks and a free long-sleeve Chiefs t-shirt. Walk-ins are welcome, and scheduling ahead lets you skip the line.",
+  "display_title": "Blood Drive at Mercy Hospital",
+  "hook": "Donate blood and take home a free long-sleeve Chiefs t-shirt plus snacks. Walk-ins are welcome, or schedule ahead to skip the line.",
+  "suits": "adults",
+  "start": "2026-12-17T17:00:00+00:00",
+  "end": "2026-12-17T23:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "100 Hospital Drive, Lebanon, MO 65536",
+  "address": "100 Hospital Dr, Lebanon, MO 65536-9210, United States, Lebanon, MO",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": true,
+  "registration_url": "https://allevents.in/lebanon/blood-drive/200031248269830",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czEvYmFubmVycy82ODRkMTI3Y2FjYmMwNGE0YzhlZDgwNmQ0NTkwZTJkNDZkODhhMDQ5ZTI4YjE0ODg2NjkyOWM5YWZiODU3ZGMwLXJpbWctdzEyMDAtaDY3NS1kY2Y4ZDhlOC1nbWlyP3Y9MTc5Njc3MDQ3MA.avif",
+  "source_urls": [
+    "https://allevents.in/lebanon/blood-drive/200031248269830"
+  ],
+  "updated_at": "2026-12-12T10:47:19.626Z",
+  "public_slug": "blood-drive-2026-12-17",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/blood-drive-2026-12-17/",
+  "action_type": "show_up"
+}
