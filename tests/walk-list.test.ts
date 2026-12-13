@@ -55,14 +55,21 @@ describe("day and weekend list order", () => {
     expect(hasEveningBand([morning], "2026-12-12")).toBe(false);
   });
 
-  it("shows a long untimed run once, on its first visible weekend day", () => {
+  it("shows a long untimed run once, and a Friday listing on Fridays only", () => {
     const karaoke = readAllSiteEvents().find((event) => event.slug === "finally-friday-karaoke-party-at-turtleheads");
     expect(karaoke, "Finally Friday Karaoke").toBeTruthy();
     expect(isLongSpanListing(karaoke!)).toBe(true);
+    // Re-walk, Dec 12: "Finally Friday Karaoke" showed on Saturday and Sunday. It is a Friday night.
     const saturday = new Date("2026-12-12T18:00:00-06:00");
-    const days = showLongSpanOnce(weekendPageDays([karaoke!], saturday));
+    const weekend = showLongSpanOnce(weekendPageDays([karaoke!], saturday));
+    expect(weekend.filter((day) => day.events.some((event) => event.id === karaoke!.id))).toEqual([]);
+    const friday = new Date("2026-12-11T12:00:00-06:00");
+    const days = showLongSpanOnce(weekendPageDays([karaoke!], friday));
     const hits = days.filter((day) => day.events.some((event) => event.id === karaoke!.id));
-    expect(hits.map((day) => day.date)).toEqual(["2026-12-12"]);
+    expect(hits.map((day) => day.date)).toEqual(["2026-12-11"]);
+    const watch = ev({ id: "watch", title: "Chiefs Watch Party", start: "2026-12-12T21:00:00+00:00", end: "2026-12-28T05:00:00+00:00" });
+    const runs = showLongSpanOnce(weekendPageDays([watch], friday));
+    expect(runs.filter((day) => day.events.length > 0).map((day) => day.date)).toEqual(["2026-12-12"]);
     const onSunday = bandedEvents([karaoke!], "day", "2026-12-13");
     expect(onSunday.map((band) => band.id)).toEqual(["unlisted"]);
     const laterDay = ev({ id: "run", title: "Drew Lynch at Springfield Comedy Club", start: "2026-12-11T02:00:00+00:00", end: "2026-12-13T04:00:00+00:00" });

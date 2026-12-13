@@ -59,7 +59,8 @@ function rowVenue(event: EventData): string {
   const parts = place.split(" · ");
   const core = parts[0] ?? "";
   const line = /^\d+\s/.test(core) ? parts.slice(1).join(" · ") || cityName : place;
-  if (pageCity && eventCitySlug(event) !== pageCity) return line.replace(/\s·\s+in\s+.*/i, "");
+  // The scan line already leads with "In City · drive", so the place line drops its own copy.
+  if (pageCity && eventCitySlug(event) !== pageCity) return line.replace(/(?:^|\s·\s+)in\s+.*/i, "").trim();
   return line;
 }
 ---

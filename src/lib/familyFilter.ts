@@ -169,6 +169,16 @@ function sameListing(a: EventData, b: EventData, onDate?: string): boolean {
     return true;
   }
   const oneUntimed = !timedOn(a, onDate) || !timedOn(b, onDate);
+  // "The Nutcracker 2026" (run, Landers Theatre) and "The Nutcracker Single Tickets!" at "411 N Sherman Pkwy":
+  // a bare street address can't be compared by name, so the show words decide.
+  const atAddress = (event: EventData) => /^\d/.test(placeName(event.venue).trim());
+  if (
+    oneUntimed &&
+    (atAddress(a) || atAddress(b)) &&
+    oneContainsTheOther(distinctiveWords(a.title, TITLE_STOP), distinctiveWords(b.title, TITLE_STOP))
+  ) {
+    return true;
+  }
   if (oneUntimed && sameVenue(a, b) && sharesWord(distinctiveWords(a.title, TITLE_STOP), distinctiveWords(b.title, TITLE_STOP))) {
     return true;
   }

@@ -222,10 +222,31 @@ export function multiDayBounds(event: EventData): { first: string; last: string 
 }
 
 /** True when `date` is the start day, or a day inside a multi-day run. */
+const WEEKDAY_NAMES = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"] as const;
+
+/**
+ * The one weekday a long listing's title names ("Finally Friday Karaoke", "Fishing Fridays"), as 0-6.
+ * Null when the title names none, or more than one.
+ */
+function titleWeekday(title: string): number | null {
+  const names = new Set<string>();
+  for (const match of title.toLowerCase().matchAll(/\b(sunday|monday|tuesday|wednesday|thursday|friday|saturday)s?\b/g)) {
+    if (match[1]) names.add(match[1]);
+  }
+  if (names.size !== 1) return null;
+  const [name] = [...names];
+  return WEEKDAY_NAMES.indexOf(name as (typeof WEEKDAY_NAMES)[number]);
+}
+
 export function eventOccursOn(event: EventData, date: string): boolean {
   const bounds = multiDayBounds(event);
   if (!bounds) return eventChicagoDate(event) === date;
-  return date >= bounds.first && date <= bounds.last;
+  if (date < bounds.first || date > bounds.last) return false;
+  // "Finally Friday Karaoke", listed Dec 4-18, is on Fridays, not every day of the listing.
+  const weekday = isLongSpanListing(event) ? titleWeekday(event.title) : null;
+  if (weekday === null) return true;
+  const day = calendarDayNumber(date);
+  return day === null ? true : new Date(day * 86_400_000).getUTCDay() === weekday;
 }
 
 function monthDayLabel(ymdDate: string): { month: string; day: string } {

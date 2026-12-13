@@ -5,7 +5,7 @@ import { eventChicagoDate } from "./events";
  * Site-side junk filter. The event JSON is robot data and is never edited; these rules decide what the
  * site lists. A hidden event keeps its own page (noindex) but leaves every list and the sitemap.
  */
-export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "civic" | "worship" | "duplicate";
+export type JunkReason = "store-promo" | "resort-guests" | "online-only" | "civic" | "worship" | "private" | "duplicate";
 
 function venueText(event: EventData): string {
   const part = (value: EventData["venue"]) => (!value ? "" : typeof value === "string" ? value : value.name ?? "");
@@ -74,12 +74,24 @@ export function isWeeklyWorship(event: EventData): boolean {
   return WORSHIP_TITLE.test(`${event.title} ${event.display_title ?? ""}`);
 }
 
+/**
+ * A family's own milestone ("Gary & Betty's 55th Anniversary Celebration" at the Elks Lodge) is a private party.
+ * A business's anniversary ("Bass Pro's 50th Anniversary") has no "Name & Name's" or "Name's 80th birthday".
+ */
+const PRIVATE_TITLE =
+  /^(?:[A-Z][a-z]+\s+(?:&|and)\s+[A-Z][a-z]+['’]s?\b.*\b(?:[Aa]nniversary|[Ww]edding|[Bb]irthday|[Vv]ow [Rr]enewal|[Rr]eception)|[A-Z][a-z]+['’]s\s+\d{1,3}(?:st|nd|rd|th)\s+[Bb]irthday)\b/;
+
+export function isPrivateParty(event: EventData): boolean {
+  return PRIVATE_TITLE.test(event.title.trim());
+}
+
 function withoutDuplicateCheck(event: EventData): JunkReason | null {
   if (isStorePromo(event)) return "store-promo";
   if (isResortGuestEvent(event)) return "resort-guests";
   if (isOnlineOnly(event)) return "online-only";
   if (isCivicMeeting(event)) return "civic";
   if (isWeeklyWorship(event)) return "worship";
+  if (isPrivateParty(event)) return "private";
   return null;
 }
 
