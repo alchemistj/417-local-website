@@ -324,6 +324,13 @@ export function isListedEvent(event: EventData, now: Date): boolean {
  * An event page is indexable only while the event has not ended. A finished event is a thin page:
  * it stays reachable (noindex, follow) and leaves the sitemap.
  */
+/**
+ * Launch switch (Josh's Dec 14 flip, option 1): single event pages stay out of Google
+ * until he says the new titles and hooks are good. Weekend, day, city and Friday pages
+ * stay indexed. Flip to true to index upcoming event pages again.
+ */
+export const EVENT_PAGES_INDEXED = false;
+
 export function isIndexableEvent(event: EventData, now: Date): boolean {
   return isUpcoming(event, now);
 }

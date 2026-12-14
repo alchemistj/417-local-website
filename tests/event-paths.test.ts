@@ -10,7 +10,7 @@ import {
   reservedEventSlugs,
   venueGuidePath,
 } from "../src/lib/eventPaths";
-import { calendarDaysAfter, isIndexableEvent, isListedEvent } from "../src/lib/events";
+import { EVENT_PAGES_INDEXED, calendarDaysAfter, isIndexableEvent, isListedEvent } from "../src/lib/events";
 import { eventMetaDescription, eventPageTitle } from "../src/lib/eventPage";
 import { readSiteEvents } from "./helpers/events";
 
@@ -107,7 +107,8 @@ describe("past event window", () => {
     const byId = (id: string) => routes.find((route) => route.type === "event" && route.path.includes(id));
     expect(byId("recent")).toMatchObject({ indexable: false, llms: false });
     expect(byId("stale")).toMatchObject({ indexable: false, sitemap: false, llms: false });
-    expect(byId("soon")).toMatchObject({ indexable: true, sitemap: true, llms: true });
+    // Launch switch: upcoming event pages are indexable only once EVENT_PAGES_INDEXED is on.
+    expect(byId("soon")).toMatchObject({ indexable: EVENT_PAGES_INDEXED, sitemap: true, llms: true });
     expect(routes.map((route) => route.path)).not.toContain("/events/springfield/live-music/");
     expect(routes.map((route) => route.path)).toContain("/events/springfield/family/");
     expect(routes.map((route) => route.path)).not.toContain("/events/springfield/sports/");

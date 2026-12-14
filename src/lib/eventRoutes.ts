@@ -15,6 +15,7 @@ import { GENERAL_EVENT_CATEGORIES, GENERAL_EVENT_CATEGORY_LABELS, isGeneralEvent
 import {
   chicagoYmd,
   eventChicagoDate,
+  EVENT_PAGES_INDEXED,
   isIndexableEvent,
   isListedEvent,
   isUpcoming,
@@ -148,7 +149,7 @@ function eventPageRoutes(events: EventData[], now: Date): RouteEntry[] {
       title: eventPageTitle(event),
       description: eventMetaDescription(event),
       lastmod: Number.isNaN(updated) ? eventChicagoDate(event) : new Date(updated).toISOString().slice(0, 10),
-      indexable: isIndexableEvent(event, now),
+      indexable: EVENT_PAGES_INDEXED && isIndexableEvent(event, now),
       sitemap: isListedEvent(event, now),
       llms: isUpcoming(event, now),
     };
