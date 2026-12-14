@@ -136,13 +136,14 @@ const key = FORM_KEYS.eventsSignup;
   .picks .form-status { min-height: 0; }
   .picks fieldset { margin: 0; border: 0; padding: 0; min-inline-size: 0; }
   .picks legend { padding: 0; font-weight: 700; }
-  .picks-checks { list-style: none; margin: 0; padding: 0; }
+  .picks-checks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0.75rem; }
   .picks .picks-checks label { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; margin: 0; font-weight: 400; }
   .picks-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .picks .picks-skip { background: var(--white); color: var(--blue); }
   .picks .picks-skip:hover { background: var(--tint); color: var(--blue-deep); }
   .picks [hidden] { display: none !important; }
   .picks [data-owner], .picks [data-maker] { display: grid; gap: 0.55rem; }
+  .picks [data-owner]:not([hidden]) + [data-maker]:not([hidden]) { margin-top: 1.25rem; }
 </style>
 
 <script>
@@ -158,6 +159,10 @@ const key = FORM_KEYS.eventsSignup;
   } from "../lib/weekendPicksOptin";
 
   const SENDING = "Sending...";
+  const DETAIL_MESSAGES = {
+    business_name: "Please add your business name.",
+    maker_what: "Please tell us what you make or sell.",
+  } as const;
 
   function fieldValue(form: HTMLFormElement, name: string): string {
     const el = form.elements.namedItem(name);
@@ -291,9 +296,8 @@ const key = FORM_KEYS.eventsSignup;
       step3.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
       if (gap) {
         const field = step3.querySelector<HTMLInputElement>(`[data-detail="${gap}"]`);
-        const blocked = outcomeFor("invalid");
         field?.setAttribute("aria-invalid", "true");
-        if (blocked.action === "stay") setStatus(blocked.message, "error");
+        setStatus(DETAIL_MESSAGES[gap], "error");
         field?.focus();
         return;
       }
