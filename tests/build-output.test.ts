@@ -248,9 +248,10 @@ describe.skipIf(!built)("built site", () => {
     const menu = header.match(/<details class="menu-mobile"[\s\S]*?<\/details>/)?.[0] ?? "";
     expect(desktop).toContain('href="/food-and-drink-springfield-mo/"');
     expect(desktop).toContain("Food &amp; Drink");
-    expect(desktop).toContain("Grow Your Business");
-    expect(menu).not.toContain("Grow Your Business");
-    expect(header).toMatch(/class="nav-cta-bar"[^>]*>[\s\S]*Grow Your Business/);
+    expect(desktop).toContain("Friday Night Picks");
+    expect(header).not.toContain("Grow Your Business");
+    expect(menu).not.toContain("Friday Night Picks");
+    expect(header).toMatch(/class="nav-cta-bar"[^>]*>[\s\S]*Friday Night Picks/);
     const footer = home.slice(home.indexOf("<footer"));
     const column = footer.split("Explore 417 Local")[1]?.split("<h2>")[0] ?? "";
     const links = [...column.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((m) => ({

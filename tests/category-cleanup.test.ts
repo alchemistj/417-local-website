@@ -32,7 +32,6 @@ describe("category cleanup", () => {
       { label: "Parks", href: "/best-parks-in-springfield-mo/" },
       { label: "Breweries", href: "/best-breweries-in-springfield-mo/" },
       { label: "Food & Drink", href: "/food-and-drink-springfield-mo/" },
-      { label: "Grow Your Business", href: "/small-business-success/" },
     ]);
   });
 
