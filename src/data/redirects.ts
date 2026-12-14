@@ -54,8 +54,25 @@ function retiredBusiness(): Record<string, string> {
   };
 }
 
+/**
+ * Old links that used to land on a retired business page, but whose visitor wants something
+ * other than SEO help: local business stories (a person looking for that neighbor), and the
+ * free-book / consultation offers that no longer exist. Home serves them better.
+ */
+const RETIRED_SOURCE_HOME = new Set([
+  "stephen-driscoll-the-uniform-broker",
+  "stephen-driscoll-launches-from-sgf",
+  "001-hannah-vale",
+  "hannah",
+  "free-book",
+  "book",
+  "reviews-scan",
+]);
+
 /** A redirect that pointed at a retired business page now points where that page went (no chains). */
-function finalDestination(dest: string): string {
+function finalDestination(dest: string, source = ""): string {
+  const sourceSlug = source.replace(/^\/+|\/+$/g, "");
+  if (RETIRED_SOURCE_HOME.has(sourceSlug) && retiredBusiness()[dest.split("?")[0].replace(/^\/+|\/+$/g, "")]) return "/";
   const [path] = dest.split("?");
   const slug = path.replace(/^\/+|\/+$/g, "");
   return retiredBusiness()[slug] ?? dest;
@@ -75,7 +92,7 @@ export function buildRedirects(): Redirect[] {
   const add = (source: string, destination: string, statusCode: 301 | 307 = 301) => {
     if (seen.has(source)) return;
     seen.add(source);
-    out.push({ source, destination: finalDestination(destination), statusCode });
+    out.push({ source, destination: finalDestination(destination, source), statusCode });
   };
 
   for (const [slug, dest] of Object.entries({ ...retiredTo, ...extraRetired })) {

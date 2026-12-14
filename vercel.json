@@ -24,12 +24,12 @@
     },
     {
       "source": "/stephen-driscoll-the-uniform-broker",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/stephen-driscoll-the-uniform-broker/",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -54,12 +54,12 @@
     },
     {
       "source": "/001-hannah-vale",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/001-hannah-vale/",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -74,32 +74,32 @@
     },
     {
       "source": "/hannah",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/hannah/",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/stephen-driscoll-launches-from-sgf",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/stephen-driscoll-launches-from-sgf/",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/free-book",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/free-book/",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -759,12 +759,12 @@
     },
     {
       "source": "/book",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 307
     },
     {
       "source": "/book/",
-      "destination": "/best-seo-in-springfield-mo/",
+      "destination": "/",
       "statusCode": 307
     },
     {
