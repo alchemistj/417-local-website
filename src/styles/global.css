@@ -427,7 +427,7 @@ a.month-num { display: inline-flex; align-items: center; justify-content: center
 .legal h3 { margin-top: 1.5rem; }
 .legal > * + * { margin-top: 1rem; }
 
-@media print { .site-header, .site-footer, .follow-band { display: none; } }
+@media print { .site-header, .site-footer, .follow-band, .picks { display: none; } }
 
 /* Best-of lists. Cards stack, and buttons stay at least 44px tall (the shared .btn is 48px). */
 .draft-bar {

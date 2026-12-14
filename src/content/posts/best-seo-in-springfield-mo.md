@@ -117,5 +117,3 @@ To audit their clients' results, we looked at reviews and backlinks, using the s
 Now that you know about some of the best SEO companies in Springfield, the next step is to reach out.
 
 Each of these locally owned businesses would be glad to hear from you and discuss your needs. Pick up the phone, fill out a contact form or schedule a consultation with one or all of them.
-
-If you're also building your local presence, see our guide to [small business success](/small-business-success/), and our list of [Springfield citation services](/best-citation-services-in-springfield/).
