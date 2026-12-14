@@ -10,6 +10,7 @@ import { WEEKEND_CITY_SLUGS, isReservedEventSlug } from "../src/lib/eventPaths";
 import { NOINDEX_EVENT_CATEGORIES, eventSchema, type EventData } from "../src/lib/eventSchema";
 import { buildRoutes } from "../src/lib/routes";
 import { DIST_DIR } from "./helpers/posts";
+import { EVENT_PAGES_INDEXED } from "../src/lib/events";
 
 const wednesday = new Date("2026-11-25T23:00:00Z"); // Wed Nov 25, 2026, 5 PM Chicago
 
@@ -87,7 +88,7 @@ describe("thin pages stay out of Google", () => {
 
   it("marks an ended event page noindex and an upcoming one indexable", () => {
     expect(find("/events/springfield/passed-show-2026-11-10/")).toMatchObject({ indexable: false });
-    expect(find("/events/springfield/upcoming-show-2026-11-28/")).toMatchObject({ indexable: true });
+    expect(find("/events/springfield/upcoming-show-2026-11-28/")).toMatchObject({ indexable: EVENT_PAGES_INDEXED });
   });
 
   it("marks every dated day page noindex", () => {
@@ -108,7 +109,8 @@ describe("thin pages stay out of Google", () => {
     expect(sitemap).not.toContain("/events/springfield/passed-show-2026-11-10/");
     expect(sitemap).not.toContain("/events/springfield/film/");
     expect(sitemap).not.toContain("/events/springfield/2026-11-28/");
-    expect(sitemap).toContain("/events/springfield/upcoming-show-2026-11-28/");
+    if (EVENT_PAGES_INDEXED) expect(sitemap).toContain("/events/springfield/upcoming-show-2026-11-28/");
+    else expect(sitemap).not.toContain("/events/springfield/upcoming-show-2026-11-28/");
   });
 });
 

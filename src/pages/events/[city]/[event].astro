@@ -55,7 +55,7 @@ import {
   relatedUpcoming,
   sourceCredit,
 } from "../../../lib/eventPage";
-import { isIndexableEvent, isUpcoming, placeName, primaryCategory } from "../../../lib/events";
+import { EVENT_PAGES_INDEXED, isIndexableEvent, isUpcoming, placeName, primaryCategory } from "../../../lib/events";
 import { getAllSiteEvents, getRecurring, getSiteEvents } from "../../../lib/loadEvents";
 import { recurringOnDate } from "../../../lib/recurring";
 import { absoluteUrl } from "../../../lib/site";
@@ -246,7 +246,7 @@ const outbound = (href: string) => href.startsWith("http");
     titleBand={false}
     crumbs={crumbs}
     chips={eventChips(city, allEvents, now, "")}
-    noindex={!isIndexableEvent(event, now) || !allEvents.some((listed) => listed.id === event.id)}
+    noindex={!EVENT_PAGES_INDEXED || !isIndexableEvent(event, now) || !allEvents.some((listed) => listed.id === event.id)}
     ogImagePath={eventCardImagePath(event)}
     jsonLd={[eventJsonLd(event)]}
   >
