@@ -300,11 +300,13 @@ const key = FORM_KEYS.eventsSignup;
       await sendPrefs(step3);
     });
 
-    for (const form of [step2, step3]) {
-      form.querySelector<HTMLButtonElement>("[data-skip]")?.addEventListener("click", () => {
-        show(thanks, thanks.querySelector<HTMLElement>("[data-step-title]"));
-      });
-    }
+    step2.querySelector<HTMLButtonElement>("[data-skip]")?.addEventListener("click", () => {
+      show(thanks, thanks.querySelector<HTMLElement>("[data-step-title]"));
+    });
+    // Skip on step 3 still saves the boxes checked on step 2 (step 2 has no business fields).
+    step3.querySelector<HTMLButtonElement>("[data-skip]")?.addEventListener("click", () => {
+      void sendPrefs(step2);
+    });
   }
 
   document.querySelectorAll<HTMLElement>("[data-weekend-picks]").forEach(bind);
