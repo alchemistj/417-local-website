@@ -284,8 +284,9 @@ describe.skipIf(!built)("built site", () => {
   });
 
   it("drops the retired free-book paragraph and keeps the food-truck crop", () => {
-    const success = pages.find((p) => p.route === "/small-business-success/")?.html ?? "";
-    expect(success.toLowerCase()).not.toContain("free book");
+    expect(pages.find((p) => p.route === "/small-business-success/")).toBeUndefined();
+    expect(pages.find((p) => p.route === "/get-started/")).toBeUndefined();
+    expect(pages.filter((p) => p.html.toLowerCase().includes("free book")).map((p) => p.route)).toEqual([]);
     for (const route of ["/", "/food-and-drink-springfield-mo/", "/best-food-trucks-in-springfield-mo/"]) {
       expect(pages.find((p) => p.route === route)?.html ?? "", route).toContain("--hero-pos: center 20%");
     }
@@ -327,7 +328,7 @@ describe.skipIf(!built)("built site", () => {
   });
 
   it("renders landing pages without an Updated line or a top photo, and articles with both", () => {
-    for (const slug of ["best-things-to-do-in-springfield-mo", "small-business-success"]) {
+    for (const slug of ["best-things-to-do-in-springfield-mo"]) {
       const html = pages.find((p) => p.route === `/${slug}/`)?.html ?? "";
       expect(html, slug).not.toMatch(/class="byline"|class="article-top"/);
     }

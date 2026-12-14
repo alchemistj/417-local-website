@@ -13,7 +13,7 @@ describe("Vercel redirect routes", () => {
 
   it("matches retired pages with and without the trailing slash", () => {
     expect(match("/001-hannah-vale")?.status).toBe(301);
-    expect(match("/001-hannah-vale/")?.headers.Location).toBe("/small-business-success/");
+    expect(match("/001-hannah-vale/")?.headers.Location).toBe("/best-seo-in-springfield-mo/");
   });
 
   it("keeps old short links as 307s to their original targets", () => {

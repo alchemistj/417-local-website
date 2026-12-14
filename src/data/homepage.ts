@@ -50,12 +50,6 @@ export const HOME_SECTIONS: HomeSection[] = [
     slugs: ["busiek-state-forest-and-wildlife-area", "berry-farms-sw-mo", "best-parks-in-springfield-mo"],
     seeAll: { label: "More parks and trails", href: "/best-parks-in-springfield-mo/" },
   },
-  {
-    id: "small-business",
-    heading: "Small Business",
-    slugs: ["small-business-success", "best-seo-in-springfield-mo"],
-    seeAll: { label: "More for small business", href: "/small-business-success/" },
-  },
 ];
 
 /** The Events tile: not an article, so it is plain data. */
@@ -65,7 +59,6 @@ export const HOME_EVENTS_TILE = {
   links: [
     { label: "Things to do in Springfield this weekend", href: "/events/springfield/this-weekend/" },
     { label: "All events", href: "/events/" },
-    { label: "Springfield business events", href: "/business-events/springfield-mo/" },
     { label: "Submit your event", href: "/submit-your-event/" },
   ],
 };

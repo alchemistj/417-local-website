@@ -64,8 +64,8 @@ describe("buildLeadBody", () => {
   });
 
   it("uses the agreed site and form keys", () => {
-    expect(SITE_KEY).toBe("417local");
-    expect(FORM_KEYS).toEqual({ contact: "contact", submitEvent: "submit-event" });
+    expect(SITE_KEY).toBe("local-417-website");
+    expect(FORM_KEYS).toEqual({ contact: "contact", submitEvent: "submit-event", eventsSignup: "events-signup" });
   });
 });
 
