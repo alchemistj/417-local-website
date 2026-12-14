@@ -32,7 +32,51 @@ const extraRetired: Record<string, string> = {
   "author/team": "/blog/",
   // The events plugin's booking page. /events/ itself is a real page now.
   "events/my-bookings": "/events/",
+  ...retiredBusiness(),
 };
+
+/**
+ * Dec 13 2026 (Josh): 417 Local is a family things-to-do site. The old small-business guides
+ * and the reviews consultation page are retired. None had real traffic in 16 months of Search
+ * Console (most clicks: 4). The guides go to the one business page Josh kept, SEO in Springfield.
+ */
+function retiredBusiness(): Record<string, string> {
+  const seo = "/best-seo-in-springfield-mo/";
+  return {
+    "small-business-success": seo,
+    "get-more-small-business-reviews": seo,
+    "best-citation-services-in-springfield": seo,
+    "create-google-my-business-listing": seo,
+    "how-to-connect-site-to-google": seo,
+    "guest-post-sites": seo,
+    "building-small-business-websites": seo,
+    "get-started": "/",
+  };
+}
+
+/**
+ * Old links that used to land on a retired business page, but whose visitor wants something
+ * other than SEO help: local business stories (a person looking for that neighbor), and the
+ * free-book / consultation offers that no longer exist. Home serves them better.
+ */
+const RETIRED_SOURCE_HOME = new Set([
+  "stephen-driscoll-the-uniform-broker",
+  "stephen-driscoll-launches-from-sgf",
+  "001-hannah-vale",
+  "hannah",
+  "free-book",
+  "book",
+  "reviews-scan",
+]);
+
+/** A redirect that pointed at a retired business page now points where that page went (no chains). */
+function finalDestination(dest: string, source = ""): string {
+  const sourceSlug = source.replace(/^\/+|\/+$/g, "");
+  if (RETIRED_SOURCE_HOME.has(sourceSlug) && retiredBusiness()[dest.split("?")[0].replace(/^\/+|\/+$/g, "")]) return "/";
+  const [path] = dest.split("?");
+  const slug = path.replace(/^\/+|\/+$/g, "");
+  return retiredBusiness()[slug] ?? dest;
+}
 
 // Old WordPress image URLs that still earn impressions point to the article that used them.
 const imageRedirects: Record<string, string> = {
@@ -48,7 +92,7 @@ export function buildRedirects(): Redirect[] {
   const add = (source: string, destination: string, statusCode: 301 | 307 = 301) => {
     if (seen.has(source)) return;
     seen.add(source);
-    out.push({ source, destination, statusCode });
+    out.push({ source, destination: finalDestination(destination, source), statusCode });
   };
 
   for (const [slug, dest] of Object.entries({ ...retiredTo, ...extraRetired })) {

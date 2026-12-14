@@ -12,7 +12,7 @@ import { cityWeekendCopy, cityWeekendPage } from "../src/data/staticPages";
 import { WEEKEND_INTRO } from "../src/data/weekendCities";
 import { eventSectionRoutes, listedCategories } from "../src/lib/eventRoutes";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, eventCitySlug, eventPath } from "../src/lib/eventPaths";
-import { eventDescriptionBody, eventDisplayTitle } from "../src/lib/eventPage";
+import { eventDescriptionBody, eventDisplayTitle, eventHookText } from "../src/lib/eventPage";
 import { dedupeListings, isAdultNight, normalizedTitle } from "../src/lib/familyFilter";
 import { filterJunk } from "../src/lib/eventQuality";
 import { classifyEvent } from "../src/lib/eventTaxonomy";
@@ -119,7 +119,9 @@ describe.skipIf(!built)("built site", () => {
         const sameTitle = Boolean(here && there && here.title.trim().toLowerCase() === there.title.trim().toLowerCase());
         // Two classes can share a write-up once the date sentence is removed.
         const sameWriteup = Boolean(here && there && eventDescriptionBody(here) && eventDescriptionBody(here) === eventDescriptionBody(there));
-        expect(sameTitle || sameWriteup, `duplicate description on ${p.route} and ${previous}`).toBe(true);
+        // The meta description is the hook, so two dates of one show can share it.
+        const sameHook = Boolean(here && there && eventHookText(here) && eventHookText(here) === eventHookText(there));
+        expect(sameTitle || sameWriteup || sameHook, `duplicate description on ${p.route} and ${previous}`).toBe(true);
       } else {
         descriptions.set(desc as string, p.route);
       }
@@ -164,7 +166,7 @@ describe.skipIf(!built)("built site", () => {
 
   it("serves every kept article at its old slug", () => {
     const slugs = [...batch1, ...batch2, ...batch3, ...batch4].map((a) => a.slug);
-    const missing = slugs.filter((s) => !routeSet.has(`/${s}/`));
+    const missing = slugs.filter((s) => !RETIRED_SLUGS.includes(s) && !routeSet.has(`/${s}/`));
     expect(missing).toEqual([]);
   });
 
@@ -186,6 +188,27 @@ describe.skipIf(!built)("built site", () => {
       expect(p.html, p.route).not.toMatch(/<link[^>]+rel="stylesheet"/);
       expect(p.html, p.route).not.toMatch(/fonts\.googleapis\.com|rel="preload"/);
     }
+  });
+
+  it("shows one weekend picks opt-in on every page and drops the events inbox", () => {
+    for (const p of allPages) {
+      const markup = p.html.replace(/<script[\s\S]*?<\/script>/g, "");
+      expect(markup.match(/data-weekend-picks/g)?.length ?? 0, p.route).toBe(1);
+      expect(decode(markup), p.route).toContain("What's going on in the 417 this weekend?");
+      expect(markup, p.route).toContain("Picks arrive every Tuesday morning.");
+      expect(markup, p.route).toContain("Send me the picks");
+      expect(markup, p.route).toContain("Free. Unsubscribe anytime. We never sell your email.");
+      expect(markup, p.route).not.toContain("events-inbox");
+      expect(decode(markup), p.route).not.toContain("Get all new experiences delivered right to your inbox");
+      const picks = markup.indexOf("data-weekend-picks");
+      const footer = markup.indexOf("<footer");
+      expect(picks, p.route).toBeGreaterThan(-1);
+      expect(footer, p.route).toBeGreaterThan(picks);
+    }
+    const hub = pages.find((p) => p.route === "/events/")?.html ?? "";
+    const hubMarkup = hub.replace(/<script[\s\S]*?<\/script>/g, "");
+    expect(hubMarkup.indexOf("data-weekend-picks")).toBeLessThan(hubMarkup.indexOf('aria-label="Southwest Missouri cities"'));
+    expect(hubMarkup.slice(hubMarkup.indexOf('class="follow-band"'))).not.toContain("data-weekend-picks");
   });
 
   it("renders both forms in the server HTML with a honeypot and the agreed keys", () => {
@@ -248,9 +271,10 @@ describe.skipIf(!built)("built site", () => {
     const menu = header.match(/<details class="menu-mobile"[\s\S]*?<\/details>/)?.[0] ?? "";
     expect(desktop).toContain('href="/food-and-drink-springfield-mo/"');
     expect(desktop).toContain("Food &amp; Drink");
-    expect(desktop).toContain("Grow Your Business");
-    expect(menu).not.toContain("Grow Your Business");
-    expect(header).toMatch(/class="nav-cta-bar"[^>]*>[\s\S]*Grow Your Business/);
+    expect(desktop).toContain("Friday Night Picks");
+    expect(header).not.toContain("Grow Your Business");
+    expect(menu).not.toContain("Friday Night Picks");
+    expect(header).toMatch(/class="nav-cta-bar"[^>]*>[\s\S]*Friday Night Picks/);
     const footer = home.slice(home.indexOf("<footer"));
     const column = footer.split("Explore 417 Local")[1]?.split("<h2>")[0] ?? "";
     const links = [...column.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map((m) => ({
@@ -283,8 +307,10 @@ describe.skipIf(!built)("built site", () => {
   });
 
   it("drops the retired free-book paragraph and keeps the food-truck crop", () => {
-    const success = pages.find((p) => p.route === "/small-business-success/")?.html ?? "";
-    expect(success.toLowerCase()).not.toContain("free book");
+    expect(pages.find((p) => p.route === "/small-business-success/")).toBeUndefined();
+    expect(pages.find((p) => p.route === "/get-started/")).toBeUndefined();
+    // Event listings may mention a free book as a prize. The retired guide paragraph must stay gone everywhere else.
+    expect(pages.filter((p) => !p.route.startsWith("/events/") && p.html.toLowerCase().includes("free book")).map((p) => p.route)).toEqual([]);
     for (const route of ["/", "/food-and-drink-springfield-mo/", "/best-food-trucks-in-springfield-mo/"]) {
       expect(pages.find((p) => p.route === route)?.html ?? "", route).toContain("--hero-pos: center 20%");
     }
@@ -326,7 +352,7 @@ describe.skipIf(!built)("built site", () => {
   });
 
   it("renders landing pages without an Updated line or a top photo, and articles with both", () => {
-    for (const slug of ["best-things-to-do-in-springfield-mo", "small-business-success"]) {
+    for (const slug of ["best-things-to-do-in-springfield-mo"]) {
       const html = pages.find((p) => p.route === `/${slug}/`)?.html ?? "";
       expect(html, slug).not.toMatch(/class="byline"|class="article-top"/);
     }
@@ -373,8 +399,9 @@ describe.skipIf(!built)("built site", () => {
       expect(hub).toContain(`href="${eventPath(featured)}"`);
     }
     expect(hub).not.toContain('class="sw-picks"');
-    expect(hub).toContain("Get all new experiences delivered right to your inbox");
-    expect(hub).toContain('data-form-key="contact"');
+    expect(decode(hub)).toContain("What's going on in the 417 this weekend?");
+    expect(hub).toContain('data-form-key="events-signup"');
+    expect(hub).not.toContain("events-inbox");
     expect(hub).toMatch(/-webkit-line-clamp:2/);
     expect(hub).not.toMatch(/\.sw-pick\{[^}]*-webkit-line-clamp:1/);
     expect(hub).not.toContain('href="/events/this-weekend/"');

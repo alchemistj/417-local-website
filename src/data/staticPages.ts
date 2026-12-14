@@ -219,13 +219,6 @@ export const REBUILDING: StaticPageMeta = {
   indexable: false,
 };
 
-export const GET_STARTED: StaticPageMeta = {
-  path: "/get-started/",
-  title: "Get Started With a Reviews Consultation | 417 Local",
-  description: "Book a 30 minute call to see the roadmap for better reviews and more sales for your small business.",
-  label: "Get started",
-};
-
 export const STATIC_PAGES: StaticPageMeta[] = [
   HOME,
   BLOG,
@@ -238,6 +231,5 @@ export const STATIC_PAGES: StaticPageMeta[] = [
   TERMS,
   SUBMIT_EVENT,
   THANK_YOU,
-  GET_STARTED,
   REBUILDING,
 ];

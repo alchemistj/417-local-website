@@ -32,7 +32,6 @@ describe("category cleanup", () => {
       { label: "Parks", href: "/best-parks-in-springfield-mo/" },
       { label: "Breweries", href: "/best-breweries-in-springfield-mo/" },
       { label: "Food & Drink", href: "/food-and-drink-springfield-mo/" },
-      { label: "Grow Your Business", href: "/small-business-success/" },
     ]);
   });
 
@@ -60,9 +59,10 @@ describe("category cleanup", () => {
     expect(featured.length + rest.length).toBe(food.length);
   });
 
-  it("retires the free-book paragraph and sets the food-truck crop", () => {
+  it("retires the small-business guides (and their free-book opt-in) and sets the food-truck crop", () => {
     const success = readPosts().find((post) => post.slug === "small-business-success");
-    expect(success?.body.toLowerCase()).not.toContain("free book");
+    expect(success).toBeUndefined();
+    expect(readPosts().some((post) => post.body.toLowerCase().includes("free book"))).toBe(false);
     const trucks = readPosts().find((post) => post.slug === "best-food-trucks-in-springfield-mo");
     expect(trucks?.data.heroPosition).toBe("center 20%");
   });

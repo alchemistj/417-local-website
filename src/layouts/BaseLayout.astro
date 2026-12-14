@@ -5,6 +5,7 @@ import type { ImageMetadata } from "astro";
 import favicon from "../assets/brand/417-local-favicon.png";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import WeekendPicksOptin from "../components/WeekendPicksOptin.astro";
 import { ORGANIZATION, SITE_NAME, SITE_URL, absoluteUrl } from "../lib/site";
 
 interface Props {
@@ -22,9 +23,25 @@ interface Props {
   /** Full robots content. When set, replaces the noindex flag. Draft lists pass "noindex, nofollow". */
   robots?: string;
   jsonLd?: Record<string, unknown>[];
+  /**
+   * The compact weekend-picks band just above the footer.
+   * /events/ sets this false and renders the same component in its hero band.
+   */
+  showWeekendPicks?: boolean;
 }
 
-const { title, description, path, ogType = "website", ogImage, ogImagePath, noindex = false, robots, jsonLd = [] } = Astro.props;
+const {
+  title,
+  description,
+  path,
+  ogType = "website",
+  ogImage,
+  ogImagePath,
+  noindex = false,
+  robots,
+  jsonLd = [],
+  showWeekendPicks = true,
+} = Astro.props;
 
 const canonical = absoluteUrl(path);
 const icon32 = await getImage({ src: favicon, width: 48, height: 48, format: "png" });
@@ -106,12 +123,14 @@ const graphs = [{ "@context": "https://schema.org", "@graph": [organization, web
         <slot name="hero-photo" />
         <Header currentPath={path} />
         <main id="main"><slot /></main>
+        {showWeekendPicks && <WeekendPicksOptin />}
         <Footer />
       </div>
     ) : (
       <>
         <Header currentPath={path} />
         <main id="main"><slot /></main>
+        {showWeekendPicks && <WeekendPicksOptin />}
         <Footer />
       </>
     )}

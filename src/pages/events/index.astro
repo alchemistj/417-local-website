@@ -9,8 +9,7 @@ import { eventDisplayTitle } from "../../lib/eventPage";
 import { WEEKEND_CITY_SLUGS, cityDisplayName, cityWeekendPath, eventPath } from "../../lib/eventPaths";
 import { getRecurring, getSiteEvents } from "../../lib/loadEvents";
 import EventList from "../../components/EventList.astro";
-import LeadForm from "../../components/LeadForm.astro";
-import { FORM_KEYS } from "../../lib/formsLead";
+import WeekendPicksOptin from "../../components/WeekendPicksOptin.astro";
 import { inlineHeroAvif } from "../../lib/heroPhoto";
 
 const now = new Date();
@@ -38,17 +37,6 @@ const cards = WEEKEND_CITY_SLUGS.map((city) => {
     weekend: cityWeekendPath(city),
   };
 });
-const signupFields = [
-  { name: "name", label: "Name", value: "Events subscriber", hidden: true },
-  { name: "email", label: "Email", type: "email" as const, required: true, autocomplete: "email" },
-  {
-    name: "message",
-    label: "Message",
-    type: "textarea" as const,
-    value: "Please email new Southwest Missouri experiences.",
-    hidden: true,
-  },
-];
 ---
 
 <EventsLayout
@@ -57,18 +45,16 @@ const signupFields = [
   intro={intro}
   photoHero={photo}
   crumbs={[{ name: "Home", path: "/" }, { name: "Events", path: "/events/" }]}
+  showWeekendPicks={false}
 >
-  <div class="events-signup" slot="band">
-    <p class="events-signup-title">Get all new experiences delivered right to your inbox</p>
-    <LeadForm id="events-inbox" formKey={FORM_KEYS.contact} fields={signupFields} submitLabel="Sign up" />
-  </div>
+  <WeekendPicksOptin variant="hero" slot="band" />
   <nav class="sw-cities" aria-label="Southwest Missouri cities">
     {cards.map((card) => (
       <article class:list={["sw-card", card.city === "springfield" && "sw-lead"]}>
         <h2>{card.name}</h2>
         {card.featured.length > 0 ? card.featured.map((event) => (
           <p class="sw-feature"><a href={eventPath(event)}>{eventDisplayTitle(event)}</a></p>
-        )) : <p class="sw-feature">Nothing listed yet.</p>}
+        )) : <p class="sw-feature">{card.count > 0 ? "Nothing listed for this weekend yet." : "Nothing listed yet."}</p>}
         <p class="sw-count">{card.count} {card.count === 1 ? "event" : "events"} in the next 4 weeks</p>
         <div class="sw-go">
           <a class="btn" href={card.weekend}>This weekend</a>
@@ -105,12 +91,6 @@ const signupFields = [
   .events-hub-hero .lead{margin-top:.75rem}
   .events-hub-hero .crumbs [aria-current=page]{text-decoration:none}
   .events-hub-hero .crumbs li+li:before{color:#fff}
-  .events-signup{max-width:34rem;margin:1rem auto 0;padding:.85rem 1rem;border-radius:12px;background:#fff;color:var(--ink);text-align:left}
-  .events-signup-title{margin:0 0 .65rem;font-weight:700;line-height:1.35}
-  .events-signup .lead-form{display:flex;flex-wrap:wrap;gap:.55rem;align-items:flex-end}
-  .events-signup .lead-form>div:has(input[type=email]){flex:1 1 12rem}
-  .events-signup .lead-form .btn{width:auto}
-  .events-signup .form-status{flex:1 1 100%}
   .sw-cities{display:grid;gap:.75rem;margin:0;text-align:left}
   .sw-card{display:flex;flex-direction:column;align-self:start;min-width:0;padding:.9rem;border:1px solid var(--line);border-radius:12px;background:#fff}
   .sw-cities h2{margin:0;color:var(--ink);font-size:1.2rem;font-weight:700;line-height:1.15}
@@ -123,7 +103,6 @@ const signupFields = [
   .sw-go .btn{width:100%}
   .sw-secondary{background:#fff;color:var(--blue)}
   .sw-secondary:hover{background:var(--tint);color:var(--blue-deep)}
-  @media(max-width:559px){.events-signup .lead-form>div:has(.btn),.events-signup .lead-form .btn{width:100%;flex:1 1 100%}}
   @media(min-width:720px){
     .sw-cities{grid-template-columns:1.15fr 1fr 1fr}
     .sw-lead h2{font-size:1.7rem}

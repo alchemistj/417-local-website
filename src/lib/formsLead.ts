@@ -5,11 +5,13 @@
 
 export const LEAD_URL = "https://forms.fluidframemarketing.com/api/lead";
 
-// TODO(Josh): confirm siteKey "417local" and the form keys "contact" / "submit-event" are registered in
-// Central Forms, and that https://417local.com is on each destination's origin allow-list.
+// Registered in Central Forms by ff-contact-and-forms-filtering PR 81 (migration
+// schema-migration-417-local-graph-20261213.sql): client local-417, site local-417-website,
+// forms contact / submit-event / events-signup, production origin https://417local.com only.
+// Catalog keys must start with a letter, so the site key is not "417local".
 // The apex 417local.com is canonical (www redirects to it in vercel.json), so only the apex posts.
-export const SITE_KEY = "417local";
-export const FORM_KEYS = { contact: "contact", submitEvent: "submit-event" } as const;
+export const SITE_KEY = "local-417-website";
+export const FORM_KEYS = { contact: "contact", submitEvent: "submit-event", eventsSignup: "events-signup" } as const;
 export const PROD_HOSTS = ["417local.com"];
 export const REQUEST_TIMEOUT_MS = 45_000;
 

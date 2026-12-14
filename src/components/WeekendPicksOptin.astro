@@ -1,0 +1,317 @@
+---
+/**
+ * 3-step weekend picks opt-in. Words come from PICKS_COPY (docs/specs/weekend-picks-optin.md).
+ * `hero` sits in the /events/ band. `footer` is the band just above the footer.
+ * Step 1 works as the visible form without JavaScript; later steps need the script.
+ */
+import { FORM_KEYS } from "../lib/formsLead";
+import { PICKS_COPY, PICK_INTERESTS, PICK_ROLES } from "../lib/weekendPicksOptin";
+
+interface Props {
+  variant?: "footer" | "hero";
+}
+const { variant = "footer" } = Astro.props;
+const key = FORM_KEYS.eventsSignup;
+---
+
+<section
+  class:list={["picks", variant === "hero" && "picks-hero"]}
+  data-weekend-picks
+  aria-label={PICKS_COPY.step1Headline}
+>
+  <div class:list={[variant === "footer" && "container", "picks-box"]}>
+    <form class="lead-form" id="weekend-picks-1" data-lead-step="1" data-form-key={key} method="post" action="#" novalidate>
+      <p class="picks-h" tabindex="-1" data-step-title>{PICKS_COPY.step1Headline}</p>
+      <p class="picks-muted">{PICKS_COPY.step1Subhead}</p>
+      <div>
+        <label for="weekend-picks-email">{PICKS_COPY.emailLabel}</label>
+        <input id="weekend-picks-email" type="email" name="email" required autocomplete="email" maxlength="320" />
+      </div>
+      <div class="hp-field" aria-hidden="true">
+        <label for="weekend-picks-1-website_url">Leave this field empty</label>
+        <input id="weekend-picks-1-website_url" type="text" name="website_url" tabindex="-1" autocomplete="off" />
+      </div>
+      <p class="form-loading" data-form-loading>Form loading...</p>
+      <noscript><p class="form-status" data-state="error">This form needs JavaScript to send. Please turn it on and reload the page.</p></noscript>
+      <div class="picks-actions">
+        <button class="btn" type="submit" disabled data-submit>{PICKS_COPY.step1Button}</button>
+      </div>
+      <p class="picks-muted">{PICKS_COPY.trust}</p>
+    </form>
+
+    <form class="lead-form" id="weekend-picks-2" data-lead-step="2" data-form-key={key} method="post" action="#" novalidate hidden>
+      <p class="picks-h" tabindex="-1" data-step-title>{PICKS_COPY.step2Title}</p>
+      <fieldset>
+        <legend>{PICKS_COPY.interestLegend}</legend>
+        <ul class="picks-checks">
+          {PICK_INTERESTS.map((label) => (
+            <li>
+              <label>
+                <input type="checkbox" name="interest" value={label} />
+                <span>{label}</span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      </fieldset>
+      <fieldset>
+        <legend>{PICKS_COPY.roleLegend}</legend>
+        <ul class="picks-checks">
+          {PICK_ROLES.map((label) => (
+            <li>
+              <label>
+                <input type="checkbox" name="interest" value={label} />
+                <span>{label}</span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      </fieldset>
+      <div>
+        <label for="weekend-picks-name">{PICKS_COPY.firstNameLabel}</label>
+        <input id="weekend-picks-name" type="text" name="first_name" autocomplete="given-name" maxlength="200" />
+      </div>
+      <div class="hp-field" aria-hidden="true">
+        <label for="weekend-picks-2-website_url">Leave this field empty</label>
+        <input id="weekend-picks-2-website_url" type="text" name="website_url" tabindex="-1" autocomplete="off" />
+      </div>
+      <div class="picks-actions">
+        <button class="btn" type="submit">{PICKS_COPY.finish}</button>
+        <button class="btn picks-skip" type="button" data-skip>{PICKS_COPY.skip}</button>
+      </div>
+    </form>
+
+    <form class="lead-form" id="weekend-picks-3" data-lead-step="3" data-form-key={key} method="post" action="#" novalidate hidden>
+      <div data-owner hidden>
+        <p class="picks-h" tabindex="-1" data-step-title>{PICKS_COPY.ownerTitle}</p>
+        <div>
+          <label for="weekend-picks-biz">{PICKS_COPY.businessNameLabel}</label>
+          <input id="weekend-picks-biz" type="text" name="business_name" autocomplete="organization" maxlength="200" data-detail="business_name" />
+        </div>
+        <div>
+          <label for="weekend-picks-site">{PICKS_COPY.businessWebsiteLabel}</label>
+          <!-- type=url, no pattern: a bare domain is accepted and sent as typed. novalidate skips the browser URL check. -->
+          <input id="weekend-picks-site" type="url" name="business_website" autocomplete="url" maxlength="2000" />
+        </div>
+        <p class="picks-muted">{PICKS_COPY.ownerLine}</p>
+      </div>
+      <div data-maker hidden>
+        <p class="picks-h" tabindex="-1" data-step-title>{PICKS_COPY.makerTitle}</p>
+        <div>
+          <label for="weekend-picks-make">{PICKS_COPY.makerWhatLabel}</label>
+          <input id="weekend-picks-make" type="text" name="maker_what" maxlength="2000" data-detail="maker_what" />
+        </div>
+        <div>
+          <label for="weekend-picks-link">{PICKS_COPY.makerLinkLabel}</label>
+          <input id="weekend-picks-link" type="url" name="maker_link" autocomplete="url" maxlength="2000" />
+        </div>
+        <p class="picks-muted">{PICKS_COPY.makerLine}</p>
+      </div>
+      <div class="hp-field" aria-hidden="true">
+        <label for="weekend-picks-3-website_url">Leave this field empty</label>
+        <input id="weekend-picks-3-website_url" type="text" name="website_url" tabindex="-1" autocomplete="off" />
+      </div>
+      <div class="picks-actions">
+        <button class="btn" type="submit">{PICKS_COPY.finish}</button>
+        <button class="btn picks-skip" type="button" data-skip>{PICKS_COPY.skip}</button>
+      </div>
+    </form>
+
+    <div data-lead-step="thanks" hidden>
+      <p class="picks-h" tabindex="-1" data-step-title>{PICKS_COPY.thanks}</p>
+    </div>
+    <p class="form-status" role="status" aria-live="polite" data-picks-status></p>
+    <p class="picks-muted" data-picks-preview hidden>{PICKS_COPY.previewNote}</p>
+  </div>
+</section>
+
+<style is:global>
+  .picks { color: var(--ink); text-align: left; }
+  .picks-hero { box-sizing: border-box; max-width: 34rem; margin: 1rem auto 0; padding: 0.85rem 1rem; border-radius: 12px; background: #fff; }
+  .picks:not(.picks-hero) { background: var(--tint); padding-block: 0.85rem; }
+  .picks-box { max-width: 34rem; margin-inline: auto; }
+  .picks-h { margin: 0; font-size: 1.05rem; font-weight: 700; line-height: 1.3; }
+  .picks-muted { margin: 0; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+  .picks .lead-form { gap: 0.55rem; }
+  .picks .form-status { min-height: 0; }
+  .picks fieldset { margin: 0; border: 0; padding: 0; min-inline-size: 0; }
+  .picks legend { padding: 0; font-weight: 700; }
+  .picks-checks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0.75rem; }
+  .picks .picks-checks label { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; margin: 0; font-weight: 400; }
+  .picks-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .picks .picks-skip { background: var(--white); color: var(--blue); }
+  .picks .picks-skip:hover { background: var(--tint); color: var(--blue-deep); }
+  .picks [hidden] { display: none !important; }
+  .picks [data-owner], .picks [data-maker] { display: grid; gap: 0.55rem; }
+  .picks [data-owner]:not([hidden]) + [data-maker]:not([hidden]) { margin-top: 1.25rem; }
+</style>
+
+<script>
+  import { submitLead, type AttemptState } from "../lib/formsLead";
+  import {
+    missingDetail,
+    outcomeFor,
+    preferencesLead,
+    showsMaker,
+    showsOwner,
+    step1Lead,
+    wantsDetail,
+  } from "../lib/weekendPicksOptin";
+
+  const SENDING = "Sending...";
+  const DETAIL_MESSAGES = {
+    business_name: "Please add your business name.",
+    maker_what: "Please tell us what you make or sell.",
+  } as const;
+
+  function fieldValue(form: HTMLFormElement, name: string): string {
+    const el = form.elements.namedItem(name);
+    return el instanceof HTMLInputElement ? el.value : "";
+  }
+
+  function honeypot(form: HTMLFormElement): string {
+    return fieldValue(form, "website_url");
+  }
+
+  function bind(root: HTMLElement) {
+    const step1 = root.querySelector<HTMLFormElement>('[data-lead-step="1"]')!;
+    const step2 = root.querySelector<HTMLFormElement>('[data-lead-step="2"]')!;
+    const step3 = root.querySelector<HTMLFormElement>('[data-lead-step="3"]')!;
+    const thanks = root.querySelector<HTMLElement>('[data-lead-step="thanks"]')!;
+    const status = root.querySelector<HTMLElement>("[data-picks-status]")!;
+    const preview = root.querySelector<HTMLElement>("[data-picks-preview]")!;
+    const panels = [step1, step2, step3, thanks];
+    const step1State: AttemptState = { attemptId: null };
+    const prefsState: AttemptState = { attemptId: null };
+    const startedAt = Date.now();
+    const submitBtn = step1.querySelector<HTMLButtonElement>("[data-submit]")!;
+
+    let email = "";
+    let interests: string[] = [];
+    let firstName = "";
+
+    const setStatus = (text: string, kind: "error" | "") => {
+      status.textContent = text;
+      if (kind) status.dataset.state = kind;
+      else delete status.dataset.state;
+    };
+
+    const deps = (state: AttemptState) => ({
+      fetchImpl: fetch.bind(window),
+      newId: () => crypto.randomUUID(),
+      now: () => Date.now(),
+      env: {
+        hostname: location.hostname,
+        href: location.href,
+        search: location.search,
+        referrer: document.referrer,
+      },
+      state,
+    });
+
+    const show = (panel: HTMLElement, focus: HTMLElement | null) => {
+      for (const el of panels) el.hidden = el !== panel;
+      setStatus("", "");
+      focus?.focus();
+    };
+
+    const rememberPreview = (previewNote: boolean) => {
+      if (previewNote) preview.hidden = false;
+    };
+
+    submitBtn.disabled = false;
+    step1.querySelector("[data-form-loading]")?.remove();
+
+    step1.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const emailInput = step1.querySelector<HTMLInputElement>('input[type="email"]')!;
+      if (!emailInput.reportValidity()) return;
+      submitBtn.disabled = true;
+      setStatus(SENDING, "");
+      const result = await submitLead(step1Lead(emailInput.value, honeypot(step1)), startedAt, deps(step1State));
+      const outcome = outcomeFor(result.kind);
+      if (outcome.action === "advance") {
+        email = emailInput.value;
+        rememberPreview(outcome.preview);
+        show(step2, step2.querySelector<HTMLElement>("[data-step-title]"));
+        return;
+      }
+      setStatus(outcome.message, "error");
+      submitBtn.disabled = false;
+    });
+
+    const sendPrefs = async (form: HTMLFormElement) => {
+      const buttons = [...form.querySelectorAll<HTMLButtonElement>("button")];
+      for (const button of buttons) button.disabled = true;
+      setStatus(SENDING, "");
+      const result = await submitLead(
+        preferencesLead(
+          {
+            email,
+            firstName,
+            interests,
+            businessName: fieldValue(form, "business_name"),
+            businessWebsite: fieldValue(form, "business_website"),
+            makerWhat: fieldValue(form, "maker_what"),
+            makerLink: fieldValue(form, "maker_link"),
+          },
+          honeypot(form),
+        ),
+        startedAt,
+        deps(prefsState),
+      );
+      const outcome = outcomeFor(result.kind);
+      if (outcome.action === "advance") {
+        rememberPreview(outcome.preview);
+        show(thanks, thanks.querySelector<HTMLElement>("[data-step-title]"));
+        return;
+      }
+      setStatus(outcome.message, "error");
+      for (const button of buttons) button.disabled = false;
+    };
+
+    step2.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      interests = [...step2.querySelectorAll<HTMLInputElement>('input[name="interest"]:checked')].map((el) => el.value);
+      firstName = fieldValue(step2, "first_name");
+      if (wantsDetail(interests)) {
+        const owner = step3.querySelector<HTMLElement>("[data-owner]")!;
+        const maker = step3.querySelector<HTMLElement>("[data-maker]")!;
+        owner.hidden = !showsOwner(interests);
+        maker.hidden = !showsMaker(interests);
+        const title = (owner.hidden ? maker : owner).querySelector<HTMLElement>("[data-step-title]");
+        show(step3, title);
+        return;
+      }
+      await sendPrefs(step2);
+    });
+
+    step3.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const gap = missingDetail({
+        interests,
+        businessName: fieldValue(step3, "business_name"),
+        makerWhat: fieldValue(step3, "maker_what"),
+      });
+      step3.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+      if (gap) {
+        const field = step3.querySelector<HTMLInputElement>(`[data-detail="${gap}"]`);
+        field?.setAttribute("aria-invalid", "true");
+        setStatus(DETAIL_MESSAGES[gap], "error");
+        field?.focus();
+        return;
+      }
+      await sendPrefs(step3);
+    });
+
+    step2.querySelector<HTMLButtonElement>("[data-skip]")?.addEventListener("click", () => {
+      show(thanks, thanks.querySelector<HTMLElement>("[data-step-title]"));
+    });
+    // Skip on step 3 still saves the boxes checked on step 2 (step 2 has no business fields).
+    step3.querySelector<HTMLButtonElement>("[data-skip]")?.addEventListener("click", () => {
+      void sendPrefs(step2);
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>("[data-weekend-picks]").forEach(bind);
+</script>

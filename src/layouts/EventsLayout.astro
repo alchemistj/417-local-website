@@ -57,6 +57,11 @@ interface Props {
   noindex?: boolean;
   /** Extra JSON-LD graphs, after the breadcrumb. The event page passes the Event node. */
   jsonLd?: Record<string, unknown>[];
+  /**
+   * Footer weekend-picks band. The events hub turns this off and places the same
+   * component in the hero band so the page shows one signup.
+   */
+  showWeekendPicks?: boolean;
 }
 const {
   meta,
@@ -76,6 +81,7 @@ const {
   ogImagePath,
   noindex = false,
   jsonLd = [],
+  showWeekendPicks = true,
 } = Astro.props;
 const paragraphs = typeof intro === "string" ? [intro] : intro;
 const customBody = Astro.slots.has("default");
@@ -99,6 +105,7 @@ const crumbLd = {
   ogImagePath={ogImagePath}
   noindex={noindex}
   jsonLd={[crumbLd, ...jsonLd]}
+  showWeekendPicks={showWeekendPicks}
 >
   {Astro.slots.has("top") && (
     <section class="band band-top">

@@ -24,12 +24,12 @@
     },
     {
       "source": "/stephen-driscoll-the-uniform-broker",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/stephen-driscoll-the-uniform-broker/",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -54,72 +54,72 @@
     },
     {
       "source": "/001-hannah-vale",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/001-hannah-vale/",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/review-management",
-      "destination": "/get-more-small-business-reviews/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 301
     },
     {
       "source": "/review-management/",
-      "destination": "/get-more-small-business-reviews/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 301
     },
     {
       "source": "/hannah",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/hannah/",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/stephen-driscoll-launches-from-sgf",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/stephen-driscoll-launches-from-sgf/",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/free-book",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/free-book/",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 301
     },
     {
       "source": "/free-traffic-hack",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 301
     },
     {
       "source": "/free-traffic-hack/",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 301
     },
     {
       "source": "/seo-checklist",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 301
     },
     {
       "source": "/seo-checklist/",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 301
     },
     {
@@ -230,6 +230,86 @@
     {
       "source": "/events/my-bookings/",
       "destination": "/events/",
+      "statusCode": 301
+    },
+    {
+      "source": "/small-business-success",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/get-more-small-business-reviews",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/get-more-small-business-reviews/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-citation-services-in-springfield",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/best-citation-services-in-springfield/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/create-google-my-business-listing",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/create-google-my-business-listing/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-connect-site-to-google",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-connect-site-to-google/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/guest-post-sites",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/guest-post-sites/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/building-small-business-websites",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/building-small-business-websites/",
+      "destination": "/best-seo-in-springfield-mo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/get-started",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/get-started/",
+      "destination": "/",
       "statusCode": 301
     },
     {
@@ -549,12 +629,12 @@
     },
     {
       "source": "/seo",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 307
     },
     {
       "source": "/seo/",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 307
     },
     {
@@ -679,12 +759,12 @@
     },
     {
       "source": "/book",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 307
     },
     {
       "source": "/book/",
-      "destination": "/small-business-success/",
+      "destination": "/",
       "statusCode": 307
     },
     {
@@ -769,12 +849,12 @@
     },
     {
       "source": "/grow",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 307
     },
     {
       "source": "/grow/",
-      "destination": "/small-business-success/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 307
     },
     {
@@ -829,12 +909,12 @@
     },
     {
       "source": "/reviews-scan",
-      "destination": "/get-started/?utm_source=josh&utm_medium=url",
+      "destination": "/",
       "statusCode": 307
     },
     {
       "source": "/reviews-scan/",
-      "destination": "/get-started/?utm_source=josh&utm_medium=url",
+      "destination": "/",
       "statusCode": 307
     },
     {
@@ -869,12 +949,12 @@
     },
     {
       "source": "/gmb",
-      "destination": "/create-google-my-business-listing/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 307
     },
     {
       "source": "/gmb/",
-      "destination": "/create-google-my-business-listing/",
+      "destination": "/best-seo-in-springfield-mo/",
       "statusCode": 307
     },
     {

@@ -17,7 +17,8 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "This Weekend", href: "/events/springfield/this-weekend/" },
   { label: "Events", href: "/events/" },
   { label: "Blog", href: "/blog/" },
-  { label: "Grow Your Business", href: "/small-business-success/", requiresPost: "small-business-success", cta: true },
+  // Was "Grow Your Business" (Josh, Dec 13 2026: a business pitch felt off on every event page).
+  { label: "Friday Night Picks", href: "/friday-night/", cta: true },
 ];
 
 /** Footer column of the pages that rank. Replaces the old category archive list. */
@@ -28,7 +29,6 @@ export const EXPLORE_LINKS: { label: string; href: string }[] = [
   { label: "Parks", href: "/best-parks-in-springfield-mo/" },
   { label: "Breweries", href: "/best-breweries-in-springfield-mo/" },
   { label: "Food & Drink", href: "/food-and-drink-springfield-mo/" },
-  { label: "Grow Your Business", href: "/small-business-success/" },
 ];
 
 export const FOOTER_LINKS: { label: string; href: string }[] = [
