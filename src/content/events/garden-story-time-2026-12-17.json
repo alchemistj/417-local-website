@@ -3,9 +3,9 @@
   "slug": "garden-story-time",
   "title": "Garden Story Time",
   "seo_title": "Garden Story Time at Springfield Botanical Gardens",
-  "description": "Listen to stories read aloud in a garden setting. It is for all ages, so the whole family can go together.",
+  "description": "Settle in for story time among the plants and paths of the botanical gardens. It is set up for all ages, so kids and the grown-ups with them can listen together.",
   "display_title": "Garden Story Time",
-  "hook": null,
+  "hook": "Listen to stories outdoors among the garden plants, with a session that works for kids of all ages and the adults who bring them.",
   "suits": "whole_family",
   "start": "2026-12-17T16:00:00+00:00",
   "end": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.parkboard.org/Calendar.aspx?EID=9758"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "garden-story-time-2026-12-17",
   "city_slug": "springfield",
   "path": "/events/springfield/garden-story-time-2026-12-17/",

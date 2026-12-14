@@ -3,10 +3,10 @@
   "slug": "how-the-grinch-stole-breakfast",
   "title": "How the Grinch Stole Breakfast",
   "seo_title": "How the Grinch Stole Breakfast",
-  "description": "A Grinch-themed holiday breakfast hosted as a business networking event, so you can meet other local professionals over the morning meal. It runs for four hours, with people free to come and go.",
+  "description": "A Grinch-themed breakfast with breakfast favorites, holiday cheer, photo opportunities, and playful Grinch-inspired fun. It suits families looking for a festive morning out.",
   "display_title": "How the Grinch Stole Breakfast",
-  "hook": null,
-  "suits": null,
+  "hook": "Eat a festive Grinch-themed breakfast and pose for holiday photos with the whole family.",
+  "suits": "whole_family",
   "start": "2026-12-27T13:00:00+00:00",
   "end": "2026-12-27T17:00:00+00:00",
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/breakfast-with-the-grinch"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "how-grinch-stole-breakfast-2026-12-27",
   "city_slug": "branson",
   "path": "/events/branson/how-grinch-stole-breakfast-2026-12-27/",

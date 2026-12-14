@@ -2,8 +2,8 @@
   "id": "f4cc2bfe-9e61-4118-8f1c-0c26394907d7",
   "slug": "tournament-of-champions",
   "title": "Tournament of Champions",
-  "seo_title": "Bass Pro Tournament of Champions at Great Southern Bank Aren",
-  "description": "The Bass Pro Tournament of Champions is a three-day sports event held January 14-16 in Great Southern Bank Arena.",
+  "seo_title": "Bass Pro Tournament of Champions in Springfield, MO",
+  "description": "The Bass Pro Tournament of Champions is a three-day sports event running January 14-16, 2027, held in the arena.",
   "display_title": "Bass Pro Tournament of Champions",
   "hook": null,
   "suits": null,
@@ -15,7 +15,7 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Missouri State University",
+    "name": null,
     "website": null
   },
   "categories": [
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4095"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "tournament-of-champions-2027-01-14",
   "city_slug": "springfield",
   "path": "/events/springfield/tournament-of-champions-2027-01-14/",

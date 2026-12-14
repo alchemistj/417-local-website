@@ -2,10 +2,10 @@
   "id": "86708ef2-d52a-4f40-b7ee-6443a5a42a56",
   "slug": "paint-pour",
   "title": "Paint & Pour",
-  "seo_title": "Paint & Pour Class",
-  "description": "A one-hour painting class held in a recreation building studio. Details on what you'll paint and what's provided haven't been listed beyond the class format.",
+  "seo_title": "Paint & Pour Painting Class",
+  "description": "Follow an art instructor's step-by-step directions to paint your own piece in a laid-back studio setting. No painting skills are needed, so it works for beginners who want to paint with family and friends. The session runs about an hour.",
   "display_title": "Paint & Pour",
-  "hook": null,
+  "hook": "Paint your own piece with step-by-step help from an art instructor, no skills needed. The session lasts about an hour.",
   "suits": null,
   "start": "2027-01-01T16:00:00+00:00",
   "end": "2027-01-01T17:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/paint-pour"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "paint-pour-2027-01-01",
   "city_slug": "branson",
   "path": "/events/branson/paint-pour-2027-01-01/",

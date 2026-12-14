@@ -2,10 +2,10 @@
   "id": "1abb8286-21da-4226-8a7e-2fe6e9feeaad",
   "slug": "breakfast-with-santa",
   "title": "Breakfast with Santa",
-  "seo_title": "Breakfast with Santa at Worman House",
-  "description": "Have breakfast with Santa at the Worman House. The morning event runs for about four hours.",
+  "seo_title": "Breakfast with Santa at The Worman House",
+  "description": "Have breakfast with Santa and snap a photo with St. Nick. The spread includes an omelet station, a festive cupcake wall, Belgian waffles, French toast, and more.",
   "display_title": "Breakfast with Santa",
-  "hook": null,
+  "hook": "Eat at an omelet station and waffle spread, then snap a photo with Santa. A festive cupcake wall is part of the breakfast.",
   "suits": null,
   "start": "2026-12-20T13:00:00+00:00",
   "end": "2026-12-20T17:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/breakfast-with-santa"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "breakfast-with-santa-2026-12-20",
   "city_slug": "branson",
   "path": "/events/branson/breakfast-with-santa-2026-12-20/",

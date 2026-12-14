@@ -3,10 +3,10 @@
   "slug": "its-christmas-santa-paws",
   "title": "It's Christmas: Santa Paws",
   "seo_title": "Santa Paws: Free Santa Visit and Crafts in Lebanon",
-  "description": "Visit with Santa, enjoy snacks, make crafts, and adopt a stuffed animal. It's a free community event and no RSVP is needed.",
+  "description": "Visit with Santa, enjoy snacks, make crafts, and adopt a stuffed animal at this holiday community event. It's free and no RSVP is needed.",
   "display_title": "It's Christmas: Santa Paws",
   "hook": "Visit Santa, make crafts, snack, and adopt a stuffed animal. It's free and no RSVP is needed.",
-  "suits": null,
+  "suits": "young_kids",
   "start": "2026-12-19T21:00:00+00:00",
   "end": "2026-12-19T23:00:00+00:00",
   "timezone": "America/Chicago",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/its-christmas-santa-paws"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "it-s-christmas-santa-paws-2026-12-19",
   "city_slug": "lebanon",
   "path": "/events/lebanon/it-s-christmas-santa-paws-2026-12-19/",

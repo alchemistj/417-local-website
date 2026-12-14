@@ -3,10 +3,10 @@
   "slug": "mrs-claus-welcome-table-big-cedar",
   "title": "Mrs. Claus Welcome Table – Big Cedar",
   "seo_title": "Mrs. Claus Welcome Table at Big Cedar",
-  "description": "Stop by the Mrs. Claus Welcome Table for a holiday-themed visit at Big Cedar. It runs for one hour.",
+  "description": "Mrs. Claus and the elves host a Holiday Welcome Table where you can enjoy holiday cookies and take photos with them. It's set up for families to stop by together.",
   "display_title": "Mrs. Claus Welcome Table",
-  "hook": null,
-  "suits": null,
+  "hook": "Meet Mrs. Claus and the elves, snack on holiday cookies, and take family photos. It runs for one hour.",
+  "suits": "whole_family",
   "start": "2026-12-23T21:00:00+00:00",
   "end": "2026-12-23T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/mrs-claus-welcome-table"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "mrs-claus-welcome-table-big-cedar-2026-12-23",
   "city_slug": "branson",
   "path": "/events/branson/mrs-claus-welcome-table-big-cedar-2026-12-23/",

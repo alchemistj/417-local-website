@@ -3,9 +3,9 @@
   "slug": "market-steer-weigh-in",
   "title": "Market Steer Weigh-In",
   "seo_title": "Market Steer Weigh-In at Lebanon Fairgrounds",
-  "description": "Livestock exhibitors bring their market steers to be weighed at the fairgrounds. The weigh-in runs for about four hours in the morning.",
+  "description": "This is a market steer weigh-in, where steers are weighed at the fairgrounds over a four-hour morning window.",
   "display_title": "Market Steer Weigh-In",
-  "hook": "Watch market steers get weighed in at the fairgrounds. The weigh-in runs four hours, so you can stop by any time during the morning.",
+  "hook": null,
   "suits": null,
   "start": "2027-02-13T14:00:00+00:00",
   "end": "2027-02-13T18:00:00+00:00",
@@ -20,7 +20,7 @@
   },
   "categories": [
     "community",
-    "family"
+    "festivals"
   ],
   "price": null,
   "is_free": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/market-steer-weigh-in22"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "market-steer-weigh-in-2027-02-13",
   "city_slug": "lebanon",
   "path": "/events/lebanon/market-steer-weigh-in-2027-02-13/",

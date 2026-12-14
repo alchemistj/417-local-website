@@ -2,10 +2,10 @@
   "id": "825418f0-91c5-4aeb-a6c7-f24e19d2afab",
   "slug": "the-garden-chapel-service",
   "title": "The Garden Chapel Service",
-  "seo_title": "The Garden Chapel Service",
-  "description": "A short morning service held at the Garden Chapel, running about 45 minutes.",
-  "display_title": "The Garden Chapel Service",
-  "hook": null,
+  "seo_title": "Garden Chapel Sunday Service with Pastor Al",
+  "description": "Sit in traditional church pews beside floor-to-ceiling windows for a weekly Sunday gathering led by Pastor Al in a chapel set against a hillside. The service runs about 45 minutes.",
+  "display_title": "Garden Chapel Sunday Service",
+  "hook": "Sit in the pews of a hillside chapel for a weekly Sunday service led by Pastor Al. It runs about 45 minutes.",
   "suits": null,
   "start": "2026-12-20T15:00:00+00:00",
   "end": "2026-12-20T15:45:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/the-garden-chapel"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "garden-chapel-service-2026-12-20",
   "city_slug": "branson",
   "path": "/events/branson/garden-chapel-service-2026-12-20/",

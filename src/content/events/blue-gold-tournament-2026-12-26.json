@@ -3,9 +3,9 @@
   "slug": "blue-gold-tournament",
   "title": "Blue & Gold Tournament",
   "seo_title": "Blue & Gold Tournament at Great Southern Bank Arena",
-  "description": "Watch a multi-day tournament hosted by Missouri State University, with games on December 26, 28, 29 and 30. Tickets are available at the door.",
+  "description": "This multi-day tournament is hosted by Missouri State University, with sessions on four days from December 26 through December 30. Tickets are available at the door.",
   "display_title": "Blue & Gold Tournament",
-  "hook": "Catch tournament games hosted by Missouri State over four days in the arena; tickets are sold at the door.",
+  "hook": "Watch tournament games across four days at Missouri State's arena. Tickets are sold at the door, so you can decide the same day.",
   "suits": null,
   "start": "2026-12-26T16:00:00+00:00",
   "end": "2026-12-30T22:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4094"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "blue-gold-tournament-2026-12-26",
   "city_slug": "springfield",
   "path": "/events/springfield/blue-gold-tournament-2026-12-26/",

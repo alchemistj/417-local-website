@@ -3,9 +3,9 @@
   "slug": "noon-years-eve",
   "title": "Noon Year's Eve",
   "seo_title": "Noon Year's Eve Dance Party & Balloon Drop",
-  "description": "Dance at a family party and watch a drop of over 4,000 balloons at noon, then explore the Center, including the new Fire Station 3.14 made with the Springfield Fire Department. It suits the whole family, with a morning countdown instead of a midnight one. It's included with admission and free for Discovery Center Members.",
+  "description": "Dance at a morning party that ends with a balloon drop of over 4,000 balloons, then explore the Discovery Center, including the new Fire Station 3.14 made with the Springfield Fire Department. It suits the whole family, with kids able to ring in the new year at noon. The party is included with admission and free for Discovery Center members.",
   "display_title": "Noon Year's Eve",
-  "hook": "Dance, watch 4,000+ balloons drop at noon, and explore the new Fire Station 3.14. Included with admission; free for members.",
+  "hook": "Dance, then watch 4,000+ balloons drop at noon and explore the new Fire Station 3.14. Included with admission; free for members.",
   "suits": "whole_family",
   "start": "2026-12-31T16:00:00+00:00",
   "end": null,
@@ -24,13 +24,13 @@
     "holiday"
   ],
   "price": null,
-  "is_free": false,
+  "is_free": null,
   "registration_url": "https://www.discoverycenter.org/event/noon",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82ZTlmY2MzNDM0MWQ0YzdiMGE1ZTRmNjU2MjJkNDc0MzEyZGY4MTEyMDU0MzdhYmYzYmM3ZDc3NmU1MzljMjlkLXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk2NjMyNjUw.avif",
   "source_urls": [
     "https://www.discoverycenter.org/event/noon"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "noon-year-s-eve-2026-12-31",
   "city_slug": "springfield",
   "path": "/events/springfield/noon-year-s-eve-2026-12-31/",

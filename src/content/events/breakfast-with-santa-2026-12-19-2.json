@@ -1,0 +1,36 @@
+{
+  "id": "fdd32610-e22c-46b1-ae37-fdff834ed6ff",
+  "slug": "breakfast-with-santa",
+  "title": "Breakfast with Santa",
+  "seo_title": "Breakfast with Santa at Union Station Deli",
+  "description": "Have breakfast with Santa at Union Station Deli & Club Car Pub. The event runs from 9:00 to 11:00 in the morning.",
+  "display_title": "Breakfast with Santa",
+  "hook": "Eat breakfast with Santa at Union Station Deli & Club Car Pub, with a two-hour window to stop in during the morning.",
+  "suits": null,
+  "start": "2026-12-19T15:00:00+00:00",
+  "end": "2026-12-19T17:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "705 S Illinois Ave, Joplin, MO",
+  "address": "705 Illinois Ave, Joplin, MO 64801-5017, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Union Station Deli & Club Car Pub",
+    "website": null
+  },
+  "categories": [
+    "networking"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/breakfast-with-santa-eid3a0efog2ul",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy81MzViNWM0YTA3MTFiOTJhN2NmMGU2NDI4ZjRiZjEzOWQ5YjlmMjBiM2Y4NjJmOGFkMDA2YjQyNDllZGE3NDcwLXJpbWctdzEwODUtaDE0NTAtZGMxODE4MDgtZ21pcj92PTE3OTY4Njc2NTc.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/breakfast-with-santa-eid3a0efog2ul"
+  ],
+  "updated_at": "2026-12-14T10:44:20.345Z",
+  "public_slug": "breakfast-with-santa-2026-12-19-2",
+  "city_slug": "joplin",
+  "path": "/events/joplin/breakfast-with-santa-2026-12-19-2/",
+  "action_type": "details"
+}

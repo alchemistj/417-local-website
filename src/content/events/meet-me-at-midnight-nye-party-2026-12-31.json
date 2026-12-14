@@ -2,11 +2,11 @@
   "id": "f1973583-c31d-4544-8994-4819379ef2ce",
   "slug": "meet-me-at-midnight-nye-party",
   "title": "MEET ME AT MIDNIGHT!! NYE PARTY!!",
-  "seo_title": "Meet Me at Midnight NYE Party at Club 609",
-  "description": "A New Year's Eve party hosted by Club 609, counting down to midnight.",
+  "seo_title": "NYE Party at Club 609 with DJ Triage",
+  "description": "Ring in 2027 on the dance floor with DJ Triage playing all night, plus drink specials like $2 Lemon Drop Jello Shots and $6 Cotton Candy Mimosa Bombs. It's a bar-centered night for adults, with ladies getting half off drinks from 10:30 to 11:30 PM. General admission is $10, and $100 bottomless wristbands (only 40 available) include drinks until 1:30 AM, party favors, and a champagne bottle for the countdown; text 417-623-6090 to reserve a table.",
   "display_title": "Meet Me at Midnight NYE Party",
-  "hook": null,
-  "suits": null,
+  "hook": "Dance to DJ Triage and toast with champagne at the countdown. $10 entry; $100 bottomless wristbands, only 40 available.",
+  "suits": "21_plus",
   "start": "2027-01-01T04:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -19,21 +19,18 @@
     "website": null
   },
   "categories": [
-    "festivals",
-    "community",
     "arts-and-theater",
     "live-music",
-    "family",
-    "food-and-drink"
+    "community"
   ],
-  "price": null,
-  "is_free": null,
-  "registration_url": "https://happeningnext.com/event/meet-me-at-midnight-nye-party-eid3a0eg3bkn3",
+  "price": "$10 general admission; $100 bottomless wristbands",
+  "is_free": false,
+  "registration_url": "https://meetmeatmidnight609style.rsvpify.com/",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy8yZTIwY2Q3Yzk2MjMzNWE4NGNjOGEzMjkwMmY0YjM0YzkwZTcwYTg1YjQzNmU0NGNhMTdlYTU0M2QwOGNhNTIwLXJpbWctdzEyMDAtaDY3NS1kYzE4MTgxOC1nbWlyP3Y9MTc5NzAzMjExNw.avif",
   "source_urls": [
     "https://happeningnext.com/event/meet-me-at-midnight-nye-party-eid3a0eg3bkn3"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "meet-me-at-midnight-nye-party-2026-12-31",
   "city_slug": "joplin",
   "path": "/events/joplin/meet-me-at-midnight-nye-party-2026-12-31/",

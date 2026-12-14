@@ -3,9 +3,9 @@
   "slug": "paint-pour",
   "title": "Paint & Pour",
   "seo_title": "Paint & Pour Class at Big Cedar Lodge",
-  "description": "Paint & Pour is a two-hour painting class held at Big Cedar Lodge in Ridgedale.",
+  "description": "Paint a piece of your own with step-by-step guidance from an art instructor in a laid-back setting. No painting skills are required, and it works well for a group of family or friends.",
   "display_title": "Paint & Pour",
-  "hook": null,
+  "hook": "Paint along with an art instructor, step by step, in a relaxed setting. No painting skills needed, and it runs about two hours.",
   "suits": null,
   "start": "2026-12-18T16:00:00+00:00",
   "end": "2026-12-18T18:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/paint-pour"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "paint-pour-2026-12-18",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/paint-pour-2026-12-18/",

@@ -3,10 +3,10 @@
   "slug": "mrs-claus-welcome-table-wilderness-club",
   "title": "Mrs. Claus Welcome Table – Wilderness Club",
   "seo_title": "Mrs. Claus Welcome Table at Wilderness Club",
-  "description": "A holiday welcome table hosted by Mrs. Claus at the Wilderness Club at Big Cedar Lodge. The visit runs about an hour.",
+  "description": "Mrs. Claus and the elves host a Holiday Welcome Table in the Brushy Creek Clubhouse, serving holiday cookies and taking photos with you and your family. It runs for about an hour and suits families looking for a relaxed holiday stop.",
   "display_title": "Mrs. Claus Welcome Table",
-  "hook": null,
-  "suits": null,
+  "hook": "Meet Mrs. Claus and the elves, nibble holiday cookies, and pose for family photos. The visit lasts about an hour.",
+  "suits": "whole_family",
   "start": "2026-12-20T21:00:00+00:00",
   "end": "2026-12-20T22:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/mrs-claus-welcome-table-wilderness-club"
   ],
-  "updated_at": "2026-12-13T20:12:54.198Z",
+  "updated_at": "2026-12-14T10:44:20.345Z",
   "public_slug": "mrs-claus-welcome-table-wilderness-club-2026-12-20",
   "city_slug": "ridgedale",
   "path": "/events/ridgedale/mrs-claus-welcome-table-wilderness-club-2026-12-20/",
