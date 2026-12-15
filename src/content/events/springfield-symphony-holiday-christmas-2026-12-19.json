@@ -2,10 +2,10 @@
   "id": "125a8cea-fc97-41b1-ad95-65b1d4782aea",
   "slug": "springfield-symphony-a-holiday-christmas",
   "title": "SPRINGFIELD SYMPHONY: A Holiday Christmas",
-  "seo_title": "Springfield Symphony: A Holiday Christmas Concert",
-  "description": "The Springfield Symphony plays music from classic and modern Christmas movies, including A Charlie Brown Christmas, White Christmas, Elf, and a Frozen medley. The concert ends with the Symphony's annual holiday sing-along. It is listed as an all-ages concert.",
+  "seo_title": "Springfield Symphony Holiday Christmas Movie Music Concert",
+  "description": "The Springfield Symphony plays music from beloved Christmas movies, including A Charlie Brown Christmas, White Christmas, Elf and a Frozen medley. The concert ends with the orchestra's annual holiday sing-along. It suits all ages, so the whole family can go together.",
   "display_title": "Springfield Symphony: A Holiday Christmas",
-  "hook": "Hear Christmas movie music from Charlie Brown, White Christmas, Elf and Frozen, then sing along at the finish. Listed as all ages.",
+  "hook": "Hear Christmas movie music from Charlie Brown, White Christmas, Elf and Frozen, then sing along at the finale. All ages welcome.",
   "suits": "whole_family",
   "start": "2026-12-20T01:30:00+00:00",
   "end": null,
@@ -21,7 +21,8 @@
   "categories": [
     "live-music",
     "arts-and-theater",
-    "holiday"
+    "holiday",
+    "family"
   ],
   "price": null,
   "is_free": null,
@@ -31,7 +32,7 @@
     "https://www.hammonshall.com/viewshow.aspx?ID=4075",
     "https://allevents.in/springfield/springfield-symphony-a-hollywood-christmas/200031011423027"
   ],
-  "updated_at": "2026-12-14T10:44:20.345Z",
+  "updated_at": "2026-12-15T11:06:47.792Z",
   "public_slug": "springfield-symphony-holiday-christmas-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-holiday-christmas-2026-12-19/",

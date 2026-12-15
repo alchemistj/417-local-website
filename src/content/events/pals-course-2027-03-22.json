@@ -2,10 +2,10 @@
   "id": "aca0cf7f-d96f-4613-bd7c-4717d41a7211",
   "slug": "pals-course",
   "title": "PALS Course",
-  "seo_title": "PALS Provider Course: Pediatric Life Support Certification",
-  "description": "Learn pediatric advanced life support and team resuscitation skills in a 2-day PALS Provider course. You finish with your AHA certification.",
+  "seo_title": "PALS Provider Course with AHA Certification",
+  "description": "Learn pediatric advanced life support and team resuscitation skills in a 2-day PALS Provider course. You earn your AHA certification, which makes it a fit for healthcare professionals who care for children.",
   "display_title": "PALS Provider Course",
-  "hook": "Learn pediatric advanced life support and team resuscitation over 2 days, and earn your AHA certification.",
+  "hook": "Practice pediatric advanced life support and team resuscitation, and leave with your AHA certification after a 2-day course.",
   "suits": "adults",
   "start": "2027-03-22",
   "end": null,
@@ -30,7 +30,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/pals-course-tickets-2002304614001"
   ],
-  "updated_at": "2026-12-14T10:44:20.345Z",
+  "updated_at": "2026-12-15T11:06:47.792Z",
   "public_slug": "pals-course-2027-03-22",
   "city_slug": "springfield",
   "path": "/events/springfield/pals-course-2027-03-22/",

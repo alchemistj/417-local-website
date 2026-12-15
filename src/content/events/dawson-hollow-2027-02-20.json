@@ -3,9 +3,9 @@
   "slug": "dawson-hollow",
   "title": "Dawson Hollow",
   "seo_title": "Dawson Hollow Live: Indie Folk-Rock Siblings Band",
-  "description": "Dawson Hollow is an indie folk-rock band formed by five siblings from the Ozark Mountains of Missouri. Their sound blends cinematic indie-pop with Americana influences.",
+  "description": "Hear Dawson Hollow, an indie folk-rock band formed by five siblings from the Ozark Mountains of Missouri. Their sound blends cinematic indie-pop with Americana influences. The show runs about two hours.",
   "display_title": "Dawson Hollow",
-  "hook": "Hear five Ozark siblings blend cinematic indie-pop and Americana in an indie folk-rock set that runs about two hours.",
+  "hook": "Hear five siblings from the Missouri Ozarks blend indie folk-rock, cinematic indie-pop and Americana in a two-hour live show.",
   "suits": null,
   "start": "2027-02-21T01:00:00+00:00",
   "end": "2027-02-21T03:00:00+00:00",
@@ -15,13 +15,11 @@
   "city": "Joplin",
   "state": "MO",
   "organizer": {
-    "name": "Connect2Culture",
+    "name": null,
     "website": null
   },
   "categories": [
-    "live-music",
-    "arts-and-theater",
-    "community"
+    "live-music"
   ],
   "price": null,
   "is_free": null,
@@ -31,7 +29,7 @@
     "https://www.visitjoplinmo.com/events/dawson-hollow",
     "https://happeningnext.com/event/dawson-hollow-eid3a0dxbanmo"
   ],
-  "updated_at": "2026-12-14T10:44:20.345Z",
+  "updated_at": "2026-12-15T11:06:47.792Z",
   "public_slug": "dawson-hollow-2027-02-20",
   "city_slug": "joplin",
   "path": "/events/joplin/dawson-hollow-2027-02-20/",

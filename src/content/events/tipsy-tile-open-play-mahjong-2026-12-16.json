@@ -2,10 +2,10 @@
   "id": "ced97862-e78d-4bf3-a953-113bb046b845",
   "slug": "the-tipsy-tile-open-play-mahjong",
   "title": "The Tipsy Tile | Open Play Mahjong",
-  "seo_title": "Open Play Mahjong at The Tipsy Tile in Ozark",
-  "description": "Play open Mahjong around the table with fellow players, with a little friendly competition and drinks on the side. It suits experienced players who already know the game. Free to join, food and drinks are available for purchase, and reservations can be made by calling (417) 882-0399 or online.",
+  "seo_title": "Open Play Mahjong at The Tipsy Tile",
+  "description": "Play open Mahjong around the table with fellow players, with a little friendly competition and drinks on hand. It suits experienced players who already know how to play. It's free to join, food and drinks are available for purchase, and you can call (417) 882-0399 to reserve a seat.",
   "display_title": "The Tipsy Tile Open Play Mahjong",
-  "hook": "Play friendly rounds of Mahjong with a drink in hand. Free to join, for players who already know the game; reserve by phone or online.",
+  "hook": "Play friendly Mahjong with other experienced players over drinks. Free to join, and you can call (417) 882-0399 to reserve a seat.",
   "suits": "adults",
   "start": "2026-12-16T20:00:00+00:00",
   "end": "2026-12-16T23:00:00+00:00",
@@ -19,17 +19,17 @@
     "website": "https://thevineyardmarket.com/"
   },
   "categories": [
-    "sports",
-    "community"
+    "community",
+    "food-and-drink"
   ],
-  "price": "Free",
+  "price": "FREE",
   "is_free": true,
   "registration_url": "https://thevineyardmarket.com/events/the-tipsy-tile-open-play-mahjong-december-2026",
   "image_url": null,
   "source_urls": [
     "https://thevineyardmarket.com/events/the-tipsy-tile-open-play-mahjong-december-2026"
   ],
-  "updated_at": "2026-12-14T10:44:20.345Z",
+  "updated_at": "2026-12-15T11:06:47.792Z",
   "public_slug": "tipsy-tile-open-play-mahjong-2026-12-16",
   "city_slug": "ozark",
   "path": "/events/ozark/tipsy-tile-open-play-mahjong-2026-12-16/",

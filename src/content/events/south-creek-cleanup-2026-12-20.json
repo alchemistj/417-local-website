@@ -1,0 +1,36 @@
+{
+  "id": "5f1460b6-efd6-42bb-9758-e35badadbccf",
+  "slug": "south-creek-cleanup",
+  "title": "South Creek Cleanup",
+  "seo_title": "South Creek Cleanup with Sierra Club White River Group",
+  "description": "Volunteers spend about an hour picking up trash along South Creek with the Sierra Club's White River Group. Sign up ahead, wear sturdy shoes and bring gloves; trash bags and pickers are provided.",
+  "display_title": "South Creek Cleanup",
+  "hook": "Pick up trash along South Creek for an hour with the Sierra Club. Bring gloves and sturdy shoes; bags and pickers are provided. Sign-up required.",
+  "suits": null,
+  "start": "2026-12-20T19:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Sullivan Bank",
+  "address": "2655 S Campbell Ave, Springfield, MO 65807, USA, Springfield, MO, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Sierra Club- White River Group Outings",
+    "website": "https://www.meetup.com/sierra-club-white-river-group-outings"
+  },
+  "categories": [
+    "outdoors"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.meetup.com/sierra-club-white-river-group-outings/events/317752978",
+  "image_url": "/images/fallbacks/redesign/group-cover-3-square.webp",
+  "source_urls": [
+    "https://www.meetup.com/sierra-club-white-river-group-outings/events/317752978"
+  ],
+  "updated_at": "2026-12-15T11:06:47.792Z",
+  "public_slug": "south-creek-cleanup-2026-12-20",
+  "city_slug": "springfield",
+  "path": "/events/springfield/south-creek-cleanup-2026-12-20/",
+  "action_type": "register"
+}

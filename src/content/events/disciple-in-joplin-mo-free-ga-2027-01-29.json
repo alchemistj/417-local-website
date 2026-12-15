@@ -1,0 +1,41 @@
+{
+  "id": "be529ddf-358e-4038-8a77-866d12ebc0fa",
+  "slug": "disciple-in-joplin-mo-free-ga",
+  "title": "Disciple in Joplin, MO - FREE GA",
+  "seo_title": "Disciple Live Concert, Free General Admission",
+  "description": "Disciple performs a live show with free general admission. Categories point to live music in a community, family-friendly setting.",
+  "display_title": "Disciple",
+  "hook": "Hear Disciple play live with free general admission.",
+  "suits": null,
+  "start": "2027-01-30T01:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Calvary Baptist Joplin",
+  "address": "South Middle School, 900 E 50th St, Joplin, MO 64804, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Disciple",
+    "website": null
+  },
+  "categories": [
+    "festivals",
+    "community",
+    "arts-and-theater",
+    "live-music",
+    "family",
+    "food-and-drink"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/disciple-in-joplin-mo-free-ga-eid3a0efp9vu1",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy83NzYxYzc0NDQ4ZmRhOTZmZTFjMmY2NmY0Yzk2NzY5NTM4MDk4MDgwODMyNTBmYWM0NzYyNTRmZDVjZjI3NzY4LXJpbWctdzEyMDAtaDgwMC1kYzM4MzgzOC1nbWlyP3Y9MTc5Njg3NjU0OQ.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/disciple-in-joplin-mo-free-ga-eid3a0efp9vu1"
+  ],
+  "updated_at": "2026-12-15T11:06:47.792Z",
+  "public_slug": "disciple-in-joplin-mo-free-ga-2027-01-29",
+  "city_slug": "joplin",
+  "path": "/events/joplin/disciple-in-joplin-mo-free-ga-2027-01-29/",
+  "action_type": "details"
+}

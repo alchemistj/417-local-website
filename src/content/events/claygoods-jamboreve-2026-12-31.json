@@ -2,8 +2,8 @@
   "id": "5e2dc5a4-99c0-4e86-b6f0-399d896b33d2",
   "slug": "claygoods-jamboreve",
   "title": "ClayGoods JamborEVE",
-  "seo_title": "ClayGoods JamborEVE New Year's Eve Show in Branson",
-  "description": "A New Year's Eve show at the Clay Cooper Theatre, part of the theater's arts and live entertainment lineup.",
+  "seo_title": "ClayGoods JamborEVE New Year's Eve Show",
+  "description": "ClayGoods JamborEVE is a New Year's Eve show at the Clay Cooper Theatre, part of the theater's live entertainment lineup.",
   "display_title": "ClayGoods JamborEVE",
   "hook": null,
   "suits": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-31&event=claygoods-jamboreve&time=2030"
   ],
-  "updated_at": "2026-12-14T10:44:20.345Z",
+  "updated_at": "2026-12-15T11:06:47.792Z",
   "public_slug": "claygoods-jamboreve-2026-12-31",
   "city_slug": "branson",
   "path": "/events/branson/claygoods-jamboreve-2026-12-31/",
