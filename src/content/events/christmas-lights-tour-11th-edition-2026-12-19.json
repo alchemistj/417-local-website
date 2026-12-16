@@ -3,10 +3,10 @@
   "slug": "christmas-lights-tour-the-11th-edition",
   "title": "Christmas Lights Tour - The 11th Edition",
   "seo_title": "Christmas Lights Bike Tour, 11th Edition (Free Group Ride)",
-  "description": "Ride bikes as a group on a 10-12 mile route around Springfield to see Christmas decorations, with a big speaker playing Christmas songs along the way. It's free, and you can decorate yourself and your bike if you like. The ride is in the dark and likely cold, so dress warmly and bring headlights and taillights, which are required.",
+  "description": "Ride bikes as a group on a 10-12 mile route around Springfield to look at Christmas decorations, with a big speaker playing Christmas songs. Riders can decorate themselves and their bikes, and the ride is free. It runs in the dark and will probably be cold, so dress warmly, and headlights and taillights are required.",
   "display_title": "Christmas Lights Bike Tour",
-  "hook": "Ride a 10-12 mile group route past Christmas decorations with holiday songs blasting from a speaker. Free, and headlights and taillights are required.",
-  "suits": null,
+  "hook": "Ride a 10-12 mile group route past Christmas decorations with holiday songs blasting from a speaker. Free; bring headlights and taillights.",
+  "suits": "teens_up",
   "start": "2026-12-20T00:00:00+00:00",
   "end": "2026-12-20T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/christmas-lights-tour-the-11th-edition/200031087110847"
   ],
-  "updated_at": "2026-12-15T11:06:47.792Z",
+  "updated_at": "2026-12-16T10:47:12.436Z",
   "public_slug": "christmas-lights-tour-11th-edition-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/christmas-lights-tour-11th-edition-2026-12-19/",

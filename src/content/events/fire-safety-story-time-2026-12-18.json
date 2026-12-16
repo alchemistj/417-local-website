@@ -1,26 +1,25 @@
 {
   "id": "ae121f86-0850-4c5d-8dc8-f92b231735ea",
-  "slug": "fire-safety-story-time-at-the-discovery-center-dec-18",
-  "title": "Fire Safety Story Time at the Discovery Center Dec 18",
-  "seo_title": "Fire Safety Story Time for Kids at the Discovery Center",
-  "description": "Springfield Fire Department firefighters read stories, run hands-on demonstrations, and lead age-appropriate fire safety talks for children. It suits young learners and their families. Admission is free, and every household with a child receives a take-home book.",
+  "slug": "fire-safety-story-time",
+  "title": "Fire Safety Story Time",
+  "seo_title": "Fire Safety Story Time with Firefighters, Free",
+  "description": "Springfield firefighters read stories, show hands-on demonstrations, and talk with children about fire safety in an age-appropriate way. It suits young learners and their families, and it's free, with a free book for every household with a child in attendance. The monthly program is part of a literacy initiative with Great Southern Bank.",
   "display_title": "Fire Safety Story Time",
-  "hook": "Hear firefighters read stories and show how fire safety works, hands-on. Free, runs 30 minutes, and each household with a child takes home a book.",
+  "hook": "Hear firefighters read stories and show fire safety demos. Free, and every household with a child takes home a free book.",
   "suits": "young_kids",
   "start": "2026-12-18T16:30:00+00:00",
   "end": "2026-12-18T17:00:00+00:00",
   "timezone": "America/Chicago",
   "venue": "Fire Station 3.14 at the Discovery Center",
-  "address": "438 E St. Louis St.",
+  "address": "438 E St. Louis St",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Discovery Center of Springfield",
+    "name": "Discovery Center",
     "website": "https://www.discoverycenter.org/"
   },
   "categories": [
-    "kids",
-    "family"
+    "kids"
   ],
   "price": null,
   "is_free": true,
@@ -29,7 +28,7 @@
   "source_urls": [
     "https://www.discoverycenter.org/event/fire-safety-story-time-dec-18"
   ],
-  "updated_at": "2026-12-15T11:06:47.792Z",
+  "updated_at": "2026-12-16T10:47:12.436Z",
   "public_slug": "fire-safety-story-time-2026-12-18",
   "city_slug": "springfield",
   "path": "/events/springfield/fire-safety-story-time-2026-12-18/",

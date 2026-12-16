@@ -3,20 +3,20 @@
   "slug": "blue-gold-tournament",
   "title": "Blue & Gold Tournament",
   "seo_title": "Blue & Gold Tournament at Great Southern Bank Arena",
-  "description": "Spend the day watching tournament games at the Missouri State University-hosted Blue & Gold Tournament, which runs across several days in late December. Tickets are available at the door.",
+  "description": "A multi-day sports tournament hosted by Missouri State University, with games on four days across the Christmas-to-New-Year week. Tickets are available at the door.",
   "display_title": "Blue & Gold Tournament",
-  "hook": "Watch tournament games hosted by Missouri State over four days in late December. Tickets are available at the door, so no need to plan ahead.",
+  "hook": "Watch tournament games over four days at the arena, hosted by Missouri State. Tickets are sold at the door, so no need to buy ahead.",
   "suits": null,
   "start": "2026-12-26T16:00:00+00:00",
   "end": "2026-12-30T22:00:00+00:00",
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": null,
+  "address": "901 S. National Ave.",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
     "name": "Missouri State University",
-    "website": null
+    "website": "https://greatsouthernbankarena.com/"
   },
   "categories": [
     "sports"
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4094"
   ],
-  "updated_at": "2026-12-15T11:06:47.792Z",
+  "updated_at": "2026-12-16T10:47:12.436Z",
   "public_slug": "blue-gold-tournament-2026-12-26",
   "city_slug": "springfield",
   "path": "/events/springfield/blue-gold-tournament-2026-12-26/",

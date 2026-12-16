@@ -1,0 +1,37 @@
+{
+  "id": "d98ea76b-4042-49d6-baf8-e2c76252c884",
+  "slug": "movie-matinee-forrest-gump",
+  "title": "Movie Matinee: Forrest Gump",
+  "seo_title": "Forrest Gump Movie Matinee at the Gillioz Theatre",
+  "description": "Watch the film Forrest Gump on the big screen in an afternoon matinee screening.",
+  "display_title": "Forrest Gump Movie Matinee",
+  "hook": "Watch Forrest Gump on the big screen at an afternoon matinee in a historic downtown theatre.",
+  "suits": null,
+  "start": "2027-04-07T19:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Gillioz Theatre",
+  "address": "325 Park Central, E Springfield, Missouri",
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "film",
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://gillioztheatre.com/event/movie-matinee-forrest-gump/gillioz-theatre/e-springfield-missouri",
+  "image_url": "https://gillioztheatre.com/wp-content/uploads/2026/12/movie-matinee-forrest-gump.jpeg",
+  "source_urls": [
+    "https://gillioztheatre.com/event/movie-matinee-forrest-gump/gillioz-theatre/e-springfield-missouri"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "movie-matinee-forrest-gump-2027-04-07",
+  "city_slug": "springfield",
+  "path": "/events/springfield/movie-matinee-forrest-gump-2027-04-07/",
+  "action_type": "tickets"
+}

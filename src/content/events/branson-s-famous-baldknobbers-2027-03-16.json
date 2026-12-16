@@ -1,0 +1,36 @@
+{
+  "id": "0c373c51-551c-47ba-968c-358e9c9d4021",
+  "slug": "bransons-famous-baldknobbers",
+  "title": "Branson's Famous Baldknobbers",
+  "seo_title": "Branson's Famous Baldknobbers Country Variety Show",
+  "description": "A country music variety show with country hits, comedy, classic rock, patriotic salutes and gospel, performed by a third generation of the Baldknobbers family. It's billed as Branson's first and longest running show, now celebrating 65 years.",
+  "display_title": "Branson's Famous Baldknobbers",
+  "hook": "Hear country hits, classic rock, gospel and comedy from Branson's longest running show, now in its third generation of performers.",
+  "suits": null,
+  "start": "2027-03-16T19:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Hughes Brothers Theatre",
+  "address": "3425 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Branson's Famous Baldknobbers",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://tickets.baldknobbers.com/baldknobbers/2027-03-16",
+  "image_url": null,
+  "source_urls": [
+    "https://tickets.baldknobbers.com/baldknobbers/2027-03-16"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "branson-s-famous-baldknobbers-2027-03-16",
+  "city_slug": "branson",
+  "path": "/events/branson/branson-s-famous-baldknobbers-2027-03-16/",
+  "action_type": "details"
+}

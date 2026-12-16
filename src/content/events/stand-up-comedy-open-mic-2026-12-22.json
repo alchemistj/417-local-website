@@ -1,0 +1,37 @@
+{
+  "id": "ff8f83a8-92cd-4850-9726-21a1e48f9671",
+  "slug": "stand-up-comedy-open-mic",
+  "title": "Stand-up Comedy Open Mic",
+  "seo_title": "Stand-up Comedy Open Mic in Joplin",
+  "description": "Comedians sign up for at least 5 minutes of stage time to try out new jokes, and the crowd watches the show for free. It runs about three hours, so you can drop in for a set or stay for the whole lineup.",
+  "display_title": "Stand-up Comedy Open Mic",
+  "hook": "Laugh at local comedians testing new jokes in sets of at least 5 minutes. Free to watch, and the night runs about three hours.",
+  "suits": null,
+  "start": "2026-12-23T01:30:00+00:00",
+  "end": "2026-12-23T04:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "110 N Rangeline Rd",
+  "address": "110 North Rangeline Road, Joplin, MO, 64801",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "comedy"
+  ],
+  "price": null,
+  "is_free": true,
+  "registration_url": "https://www.eventbrite.com/e/stand-up-comedy-open-mic-tickets-1994606751487",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188979581%2F3008134068528%2F1%2Foriginal.20260716-054738?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=10%2C657%2C1070%2C535&s=a2e27c1389ba049136904a7372ce0d52",
+  "source_urls": [
+    "https://www.eventbrite.com/e/stand-up-comedy-open-mic-tickets-1994606751487"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "stand-up-comedy-open-mic-2026-12-22",
+  "city_slug": "joplin",
+  "path": "/events/joplin/stand-up-comedy-open-mic-2026-12-22/",
+  "action_type": "rsvp"
+}

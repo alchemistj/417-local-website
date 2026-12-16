@@ -1,0 +1,36 @@
+{
+  "id": "a3498fc1-07ab-49d2-b73f-a221964d509f",
+  "slug": "bransons-famous-baldknobbers-valentine",
+  "title": "Branson's Famous Baldknobbers Valentine",
+  "seo_title": "Baldknobbers Valentine Show at Hughes Brothers Theatre",
+  "description": "A country music variety show with country hits, comedy, classic rock, patriotic salutes and gospel music, from Branson's first and longest running show. Now in its third generation of performers, it has been entertaining Branson audiences for nearly 65 years.",
+  "display_title": "Baldknobbers Valentine Show",
+  "hook": "Hear country hits, classic rock and gospel with plenty of comedy, from Branson's longest running show, now in its third generation of performers.",
+  "suits": null,
+  "start": "2027-02-13T02:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Hughes Brothers Theatre",
+  "address": "3425 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Branson's Famous Baldknobbers",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://tickets.baldknobbers.com/baldknobbers/2027-02-12",
+  "image_url": null,
+  "source_urls": [
+    "https://tickets.baldknobbers.com/baldknobbers/2027-02-12"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "branson-s-famous-baldknobbers-valentine-2027-02-12",
+  "city_slug": "branson",
+  "path": "/events/branson/branson-s-famous-baldknobbers-valentine-2027-02-12/",
+  "action_type": "details"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "8fe8b1d9-bd8d-46ac-9fde-d04b08aee459",
+  "slug": "poll-tournament",
+  "title": "Poll Tournament",
+  "seo_title": "Poll Tournament at Boones BBQ Barn",
+  "description": "A pool tournament hosted by Boones BBQ Barn, where players compete in a sports-style bracket.",
+  "display_title": "Poll Tournament",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-17T23:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "5260 S Scenic Ave, Bolivar, MO",
+  "address": "5260 Scenic Ave, Bolivar, MO 65613-3142, United States, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "Boones BBQ Barn",
+    "website": null
+  },
+  "categories": [
+    "sports"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/poll-tournament-eid3a0egkgjkq",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy83NzYwODJiYzIyZDRkZDkxMjhkMjU5ZTQ0NWRhNzY5ZWE4MThlMDFjMDU3YmI2YWNhNmYwM2I3MzZlOTNlNzgwLXJpbWctdzEyMDAtaDQ0Ny1kYzA4MDgwOC1nbWlyP3Y9MTc5NzM0OTYzMw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/poll-tournament-eid3a0egkgjkq"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "poll-tournament-2026-12-17",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/poll-tournament-2026-12-17/",
+  "action_type": "details"
+}

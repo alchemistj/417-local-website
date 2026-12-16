@@ -2,34 +2,34 @@
   "id": "4bc4719a-cd9f-4576-a116-ffcec146b8e1",
   "slug": "winter-jam",
   "title": "Winter Jam",
-  "seo_title": "Winter Jam 2027 Christian Music Night in Springfield",
-  "description": "A night of Christian music and worship with Crowder, Anne Wilson, Andy Mineo, Red, NewSong and more, plus a message from speaker Zane Black and an earlier Pre-Jam Party. Entry is a $15 donation at the door with no advance tickets needed, and parking is $20 or $50 for premium.",
+  "seo_title": "Winter Jam 2027: Christian Music Night With Crowder",
+  "description": "Winter Jam is a night of Christian music and worship with Crowder, Anne Wilson, Andy Mineo, Red, NewSong and more, plus a message from speaker Zane Black. A Pre-Jam Party with Natural State, CJ Emulous, and Mary-Clair starts things off for those who arrive early. Entry is a $15 donation at the door with no advance tickets needed, and parking is $20, or $50 for premium parking.",
   "display_title": "Winter Jam",
-  "hook": "Hear Crowder, Anne Wilson, Red and NewSong in a night of worship music. Pay a $15 donation at the door; no advance tickets needed.",
+  "hook": "Sing along to Crowder, Anne Wilson, Red and NewSong, plus a message from Zane Black. Entry is a $15 donation at the door; parking is $20.",
   "suits": null,
   "start": "2027-02-20T01:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": "901 S. National Ave.",
+  "address": null,
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Great Southern Bank Arena",
-    "website": "https://greatsouthernbankarena.com/"
+    "name": null,
+    "website": null
   },
   "categories": [
     "networking",
     "live-music"
   ],
-  "price": "$15 donation at the door",
+  "price": "$15 donation at the door; parking $20, premium parking $50",
   "is_free": false,
   "registration_url": "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097",
   "image_url": null,
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4097"
   ],
-  "updated_at": "2026-12-15T11:06:47.792Z",
+  "updated_at": "2026-12-16T10:47:12.436Z",
   "public_slug": "winter-jam-2027-02-19",
   "city_slug": "springfield",
   "path": "/events/springfield/winter-jam-2027-02-19/",

@@ -1,0 +1,37 @@
+{
+  "id": "05e7706b-9eaf-41e5-a9fb-84085b77ac5d",
+  "slug": "movie-matinee-pretty-in-pink",
+  "title": "Movie Matinee: Pretty in Pink",
+  "seo_title": "Pretty in Pink Movie Matinee at the Gillioz Theatre",
+  "description": "Watch the classic film Pretty in Pink on the big screen at an afternoon movie matinee.",
+  "display_title": "Pretty in Pink Movie Matinee",
+  "hook": "Watch the classic Pretty in Pink on a historic theatre screen at an afternoon matinee.",
+  "suits": null,
+  "start": "2027-03-03T20:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Gillioz Theatre",
+  "address": "325 Park Central, E Springfield, Missouri",
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "film",
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://gillioztheatre.com/event/movie-matinee-pretty-in-pink/gillioz-theatre/e-springfield-missouri",
+  "image_url": "https://gillioztheatre.com/wp-content/uploads/2026/12/movie-matinee-pretty-in-pink.jpeg",
+  "source_urls": [
+    "https://gillioztheatre.com/event/movie-matinee-pretty-in-pink/gillioz-theatre/e-springfield-missouri"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "movie-matinee-pretty-in-pink-2027-03-03",
+  "city_slug": "springfield",
+  "path": "/events/springfield/movie-matinee-pretty-in-pink-2027-03-03/",
+  "action_type": "tickets"
+}

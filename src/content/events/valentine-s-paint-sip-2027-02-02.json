@@ -1,0 +1,37 @@
+{
+  "id": "0f08fd7a-dca5-4640-997a-6d9576157186",
+  "slug": "a-valentines-paint-sip",
+  "title": "A Valentine's Paint & Sip",
+  "seo_title": "Valentine's Paint & Sip Class in Ozark",
+  "description": "Paint a floral scene with pink wildflowers, rolling blue mountains, and a sunset sky in a guided class led by Painting with a Twist of Springfield. The class starts with a complimentary glass of wine. It suits friends or couples looking for a creative night out together.",
+  "display_title": "A Valentine's Paint & Sip",
+  "hook": "Paint pink wildflowers and a sunset sky with a guided instructor, starting with a free glass of wine.",
+  "suits": "21_plus",
+  "start": "2027-02-03T00:00:00+00:00",
+  "end": "2027-02-03T02:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "The Workshop, 840 Finley Farms Ln, Ozark, MO, 65721, United States",
+  "address": "The Workshop, 840 Finley Farms Ln, Ozark, MO, 65721, United States",
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "classes-and-workshops",
+    "professional-development"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://finleyfarmsmo.com/events/a-valentines-paint-sip",
+  "image_url": null,
+  "source_urls": [
+    "https://finleyfarmsmo.com/events/a-valentines-paint-sip"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "valentine-s-paint-sip-2027-02-02",
+  "city_slug": "springfield",
+  "path": "/events/springfield/valentine-s-paint-sip-2027-02-02/",
+  "action_type": "details"
+}

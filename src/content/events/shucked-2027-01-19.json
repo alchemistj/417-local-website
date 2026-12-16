@@ -3,19 +3,19 @@
   "slug": "shucked-great-southern-bank-broadway-season",
   "title": "SHUCKED – Great Southern Bank Broadway Season",
   "seo_title": "SHUCKED Broadway Musical at Hammons Hall",
-  "description": "Watch a Broadway musical comedy about Maizy and Beau's wedding, a dying cornfield, and a con artist in Cob County, with songs like 'Woman of the World', 'Somebody Will' and 'Independently Owned'. It is recommended for ages 10+ and contains adult themes, adult language and corny innuendo.",
+  "description": "SHUCKED is a Broadway musical comedy about a small community whose protective corn begins to die, sending an unlikely hero beyond Cob County to find answers. It features songs like \"Woman of the World,\" \"Somebody Will\" and \"Independently Owned.\" It is recommended for ages 10+ and contains adult themes, some adult language and corny innuendo.",
   "display_title": "SHUCKED",
-  "hook": "Laugh at a corny Broadway musical about a dying cornfield and a con artist, with songs like 'Independently Owned'.",
+  "hook": "Laugh along to corny innuendo and songs like \"Independently Owned\" in this Broadway musical comedy.",
   "suits": "teens_up",
   "start": "2027-01-20T01:30:00+00:00",
-  "end": null,
+  "end": "2027-01-22T01:30:00+00:00",
   "timezone": "America/Chicago",
   "venue": "Juanita K. Hammons Hall for the Performing Arts",
   "address": "901 S. National Ave.",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Juanita K. Hammons Hall for the Performing Arts",
+    "name": "Missouri State University",
     "website": "https://www.hammonshall.com/"
   },
   "categories": [
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4083"
   ],
-  "updated_at": "2026-12-15T11:06:47.792Z",
+  "updated_at": "2026-12-16T10:47:12.436Z",
   "public_slug": "shucked-2027-01-19",
   "city_slug": "springfield",
   "path": "/events/springfield/shucked-2027-01-19/",

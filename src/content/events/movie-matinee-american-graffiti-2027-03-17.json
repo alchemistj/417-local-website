@@ -1,0 +1,37 @@
+{
+  "id": "144ff8ec-e8e0-453e-b575-fe07eb170594",
+  "slug": "movie-matinee-american-graffiti",
+  "title": "Movie Matinee: American Graffiti",
+  "seo_title": "Movie Matinee: American Graffiti at Gillioz Theatre",
+  "description": "Watch the classic film American Graffiti on the big screen at an afternoon movie matinee.",
+  "display_title": "Movie Matinee: American Graffiti",
+  "hook": "Watch the classic American Graffiti on the big screen at an afternoon matinee in a historic theatre.",
+  "suits": null,
+  "start": "2027-03-17T19:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Gillioz Theatre",
+  "address": "325 Park Central, E Springfield, Missouri",
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "film",
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://gillioztheatre.com/event/movie-matinee-american-graffiti/gillioz-theatre/e-springfield-missouri",
+  "image_url": "https://gillioztheatre.com/wp-content/uploads/2026/12/movie-matinee-american-graffiti.jpeg",
+  "source_urls": [
+    "https://gillioztheatre.com/event/movie-matinee-american-graffiti/gillioz-theatre/e-springfield-missouri"
+  ],
+  "updated_at": "2026-12-16T10:47:12.436Z",
+  "public_slug": "movie-matinee-american-graffiti-2027-03-17",
+  "city_slug": "springfield",
+  "path": "/events/springfield/movie-matinee-american-graffiti-2027-03-17/",
+  "action_type": "tickets"
+}
