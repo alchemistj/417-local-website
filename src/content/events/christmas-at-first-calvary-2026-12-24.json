@@ -3,10 +3,10 @@
   "slug": "christmas-at-first-calvary",
   "title": "Christmas at First & Calvary",
   "seo_title": "Christmas Eve Worship at First & Calvary",
-  "description": "A Christmas Eve gathering to celebrate the birth of Jesus Christ with music, beloved Christmas carols, and worship together. Families and friends are invited to attend.",
+  "description": "Gather for a Christmas Eve worship service celebrating the birth of Jesus Christ with music and beloved Christmas carols. Families and friends are invited to come together.",
   "display_title": "Christmas at First & Calvary",
-  "hook": "Sing Christmas carols and worship together on Christmas Eve, with music to celebrate the birth of Jesus. Family and friends are invited.",
-  "suits": null,
+  "hook": "Sing Christmas carols and hear Christmas Eve music as a congregation worships together; bring family and friends.",
+  "suits": "whole_family",
   "start": "2026-12-24T22:00:00+00:00",
   "end": "2026-12-25T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/christmas-at-first-and-calvary/200030989916339"
   ],
-  "updated_at": "2026-12-16T10:47:12.436Z",
+  "updated_at": "2026-12-17T10:45:45.457Z",
   "public_slug": "christmas-at-first-calvary-2026-12-24",
   "city_slug": "springfield",
   "path": "/events/springfield/christmas-at-first-calvary-2026-12-24/",

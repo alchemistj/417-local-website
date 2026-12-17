@@ -2,10 +2,10 @@
   "id": "d98ea76b-4042-49d6-baf8-e2c76252c884",
   "slug": "movie-matinee-forrest-gump",
   "title": "Movie Matinee: Forrest Gump",
-  "seo_title": "Forrest Gump Movie Matinee at the Gillioz Theatre",
-  "description": "Watch the film Forrest Gump on the big screen in an afternoon matinee screening.",
-  "display_title": "Forrest Gump Movie Matinee",
-  "hook": "Watch Forrest Gump on the big screen at an afternoon matinee in a historic downtown theatre.",
+  "seo_title": "Forrest Gump Movie Matinee at Gillioz Theatre",
+  "description": "Watch the 1994 film Forrest Gump on the big screen, following Forrest (Tom Hanks) from the football field to Vietnam to a shrimp boat as he holds onto his love for Jenny. Tickets run $0 to $10 with general admission seating, and a ticket, snack and non-alcoholic drink combo is available. Seniors 60+ get a free combo ticket with ID on arrival, and ADA seating can be reserved by calling 417-863-9491.",
+  "display_title": "Movie Matinee: Forrest Gump",
+  "hook": "Watch Tom Hanks as Forrest Gump on the big screen, with a snack-and-drink combo available. Tickets $0 to $10, and seniors 60+ get a free combo ticket.",
   "suits": null,
   "start": "2027-04-07T19:00:00+00:00",
   "end": null,
@@ -20,16 +20,17 @@
   },
   "categories": [
     "film",
-    "arts-and-theater"
+    "arts-and-theater",
+    "sports"
   ],
-  "price": null,
-  "is_free": null,
-  "registration_url": "https://gillioztheatre.com/event/movie-matinee-forrest-gump/gillioz-theatre/e-springfield-missouri",
+  "price": "$0 to $10",
+  "is_free": false,
+  "registration_url": "https://www.etix.com/ticket/p/38894253/movie-matineeforrest-gump-springfield-gillioz-theatre?partner_id=100",
   "image_url": "https://gillioztheatre.com/wp-content/uploads/2026/12/movie-matinee-forrest-gump.jpeg",
   "source_urls": [
     "https://gillioztheatre.com/event/movie-matinee-forrest-gump/gillioz-theatre/e-springfield-missouri"
   ],
-  "updated_at": "2026-12-16T10:47:12.436Z",
+  "updated_at": "2026-12-17T10:45:45.457Z",
   "public_slug": "movie-matinee-forrest-gump-2027-04-07",
   "city_slug": "springfield",
   "path": "/events/springfield/movie-matinee-forrest-gump-2027-04-07/",

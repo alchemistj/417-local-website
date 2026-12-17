@@ -1,0 +1,38 @@
+{
+  "id": "7c8f7f80-7372-4dbd-b1ee-078b4ae5740c",
+  "slug": "a-very-grinchy-christmas-at-the-discovery-center",
+  "title": "A Very Grinchy Christmas at the Discovery Center",
+  "seo_title": "A Very Grinchy Christmas at the Discovery Center",
+  "description": "Visit Santa and the Grinch, get a holiday photo, and spend the rest of your visit exploring the museum. It suits families, and holiday activities are included with museum admission.",
+  "display_title": "A Very Grinchy Christmas",
+  "hook": "Meet Santa and the Grinch, pose for a holiday photo, then explore the museum. Holiday activities are included with museum admission.",
+  "suits": "whole_family",
+  "start": "2026-12-19T16:00:00+00:00",
+  "end": "2026-12-19T20:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Discovery Center of Springfield",
+  "address": "438 E St. Louis St.",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Discovery Center of Springfield",
+    "website": "https://www.discoverycenter.org/"
+  },
+  "categories": [
+    "arts-and-theater",
+    "holiday",
+    "family"
+  ],
+  "price": "Included with museum admission",
+  "is_free": null,
+  "registration_url": "https://www.discoverycenter.org/event/a-very-grinchy-christmas-at-the-discovery-center-3",
+  "image_url": null,
+  "source_urls": [
+    "https://www.discoverycenter.org/event/a-very-grinchy-christmas-at-the-discovery-center-3"
+  ],
+  "updated_at": "2026-12-17T10:45:45.457Z",
+  "public_slug": "very-grinchy-christmas-at-discovery-center-2026-12-19",
+  "city_slug": "springfield",
+  "path": "/events/springfield/very-grinchy-christmas-at-discovery-center-2026-12-19/",
+  "action_type": "details"
+}

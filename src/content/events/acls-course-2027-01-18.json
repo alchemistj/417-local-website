@@ -3,9 +3,9 @@
   "slug": "acls-course",
   "title": "ACLS Course",
   "seo_title": "ACLS Provider Course with AHA Certification",
-  "description": "Learn advanced life support and team resuscitation skills in this two-day ACLS Provider course. Completing it earns you AHA certification.",
+  "description": "Learn advanced life support and team resuscitation skills in this two-day ACLS Provider course. You finish with your AHA certification.",
   "display_title": "ACLS Provider Course",
-  "hook": "Practice advanced life support and team resuscitation skills over two days and earn your AHA certification.",
+  "hook": "Learn advanced life support and team resuscitation skills, and leave with your AHA certification after two days.",
   "suits": "adults",
   "start": "2027-01-18T14:00:00+00:00",
   "end": "2027-01-19T22:30:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/acls-course-tickets-1993482144758"
   ],
-  "updated_at": "2026-12-16T10:47:12.436Z",
+  "updated_at": "2026-12-17T10:45:45.457Z",
   "public_slug": "acls-course-2027-01-18",
   "city_slug": "springfield",
   "path": "/events/springfield/acls-course-2027-01-18/",

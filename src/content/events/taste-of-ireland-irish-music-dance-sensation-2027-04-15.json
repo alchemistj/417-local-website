@@ -1,0 +1,36 @@
+{
+  "id": "c8788a81-bac7-46b0-ba9c-2869ccb30220",
+  "slug": "a-taste-of-ireland-the-irish-music-dance-sensation",
+  "title": "A Taste of Ireland – The Irish Music & Dance Sensation",
+  "seo_title": "A Taste of Ireland: Irish Music and Dance Show",
+  "description": "A live stage show of Irish music and dance.",
+  "display_title": "A Taste of Ireland",
+  "hook": null,
+  "suits": null,
+  "start": "2027-04-16T00:30:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Gillioz Theatre",
+  "address": "325 Park Central, E Springfield, Missouri",
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://gillioztheatre.com/event/a-taste-of-ireland-the-irish-music-dance-sensation/gillioz-theatre/e-springfield-missouri",
+  "image_url": "https://gillioztheatre.com/wp-content/uploads/2026/10/a-taste-of-ireland-the-irish-music-dance-sensation.jpeg",
+  "source_urls": [
+    "https://gillioztheatre.com/event/a-taste-of-ireland-the-irish-music-dance-sensation/gillioz-theatre/e-springfield-missouri"
+  ],
+  "updated_at": "2026-12-17T10:45:45.457Z",
+  "public_slug": "taste-of-ireland-irish-music-dance-sensation-2027-04-15",
+  "city_slug": "springfield",
+  "path": "/events/springfield/taste-of-ireland-irish-music-dance-sensation-2027-04-15/",
+  "action_type": "tickets"
+}

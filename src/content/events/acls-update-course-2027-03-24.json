@@ -2,10 +2,10 @@
   "id": "145be496-6527-45e5-9788-8d3289413e3e",
   "slug": "acls-update-course",
   "title": "ACLS Update Course",
-  "seo_title": "ACLS Update Course: Renew AHA ACLS Certification",
-  "description": "Refresh your advanced cardiac life support skills and renew your AHA ACLS Provider certification in a one-day course. It suits healthcare professionals who need to keep their ACLS credential current.",
+  "seo_title": "ACLS Update Course: AHA Provider Renewal",
+  "description": "Refresh your advanced cardiac life support skills and renew your AHA ACLS Provider certification. The course runs from 8:00 AM to 4:30 PM.",
   "display_title": "ACLS Update Course",
-  "hook": "Refresh advanced life support skills and renew your AHA ACLS Provider card in one day-long course, running from 8:00 AM to 4:30 PM.",
+  "hook": "Refresh advanced life support skills and renew your AHA ACLS Provider certification in one day-long course, running 8:00 AM to 4:30 PM.",
   "suits": "adults",
   "start": "2027-03-24T13:00:00+00:00",
   "end": "2027-03-24T21:30:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://www.eventbrite.com/e/acls-update-course-tickets-2002301602995"
   ],
-  "updated_at": "2026-12-16T10:47:12.436Z",
+  "updated_at": "2026-12-17T10:45:45.457Z",
   "public_slug": "acls-update-course-2027-03-24",
   "city_slug": "springfield",
   "path": "/events/springfield/acls-update-course-2027-03-24/",

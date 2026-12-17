@@ -2,11 +2,11 @@
   "id": "554d17c5-f214-45cb-892a-97860a0d5d23",
   "slug": "barks-beads-a-mardi-gras-gala",
   "title": "Barks & Beads | A Mardi Gras Gala",
-  "seo_title": "Barks & Beads Mardi Gras Gala in Bolivar",
-  "description": "A Mardi Gras-themed gala hosted by the Polk County Humane Society. The evening runs from 5:30 to 9:00 PM.",
+  "seo_title": "Barks & Beads Mardi Gras Gala Benefiting PCHS",
+  "description": "A Mardi Gras fundraiser gala with a Cajun-inspired dinner, live jazz and a Key Wall where mystery keys try to unlock a treasure chest prize. It suits grown-ups who like dressing up, with festive cocktail attire, masks, beads and purple, green and gold encouraged, and all proceeds help provide food, shelter and medical care for dogs and cats at Polk County Humane Society. Tickets are $100 per person and include dinner and live jazz, while fundraising games require separate donations.",
   "display_title": "Barks & Beads Mardi Gras Gala",
-  "hook": null,
-  "suits": null,
+  "hook": "Dine on Cajun-inspired food, hear live jazz and try the Key Wall, all for shelter pets.",
+  "suits": "adults",
   "start": "2027-02-06T23:30:00+00:00",
   "end": "2027-02-07T03:00:00+00:00",
   "timezone": "America/Chicago",
@@ -19,18 +19,17 @@
     "website": null
   },
   "categories": [
-    "community",
-    "family",
-    "festivals"
+    "live-music",
+    "community"
   ],
-  "price": null,
-  "is_free": null,
-  "registration_url": "https://happeningnext.com/event/barks-andamp-beads-a-mardi-gras-gala-eid3a0egib3q5",
+  "price": "$100 per person",
+  "is_free": false,
+  "registration_url": "https://www.polkcountyhumanesociety.org/event-details/barks-beads-a-mardi-gras-gala",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy9lNTBhMTdiYTc0YzY2ZDZlOTU3M2YyMmU2MjVjODdjNWM3NDljNDBhMDM5ZTAwZGMzZjgyMDFkY2E5YWUzZTVlLXJpbWctdzEyMDAtaDYyOC1kYzE4MDgxOC1nbWlyP3Y9MTc5NzMyMDE2OA.avif",
   "source_urls": [
     "https://happeningnext.com/event/barks-andamp-beads-a-mardi-gras-gala-eid3a0egib3q5"
   ],
-  "updated_at": "2026-12-16T10:47:12.436Z",
+  "updated_at": "2026-12-17T10:45:45.457Z",
   "public_slug": "barks-beads-mardi-gras-gala-2027-02-06",
   "city_slug": "bolivar",
   "path": "/events/bolivar/barks-beads-mardi-gras-gala-2027-02-06/",

@@ -1,0 +1,36 @@
+{
+  "id": "619a6920-f030-4038-b2b6-f07a8115a67f",
+  "slug": "bransons-famous-baldknobbers-vintage-show",
+  "title": "Branson's Famous Baldknobbers Vintage Show",
+  "seo_title": "Baldknobbers Vintage Show at Hughes Brothers Theatre",
+  "description": "A country music variety show from Branson's first and longest running act, with country hits, comedy, classic rock, patriotic salutes and gospel music. The Vintage show goes back to the roots of Baldknobbers and Branson entertainment, now performed by its third generation of performers.",
+  "display_title": "Baldknobbers Vintage Show",
+  "hook": "Hear country hits, classic rock and gospel, and laugh along with comedy from Branson's longest running show, now 65 years old.",
+  "suits": null,
+  "start": "2027-04-15T19:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "The Hughes Brothers Theatre",
+  "address": "3425 W 76 Country Blvd, Branson, MO 65616",
+  "city": "Branson",
+  "state": "MO",
+  "organizer": {
+    "name": "Branson's Famous Baldknobbers",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://tickets.baldknobbers.com/baldknobbers/2027-04-15",
+  "image_url": null,
+  "source_urls": [
+    "https://tickets.baldknobbers.com/baldknobbers/2027-04-15"
+  ],
+  "updated_at": "2026-12-17T10:45:45.457Z",
+  "public_slug": "branson-s-famous-baldknobbers-vintage-show-2027-04-15",
+  "city_slug": "branson",
+  "path": "/events/branson/branson-s-famous-baldknobbers-vintage-show-2027-04-15/",
+  "action_type": "details"
+}

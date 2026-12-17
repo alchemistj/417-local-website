@@ -1,0 +1,36 @@
+{
+  "id": "b2291663-bc0d-4430-9af4-8ae3b7c66ec1",
+  "slug": "holiday-break-at-the-exploreum-special-holiday-hours",
+  "title": "Holiday Break at the Exploreum - Special Holiday Hours",
+  "seo_title": "Holiday Break at the Exploreum: Special Holiday Hours",
+  "description": "The Schroeder Family Exploreum is open with special holiday hours during the holiday break.",
+  "display_title": "Holiday Break at the Exploreum",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-23T18:00:00+00:00",
+  "end": "2026-12-24T00:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "300 Main St., Joplin, MO, United States, Missouri 64801",
+  "address": "304 N Main St Rd, Joplin, MO 64801-2172, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Schroeder Family Exploreum",
+    "website": null
+  },
+  "categories": [
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/holiday-break-at-the-exploreum-special-holiday-hours-eid3a0egowhcl",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czIvYmFubmVycy80MDZhMjNmYjE3YWI5ZGU2YjhiN2U5OTdiZDgwMjEzODU1OWM3MGU3YTU3M2I2MGNjYjlmNmYyYzJkMTc0ZGE3LXJpbWctdzEyMDAtaDYyOC1kYzA4NDg3OC1nbWlyP3Y9MTc5NzQyMDAzMw.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/holiday-break-at-the-exploreum-special-holiday-hours-eid3a0egowhcl"
+  ],
+  "updated_at": "2026-12-17T10:45:45.457Z",
+  "public_slug": "holiday-break-at-exploreum-special-holiday-hours-2026-12-23",
+  "city_slug": "joplin",
+  "path": "/events/joplin/holiday-break-at-exploreum-special-holiday-hours-2026-12-23/",
+  "action_type": "details"
+}

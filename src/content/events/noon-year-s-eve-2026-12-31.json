@@ -2,10 +2,10 @@
   "id": "13c2983c-492a-4eff-862a-cc559f2977a1",
   "slug": "noon-years-eve",
   "title": "Noon Year's Eve",
-  "seo_title": "Noon Year's Eve Dance Party & Balloon Drop",
-  "description": "Dance at a morning party that ends with a balloon drop of over 4,000 balloons at noon, then explore the Center, including the all-new Fire Station 3.14 made with the Springfield Fire Department. It suits the whole family looking for a daytime New Year's celebration. It's included with admission and free for Discovery Center members.",
+  "seo_title": "Noon Year's Eve Balloon Drop at Discovery Center",
+  "description": "Dance at a family dance party, then watch a balloon drop with over 4,000 balloons at noon, and explore the Center, including the all-new Fire Station 3.14 made with the Springfield Fire Department. It suits the whole family, with a New Year's countdown that comes at midday. The party is included with admission and free for Discovery Center Members.",
   "display_title": "Noon Year's Eve",
-  "hook": "Dance, watch 4,000+ balloons drop at noon, and explore the new Fire Station 3.14. Included with admission; members get in free.",
+  "hook": "Dance, then watch 4,000+ balloons drop at noon and explore the new Fire Station 3.14. Included with admission; free for members.",
   "suits": "whole_family",
   "start": "2026-12-31T16:00:00+00:00",
   "end": null,
@@ -21,16 +21,16 @@
   "categories": [
     "arts-and-theater",
     "family",
-    "holiday"
+    "festivals"
   ],
-  "price": "Included with admission",
+  "price": null,
   "is_free": null,
   "registration_url": "https://www.discoverycenter.org/event/noon",
   "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy82ZTlmY2MzNDM0MWQ0YzdiMGE1ZTRmNjU2MjJkNDc0MzEyZGY4MTEyMDU0MzdhYmYzYmM3ZDc3NmU1MzljMjlkLXJpbWctdzk2MC1oNTAzLWRjMDgwODA4LWdtaXI_dj0xNzk2NjMyNjUw.avif",
   "source_urls": [
     "https://www.discoverycenter.org/event/noon"
   ],
-  "updated_at": "2026-12-16T10:47:12.436Z",
+  "updated_at": "2026-12-17T10:45:45.457Z",
   "public_slug": "noon-year-s-eve-2026-12-31",
   "city_slug": "springfield",
   "path": "/events/springfield/noon-year-s-eve-2026-12-31/",
