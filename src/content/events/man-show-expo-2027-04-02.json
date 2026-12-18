@@ -2,10 +2,10 @@
   "id": "1ea27e93-90f4-44f2-81f7-893d8b9ecab4",
   "slug": "the-man-show-expo-2027",
   "title": "The Man Show Expo 2027",
-  "seo_title": "The Man Show Expo 2027 in Springfield, MO",
-  "description": "Browse over 75,000 sq. ft. of indoor exhibits covering garage upgrades, grills, home renovation ideas, home and automotive audio, and hobbies, with try-before-you-buy demos and a Game Room by Kinney Billiards. Cold beer, BBQ and moonshine samples are on hand, and on Saturday the AMP'D Up in the Ozarks Car Show shows cars, trucks, ATVs and motorcycles in front of the E-Plex. It is billed as a family friendly, two-day expo aimed at men's interests at work and at home.",
+  "seo_title": "The Man Show Expo 2027 Springfield Fairgrounds",
+  "description": "Browse over 75,000 sq. ft. of indoor exhibits with garage upgrades, grills, home renovation ideas, audio equipment and hobbies, plus try-before-you-buy demos, a Game Room, BBQ, cold beer and moonshine samples. It is a two-day family friendly expo, and on Saturday the AMP'D Up in the Ozarks Car Show shows cars, trucks, ATVs and motorcycles in front of the E-Plex.",
   "display_title": "The Man Show Expo",
-  "hook": "Try out grills, audio gear and garage upgrades, then shoot pool and see Saturday's car show. Doors open Friday evening and Saturday morning.",
+  "hook": "Try out grills, garage gear and car audio, then grab BBQ and see Saturday's car show. Two days, and the show is family friendly.",
   "suits": "whole_family",
   "start": "2027-04-02T20:00:00+00:00",
   "end": "2027-04-03T22:00:00+00:00",
@@ -19,7 +19,7 @@
     "website": null
   },
   "categories": [
-    "networking"
+    "festivals"
   ],
   "price": null,
   "is_free": null,
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/the-man-show-expo-2027-eid3a0dqrquka"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "man-show-expo-2027-04-02",
   "city_slug": "springfield",
   "path": "/events/springfield/man-show-expo-2027-04-02/",

@@ -2,10 +2,10 @@
   "id": "2780a7cf-6632-4acf-8c3a-5d362c65764b",
   "slug": "the-glo-market",
   "title": "The GLO Market",
-  "seo_title": "The GLO Market: Community Market in Springfield",
-  "description": "The GLO Market is a community market hosted by The GLO Center, where you can browse and shop. It runs for about four hours in the afternoon.",
+  "seo_title": "The GLO Market in Springfield, MO",
+  "description": "A community market hosted by The GLO Center, running for four hours on a Saturday afternoon.",
   "display_title": "The GLO Market",
-  "hook": "Browse a community market hosted by The GLO Center, with four hours in the afternoon to wander and shop.",
+  "hook": null,
   "suits": null,
   "start": "2026-12-19T18:00:00+00:00",
   "end": "2026-12-19T22:00:00+00:00",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://allevents.in/springfield/the-glo-market/200031207900229"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "glo-market-2026-12-19",
   "city_slug": "springfield",
   "path": "/events/springfield/glo-market-2026-12-19/",

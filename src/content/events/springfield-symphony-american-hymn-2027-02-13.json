@@ -3,9 +3,9 @@
   "slug": "springfield-symphony-an-american-hymn",
   "title": "Springfield Symphony: An American Hymn",
   "seo_title": "Springfield Symphony: An American Hymn",
-  "description": "The Springfield Symphony plays sacred works by American composers, including Bernstein's Chichester Psalms with the Combined University Choirs, Copland's Appalachian Spring built around the Shaker hymn Simple Gifts, and Jessie Montgomery's Starburst fanfare. The program invites reflection on the sacred and holy.",
+  "description": "The Springfield Symphony plays sacred works by American composers, including Bernstein's Chichester Psalms with the Combined University Choirs and Copland's Appalachian Spring, built around the Shaker hymn Simple Gifts. The evening closes with Jessie Montgomery's Starburst, a sparkling fanfare. It suits anyone who wants a reflective night of orchestral and choral music.",
   "display_title": "Springfield Symphony: An American Hymn",
-  "hook": "Hear Bernstein's Chichester Psalms with university choirs and Copland's Appalachian Spring, built on the Shaker hymn Simple Gifts.",
+  "hook": "Hear Bernstein's Chichester Psalms with university choirs, then Copland's Simple Gifts in Appalachian Spring.",
   "suits": null,
   "start": "2027-02-14T01:30:00+00:00",
   "end": null,
@@ -15,8 +15,8 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Springfield Symphony Orchestra",
-    "website": null
+    "name": "Juanita K. Hammons Hall for the Performing Arts",
+    "website": "https://www.hammonshall.com/"
   },
   "categories": [
     "live-music",
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://www.hammonshall.com/viewshow.aspx?ID=4077"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "springfield-symphony-american-hymn-2027-02-13",
   "city_slug": "springfield",
   "path": "/events/springfield/springfield-symphony-american-hymn-2027-02-13/",

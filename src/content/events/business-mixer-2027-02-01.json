@@ -1,0 +1,36 @@
+{
+  "id": "eb0cad81-9163-4780-931c-e8294481d82c",
+  "slug": "the-business-mixer",
+  "title": "The Business Mixer",
+  "seo_title": "The Business Mixer at Where House Bar",
+  "description": "A business networking mixer where you meet other local professionals and business owners over drinks. It runs about three hours in the evening.",
+  "display_title": "The Business Mixer",
+  "hook": "Meet local professionals and business owners at a bar mixer that runs three hours, so you can drop in after work.",
+  "suits": "21_plus",
+  "start": "2027-02-01T23:00:00+00:00",
+  "end": "2027-02-02T02:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Where House Bar",
+  "address": "2463 W. Sunshine St. #120,Springfield, Missouri, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "We&Co",
+    "website": null
+  },
+  "categories": [
+    "networking"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/the-business-mixer-eid3a0egop64t",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy9hZTlhZWNjYWNmZTcwM2U4N2Y4YWFiMjE1YzI4OTM5ODU5ZGU2MTMzN2JkNzRlYTMwNWRmYjE3M2NhN2Q3ZDc2LXJpbWctdzEyMDAtaDYyOC1kYzA4MjgwOC1nbWlyP3Y9MTc5NzQxOTM2NQ.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/the-business-mixer-eid3a0egop64t"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "business-mixer-2027-02-01",
+  "city_slug": "springfield",
+  "path": "/events/springfield/business-mixer-2027-02-01/",
+  "action_type": "details"
+}

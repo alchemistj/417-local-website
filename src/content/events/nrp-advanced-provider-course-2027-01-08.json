@@ -3,9 +3,9 @@
   "slug": "nrp-advanced-provider-course",
   "title": "NRP Advanced Provider Course",
   "seo_title": "NRP Advanced Provider Course in Springfield, MO",
-  "description": "Learn advanced newborn resuscitation skills in this NRP Advanced Provider course and earn your AAP/AHA NRP certification. It suits healthcare professionals who care for newborns and need or want to renew this credential. The class runs about three and a half hours.",
+  "description": "Learn advanced newborn resuscitation skills in this NRP Advanced Provider course. You can earn your AAP/AHA NRP certification. It runs about three and a half hours in the morning.",
   "display_title": "NRP Advanced Provider Course",
-  "hook": "Learn advanced newborn resuscitation skills and earn your AAP/AHA NRP certification. The course runs about three and a half hours.",
+  "hook": "Learn advanced newborn resuscitation skills and earn your AAP/AHA NRP certification in a morning class of about three and a half hours.",
   "suits": "adults",
   "start": "2027-01-08T14:00:00+00:00",
   "end": "2027-01-08T17:30:00+00:00",
@@ -19,19 +19,18 @@
     "website": null
   },
   "categories": [
-    "professional-development",
-    "classes-and-workshops"
+    "professional-development"
   ],
   "price": null,
   "is_free": null,
   "registration_url": "https://www.eventbrite.com/e/nrp-advanced-provider-course-tickets-1993489522826",
-  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190924321%2F42710748964%2F1%2Foriginal.20260812-201351?crop=focalpoint&fit=crop&w=492&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.504&s=d8ce8fe604b5373467c6042878290218",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190924321%2F42710748964%2F1%2Foriginal.20260812-201351?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.061&fp-y=0.504&s=d71c3935ef8758864d8b35acf2a1d539",
   "source_urls": [
     "https://www.eventbrite.com/e/nrp-advanced-provider-course-tickets-1993489522826"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "nrp-advanced-provider-course-2027-01-08",
   "city_slug": "springfield",
   "path": "/events/springfield/nrp-advanced-provider-course-2027-01-08/",
-  "action_type": "signup"
+  "action_type": "details"
 }

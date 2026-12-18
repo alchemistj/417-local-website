@@ -1,0 +1,36 @@
+{
+  "id": "4536f008-35fb-4e21-99cc-3f4239591d08",
+  "slug": "springfield-job-fair-springfield-career-fair",
+  "title": "Springfield Job Fair - Springfield Career Fair",
+  "seo_title": "Springfield Job Fair and Career Fair",
+  "description": "Meet with employers who are hiring in Springfield and talk with them about open positions. The fair runs for about four hours.",
+  "display_title": "Springfield Job Fair",
+  "hook": "Meet employers who are hiring in Springfield and talk through open jobs in person. The fair runs about four hours, so you can drop in anytime.",
+  "suits": null,
+  "start": "2027-01-12T17:00:00+00:00",
+  "end": "2027-01-12T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Springfield",
+  "address": "Job Fair, Springfield, MO, 65806",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/springfield-job-fair-springfield-career-fair-registration-2007136490273",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196989604%2F211523508959%2F1%2Foriginal.20261031-160723?w=400&auto=format%2Ccompress&q=75&sharp=10&s=dbdf243c47842b37b8a8d26d39d3625f",
+  "source_urls": [
+    "https://www.eventbrite.com/e/springfield-job-fair-springfield-career-fair-registration-2007136490273"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "springfield-job-fair-springfield-career-fair-2027-01-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/springfield-job-fair-springfield-career-fair-2027-01-12/",
+  "action_type": "register"
+}

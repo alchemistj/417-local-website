@@ -1,0 +1,36 @@
+{
+  "id": "35ae6872-61d8-4d9e-8648-be0d1ace5a6a",
+  "slug": "springfield-technology-job-fair-springfield-career-fair",
+  "title": "Springfield Technology Job Fair - Springfield Career Fair",
+  "seo_title": "Springfield Technology Job Fair",
+  "description": "A career fair focused on technology jobs, where job seekers can meet hiring employers in person. It runs for about four hours.",
+  "display_title": "Springfield Technology Job Fair",
+  "hook": "Meet employers hiring for technology roles at a career fair that runs about four hours, so you can stop by when it suits you.",
+  "suits": "adults",
+  "start": "2027-01-28T17:00:00+00:00",
+  "end": "2027-01-28T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Springfield",
+  "address": "Job Fair, Springfield, MO, 65806",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/springfield-technology-job-fair-springfield-career-fair-registration-2006622475842",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195807128%2F211523508959%2F1%2Foriginal.20261014-190033?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ecec00ac984568a861bab4a4160370d7",
+  "source_urls": [
+    "https://www.eventbrite.com/e/springfield-technology-job-fair-springfield-career-fair-registration-2006622475842"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "springfield-technology-job-fair-springfield-career-fair-2027-01-28",
+  "city_slug": "springfield",
+  "path": "/events/springfield/springfield-technology-job-fair-springfield-career-fair-2027-01-28/",
+  "action_type": "register"
+}

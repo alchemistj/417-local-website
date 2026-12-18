@@ -1,0 +1,36 @@
+{
+  "id": "56ef5d6b-e7dd-4ce8-a2f6-f5cfe7cd7d93",
+  "slug": "extraordinary-lodge-conferece",
+  "title": "Extraordinary Lodge Conferece",
+  "seo_title": "Extraordinary Lodge Conference",
+  "description": "This is a two-day lodge conference hosted by the Extraordinary Lodge Conference, running from Friday evening into Saturday evening.",
+  "display_title": "Extraordinary Lodge Conference",
+  "hook": null,
+  "suits": null,
+  "start": "2027-04-17T01:00:00+00:00",
+  "end": "2027-04-18T00:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Gate of the Temple Lodge",
+  "address": "1700 N Boonville Ave,Springfield, Missouri, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Extraordinary Lodge Conference",
+    "website": null
+  },
+  "categories": [
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/extraordinary-lodge-conferece-eid3a0e7igse9",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czcvYmFubmVycy9mN2JiMDNjOGNmNTczYjA3OWI5NjM2NjMzMDQxZjFlNDlhOWVhZWFlOWU3OWVhOGM5Yjc3NGFmNGI3ZTQ0NjRjLXJpbWctdzEyMDAtaDkwMC1kYzA4MTgyOC1nbWlyP3Y9MTc5Mjc3Mjk0OQ.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/extraordinary-lodge-conferece-eid3a0e7igse9"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "extraordinary-lodge-conferece-2027-04-16",
+  "city_slug": "springfield",
+  "path": "/events/springfield/extraordinary-lodge-conferece-2027-04-16/",
+  "action_type": "details"
+}

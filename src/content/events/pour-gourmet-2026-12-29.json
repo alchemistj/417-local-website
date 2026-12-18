@@ -1,12 +1,12 @@
 {
   "id": "29e0b4b8-ffd2-455f-8a91-2e63e2c7f290",
-  "slug": "pour-gourmet-tour",
-  "title": "Pour & Gourmet Tour",
-  "seo_title": "Pour & Gourmet Tour at Big Cedar Lodge",
-  "description": "Take a progressive tasting tour through five iconic spots at Big Cedar Lodge, sampling food and pours along the way. The tour runs about three hours.",
-  "display_title": "Pour & Gourmet Tour",
-  "hook": "Taste your way through five iconic Big Cedar Lodge spots on a progressive food and pour tour that runs about three hours.",
-  "suits": null,
+  "slug": "pour-gourmet-tour-winter-edition",
+  "title": "Pour & Gourmet Tour: Winter Edition",
+  "seo_title": "Pour & Gourmet Tour: Winter Edition at Big Cedar Lodge",
+  "description": "Take a progressive tasting tour across five iconic locations at Big Cedar Lodge, sampling food and drink along the way. The tour runs about three hours.",
+  "display_title": "Pour & Gourmet Tour: Winter Edition",
+  "hook": "Taste your way through five Big Cedar Lodge locations on a progressive food and drink tour that runs about three hours.",
+  "suits": "21_plus",
   "start": "2026-12-29T22:30:00+00:00",
   "end": "2026-12-30T01:30:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://bigcedar.com/activity/pour-gourmet-tour"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "pour-gourmet-2026-12-29",
   "city_slug": "branson",
   "path": "/events/branson/pour-gourmet-2026-12-29/",

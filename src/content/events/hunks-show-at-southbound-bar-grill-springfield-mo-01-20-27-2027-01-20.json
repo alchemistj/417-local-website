@@ -1,0 +1,36 @@
+{
+  "id": "5e29e7b7-6787-45dc-856e-c25cbaebc838",
+  "slug": "hunks-the-show-at-southbound-bar-grill-springfield-mo-01-20-27",
+  "title": "HUNKS The Show at Southbound Bar & Grill (Springfield, MO) 01/20/27",
+  "seo_title": "HUNKS The Show at Southbound Bar & Grill",
+  "description": "A live male revue billed as a girls' night out, held at a bar and grill. It runs about two hours.",
+  "display_title": "HUNKS The Show",
+  "hook": "Laugh and cheer with your girlfriends at a live male revue billed as a girls' night out. It runs about two hours.",
+  "suits": "21_plus",
+  "start": "2027-01-21T02:00:00+00:00",
+  "end": "2027-01-21T04:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Southbound Bar & Grill",
+  "address": "5739 South Campbell Avenue, Springfield, MO, 65810",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/hunks-the-show-at-southbound-bar-grill-springfield-mo-012027-tickets-2004532161656",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190610833%2F74400268609%2F1%2Foriginal.20260808-161854?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fdd9ef6aece77e67ef23e7783083d35d",
+  "source_urls": [
+    "https://www.eventbrite.com/e/hunks-the-show-at-southbound-bar-grill-springfield-mo-012027-tickets-2004532161656"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "hunks-show-at-southbound-bar-grill-springfield-mo-01-20-27-2027-01-20",
+  "city_slug": "springfield",
+  "path": "/events/springfield/hunks-show-at-southbound-bar-grill-springfield-mo-01-20-27-2027-01-20/",
+  "action_type": "details"
+}

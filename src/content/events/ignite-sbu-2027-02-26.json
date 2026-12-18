@@ -1,0 +1,38 @@
+{
+  "id": "4775b705-5d84-47de-b08a-1869a04a084d",
+  "slug": "ignite-sbu",
+  "title": "Ignite SBU",
+  "seo_title": "Ignite SBU Overnight Student Event in Bolivar",
+  "description": "Ignite SBU is a community and family festival event hosted by SBU Student Life that runs from Friday evening into Saturday afternoon.",
+  "display_title": "Ignite SBU",
+  "hook": null,
+  "suits": null,
+  "start": "2027-02-27T00:00:00+00:00",
+  "end": "2027-02-27T21:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Southwest Baptist University",
+  "address": "1600 University Avenue, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "SBU Student Life",
+    "website": null
+  },
+  "categories": [
+    "community",
+    "family",
+    "festivals"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/ignite-sbu-eid1ef0lahm2fwr",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czMvYmFubmVycy85OWVlZTU1NjAwNmVhNGQ3NTkzM2UwMDQ0MGYxMGJmNTcxYWM2ZWQzNWE2ZjAzYTUzNTIxZTIyZGVlZDg1MzU2LXJpbWctdzEyMDAtaDEwNDAtZGNmOGY4ZjgtZ21pci5wbmc_dj0xNzk3NTM1OTg0.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/ignite-sbu-eid1ef0lahm2fwr"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "ignite-sbu-2027-02-26",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/ignite-sbu-2027-02-26/",
+  "action_type": "details"
+}

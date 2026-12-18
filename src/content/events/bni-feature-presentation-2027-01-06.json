@@ -1,0 +1,36 @@
+{
+  "id": "a62b7b6e-5ea3-4dcb-b7a5-8e05e5770c1a",
+  "slug": "bni-feature-presentation",
+  "title": "BNI Feature Presentation",
+  "seo_title": "BNI Feature Presentation Networking Meeting",
+  "description": "A business networking meeting where members of a BNI group hear a featured presentation from a local business owner. It suits professionals and small business owners looking to build referral connections.",
+  "display_title": "BNI Feature Presentation",
+  "hook": null,
+  "suits": "adults",
+  "start": "2027-01-06T15:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Pasta Express",
+  "address": "3250 E Battlefield St,Springfield,MO,United States, Springfield, MO",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": "Christian Electrical Services LLC",
+    "website": null
+  },
+  "categories": [
+    "networking"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/bni-feature-presentation-eid3a0egiqu7p",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czkvYmFubmVycy9iNzQ2MjU1ZjhmZmM4YjA4MTk1ODNkYWViNWNlN2Y2NDQ1NTE4Y2E0NWFhNjNjMDgwZjU4MTQ0M2M1NzJiZjkxLXJpbWctdzEyMDAtaDkwMC1kYzA4MDgwOC1nbWlyP3Y9MTc5NzMyNzE3NQ.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/bni-feature-presentation-eid3a0egiqu7p"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "bni-feature-presentation-2027-01-06",
+  "city_slug": "springfield",
+  "path": "/events/springfield/bni-feature-presentation-2027-01-06/",
+  "action_type": "details"
+}

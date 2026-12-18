@@ -3,10 +3,10 @@
   "slug": "meal-prepping-101-chicken-tortilla-soup",
   "title": "Meal Prepping 101: Chicken Tortilla Soup",
   "seo_title": "Meal Prepping 101: Chicken Tortilla Soup Class",
-  "description": "Make your own four-quart batch of from-scratch chicken tortilla soup in a hands-on workshop with Chef Zach, who guides you through building layers of flavor and preparing fresh ingredients. Each guest leaves with four quarts of ready-made soup and a take-home recipe.",
+  "description": "Cook your own four-quart batch of made-from-scratch chicken tortilla soup in a hands-on workshop led by Chef Zach, learning how to build layers of flavor and prep fresh ingredients efficiently. Everyone leaves with four quarts of soup and a take-home recipe, which suits home cooks who want an easier weekly meal prep routine.",
   "display_title": "Meal Prepping 101: Chicken Tortilla Soup",
-  "hook": "Cook a four-quart batch of chicken tortilla soup with Chef Zach and take it home with the recipe. The class runs two hours.",
-  "suits": null,
+  "hook": "Cook your own four-quart batch of chicken tortilla soup with Chef Zach and take it home with the recipe. The class runs about two hours.",
+  "suits": "adults",
   "start": "2027-01-13T00:00:00+00:00",
   "end": "2027-01-13T02:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://finleyfarmsmo.com/events/meal-prepping-101-chicken-tortilla-soup"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "meal-prepping-101-chicken-tortilla-soup-2027-01-12",
   "city_slug": "springfield",
   "path": "/events/springfield/meal-prepping-101-chicken-tortilla-soup-2027-01-12/",

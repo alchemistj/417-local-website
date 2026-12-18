@@ -2,24 +2,23 @@
   "id": "f06b8f5c-d83f-44b5-ae71-ac4154d68702",
   "slug": "the-harlem-globetrotters",
   "title": "The Harlem Globetrotters",
-  "seo_title": "Harlem Globetrotters Rivalry Tour 2027",
-  "description": "Watch the Harlem Globetrotters take on the Washington Generals in the Rivalry Tour, with fans pulled onto the court and a spot on the jumbotron. It suits families and fans of all ages, and a free pre-game tip-off party starts when doors open. Parking is $20 general or $50 premium, and can be bought in advance or by credit card at the lot entrance.",
-  "display_title": "Harlem Globetrotters Rivalry Tour",
-  "hook": "Cheer the Globetrotters against the Washington Generals, with fans pulled onto the court.",
+  "seo_title": "Harlem Globetrotters 2027 Rivalry Tour",
+  "description": "The Harlem Globetrotters play the Washington Generals on their all-new 2027 Rivalry Tour, with fans helping decide the game, getting pulled onto the court and taking over the jumbotron. A free pre-game tip-off party starts when doors open, and it suits families and fans of all ages. Parking is $20, or $50 for premium, and can be bought in advance or by credit card at the lot entrance.",
+  "display_title": "The Harlem Globetrotters",
+  "hook": "Cheer as fans get pulled onto the court to help decide the game, with a free pre-game party when doors open. Parking is $20.",
   "suits": "whole_family",
   "start": "2027-03-17T00:00:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
   "venue": "Great Southern Bank Arena",
-  "address": null,
+  "address": "901 S. National Ave.",
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Missouri State University",
+    "name": null,
     "website": null
   },
   "categories": [
-    "live-music",
     "sports",
     "family"
   ],
@@ -30,7 +29,7 @@
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4092"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "harlem-globetrotters-rivalry-2027-03-16",
   "city_slug": "springfield",
   "path": "/events/springfield/harlem-globetrotters-rivalry-2027-03-16/",

@@ -2,10 +2,10 @@
   "id": "b39efd20-eff7-4a33-8235-2965915ea340",
   "slug": "midwest-caribbean-classic",
   "title": "Midwest Caribbean Classic",
-  "seo_title": "Midwest Caribbean Classic Gymnastics Meet in Joplin",
-  "description": "A pirate-and-mermaid themed weekend of gymnastics, with high-flying routines and sparkling performances over three days.",
+  "seo_title": "Midwest Caribbean Classic in Joplin, MO",
+  "description": "A three-day, pirate-and-mermaid-themed gymnastics event with high-flying routines and sparkling performances, run by Helix Gymnastics.",
   "display_title": "Midwest Caribbean Classic",
-  "hook": "Cheer on high-flying gymnastics routines at a pirate-and-mermaid themed meet that runs all weekend, Friday through Sunday.",
+  "hook": "Watch high-flying gymnastics routines in a pirate-and-mermaid theme, running across three days.",
   "suits": null,
   "start": "2027-02-05T16:00:00+00:00",
   "end": "2027-02-08T05:00:00+00:00",
@@ -19,9 +19,12 @@
     "website": null
   },
   "categories": [
-    "live-music",
+    "festivals",
+    "community",
     "arts-and-theater",
-    "community"
+    "live-music",
+    "family",
+    "food-and-drink"
   ],
   "price": null,
   "is_free": null,
@@ -30,7 +33,7 @@
   "source_urls": [
     "https://happeningnext.com/event/midwest-caribbean-classic-eid3a0dwats4e"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "midwest-caribbean-classic-2027-02-05",
   "city_slug": "joplin",
   "path": "/events/joplin/midwest-caribbean-classic-2027-02-05/",

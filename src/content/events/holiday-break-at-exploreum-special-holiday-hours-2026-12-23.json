@@ -3,10 +3,10 @@
   "slug": "holiday-break-at-the-exploreum-special-holiday-hours",
   "title": "Holiday Break at the Exploreum - Special Holiday Hours",
   "seo_title": "Holiday Break at the Exploreum: Special Holiday Hours",
-  "description": "The Schroeder Family Exploreum is open with special holiday hours during the holiday break.",
+  "description": "Explore hands-on STEAM learning, discovery and play at the Exploreum during the school holiday break, with extra open days added. It suits families looking for something to do together while school is out. Special hours also run on several other days in the break, and the Exploreum is closed Christmas Eve, Christmas Day and New Year's Day.",
   "display_title": "Holiday Break at the Exploreum",
-  "hook": null,
-  "suits": null,
+  "hook": "Play with hands-on STEAM exhibits while school is out. Special holiday hours run noon to 6 PM on select days; closed Christmas Eve and Christmas Day.",
+  "suits": "whole_family",
   "start": "2026-12-23T18:00:00+00:00",
   "end": "2026-12-24T00:00:00+00:00",
   "timezone": "America/Chicago",
@@ -28,7 +28,7 @@
   "source_urls": [
     "https://happeningnext.com/event/holiday-break-at-the-exploreum-special-holiday-hours-eid3a0egowhcl"
   ],
-  "updated_at": "2026-12-17T10:45:45.457Z",
+  "updated_at": "2026-12-18T10:49:39.112Z",
   "public_slug": "holiday-break-at-exploreum-special-holiday-hours-2026-12-23",
   "city_slug": "joplin",
   "path": "/events/joplin/holiday-break-at-exploreum-special-holiday-hours-2026-12-23/",

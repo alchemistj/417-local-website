@@ -1,0 +1,36 @@
+{
+  "id": "1e1f6c85-a76a-421b-a2bb-9edd805cb1fc",
+  "slug": "ozarks-house-buyers-2027-q1-networking-event",
+  "title": "Ozarks House Buyers 2027 Q1 Networking Event",
+  "seo_title": "Ozarks House Buyers Q1 2027 Networking Event",
+  "description": "This is a quarterly networking event hosted by Ozarks House Buyers, a chance to meet other local business people. It runs for about three hours.",
+  "display_title": "Ozarks House Buyers Quarterly Networking Event",
+  "hook": "Meet other local business people at a quarterly networking night hosted by Ozarks House Buyers. It runs about three hours.",
+  "suits": "21_plus",
+  "start": "2027-01-13T00:00:00+00:00",
+  "end": "2027-01-13T03:00:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "Mother's Brewing Company",
+  "address": "215 South Grant Avenue, Springfield, MO, 65806",
+  "city": "Springfield",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "networking"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.eventbrite.com/e/ozarks-house-buyers-2027-q1-networking-event-tickets-2005707888286",
+  "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198995301%2F274079597639%2F1%2Foriginal.20261201-161310?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C1040%2C6240%2C3120&s=05f9cf6c43712cc9a5f8c754fb229285",
+  "source_urls": [
+    "https://www.eventbrite.com/e/ozarks-house-buyers-2027-q1-networking-event-tickets-2005707888286"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "ozarks-house-buyers-q1-networking-event-2027-01-12",
+  "city_slug": "springfield",
+  "path": "/events/springfield/ozarks-house-buyers-q1-networking-event-2027-01-12/",
+  "action_type": "details"
+}

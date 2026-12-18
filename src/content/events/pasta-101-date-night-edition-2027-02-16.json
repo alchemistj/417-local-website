@@ -1,0 +1,36 @@
+{
+  "id": "1a1a90a0-0c8b-4a42-b5cc-19b1727eb113",
+  "slug": "pasta-101-date-night-edition",
+  "title": "Pasta 101: Date Night Edition",
+  "seo_title": "Pasta 101: Date Night Fresh Pasta Class in Ozark",
+  "description": "Learn to mix, knead, roll, and shape fresh pasta by hand, then cook it and pick a sauce: Classic Pomodoro, Rich Garlic Alfredo, or Basil Pesto Cream. It suits couples who want a hands-on night together, and you sit down afterward to eat your pasta with house-baked focaccia and a Caesar salad. The class runs about two and a half hours.",
+  "display_title": "Pasta 101: Date Night Edition",
+  "hook": "Knead, roll, and shape fresh pasta by hand with your date, then eat it with focaccia and Caesar salad. The class runs about 2.5 hours.",
+  "suits": "adults",
+  "start": "2027-02-17T00:00:00+00:00",
+  "end": "2027-02-17T02:30:00+00:00",
+  "timezone": "America/Chicago",
+  "venue": "The Workshop, 840 Finley Farms Ln, Ozark, MO, 65721, United States",
+  "address": "The Workshop, 840 Finley Farms Ln, Ozark, MO, 65721, United States",
+  "city": "",
+  "state": "",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "professional-development"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://finleyfarmsmo.com/events/pasta-101-date-night-edition",
+  "image_url": null,
+  "source_urls": [
+    "https://finleyfarmsmo.com/events/pasta-101-date-night-edition"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "pasta-101-date-night-edition-2027-02-16",
+  "city_slug": "springfield",
+  "path": "/events/springfield/pasta-101-date-night-edition-2027-02-16/",
+  "action_type": "details"
+}

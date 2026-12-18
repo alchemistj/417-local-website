@@ -1,0 +1,37 @@
+{
+  "id": "6b8e506a-c120-4c78-a928-732927ffc662",
+  "slug": "lca-presents-one-of-these-nights",
+  "title": "LCA Presents: One of these Nights",
+  "seo_title": "One of These Nights: Eagles Tribute Concert",
+  "description": "One of These Nights is a band that plays the music of the Eagles, bringing classic rock favorites to the stage. It suits fans of classic rock who want to hear those songs played live.",
+  "display_title": "One of These Nights: Eagles Tribute",
+  "hook": "Hear a band play the classic rock songs of the Eagles live, from a night presented by LCA at the Cowan Civic Center.",
+  "suits": null,
+  "start": "2027-04-17T00:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "Cowan Civic Center",
+  "address": "500 East Elm Street, Lebanon, MO, 65536",
+  "city": "Lebanon",
+  "state": "MO",
+  "organizer": {
+    "name": null,
+    "website": null
+  },
+  "categories": [
+    "live-music",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://www.visitlebanonmo.org/events/2020/lca-presents-one-of-these-nights",
+  "image_url": null,
+  "source_urls": [
+    "https://www.visitlebanonmo.org/events/2020/lca-presents-one-of-these-nights"
+  ],
+  "updated_at": "2026-12-18T10:49:39.112Z",
+  "public_slug": "lca-presents-one-of-these-nights-2027-04-16",
+  "city_slug": "lebanon",
+  "path": "/events/lebanon/lca-presents-one-of-these-nights-2027-04-16/",
+  "action_type": "details"
+}
