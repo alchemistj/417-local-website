@@ -3,9 +3,9 @@
   "slug": "haygoods",
   "title": "Haygoods",
   "seo_title": "The Haygoods Live Music Show at Clay Cooper Theatre",
-  "description": "A high-energy live show where five brothers and one sister play rock, country and pop hits, switching between 20+ instruments amid big lighting and visual effects. The lineup is reimagined every year with new music and production, and the box office suggests calling early for the best seats.",
+  "description": "Watch five brothers and one sister play rock, country and pop hits live, switching between 20+ instruments amid big lighting and visual effects. The family harmonies and fast pace suit anyone who wants a high-energy music show, and the production is reworked each year with new music.",
   "display_title": "The Haygoods",
-  "hook": "Hear a family band swap between 20+ instruments on rock, country and pop hits, with flying instruments and big effects.",
+  "hook": "Hear five brothers and a sister swap between 20+ instruments on rock, country and pop hits, with flying instruments and big lighting effects.",
   "suits": null,
   "start": "2026-12-27T01:30:00+00:00",
   "end": null,
@@ -29,7 +29,7 @@
   "source_urls": [
     "https://claycooper.completeticketing.co/foxisapi.dll/getven.xo.getcal?date=2026-12-26&event=haygoods&time=1930"
   ],
-  "updated_at": "2026-12-18T10:49:39.112Z",
+  "updated_at": "2026-12-19T10:43:45.371Z",
   "public_slug": "haygoods-2026-12-26",
   "city_slug": "branson",
   "path": "/events/branson/haygoods-2026-12-26/",

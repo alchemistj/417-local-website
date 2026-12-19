@@ -1,23 +1,23 @@
 {
-  "exportedAt": "2026-12-18T10:49:39.112Z",
+  "exportedAt": "2026-12-19T10:43:45.371Z",
   "market": "all",
   "counts": {
-    "events": 974,
+    "events": 967,
     "networking": 80,
-    "entrepreneurship": 35,
-    "professional-development": 96,
+    "entrepreneurship": 34,
+    "professional-development": 95,
     "live-music": 154,
     "arts-and-theater": 243,
     "festivals": 107,
-    "family": 124,
-    "food-and-drink": 112,
+    "family": 123,
+    "food-and-drink": 110,
     "sports": 48,
-    "outdoors": 83,
-    "community": 183,
-    "holiday": 337,
+    "outdoors": 82,
+    "community": 185,
+    "holiday": 336,
     "comedy": 34,
-    "film": 16,
-    "kids": 43,
-    "classes-and-workshops": 47
+    "film": 15,
+    "kids": 41,
+    "classes-and-workshops": 46
   }
 }

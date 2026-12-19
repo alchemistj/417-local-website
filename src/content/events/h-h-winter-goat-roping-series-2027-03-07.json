@@ -3,10 +3,10 @@
   "slug": "h-h-winter-goat-roping-series",
   "title": "H/H Winter Goat Roping Series",
   "seo_title": "H/H Winter Goat Roping Series at Rafter S Arena",
-  "description": "A winter goat roping series with events running from October through March, including kids-only roping. It's a fun way for young ropers to get arena experience through the cold months.",
+  "description": "A winter goat roping series where young ropers compete in kids-only roping events, running from October through March. It suits kids who rope and families who want to cheer them on.",
   "display_title": "H/H Winter Goat Roping Series",
-  "hook": "Watch young ropers compete in kids-only goat roping, part of a series that runs October through March.",
-  "suits": null,
+  "hook": "Cheer on young ropers in kids-only goat roping, part of a winter series that runs from October through March.",
+  "suits": "young_kids",
   "start": "2027-03-07T07:30:00+00:00",
   "end": null,
   "timezone": "America/Chicago",
@@ -20,8 +20,7 @@
   },
   "categories": [
     "sports",
-    "kids",
-    "outdoors"
+    "kids"
   ],
   "price": null,
   "is_free": null,
@@ -30,7 +29,7 @@
   "source_urls": [
     "https://www.visitlebanonmo.org/events/2020/hh-winter-goat-roping-series2(2)"
   ],
-  "updated_at": "2026-12-18T10:49:39.112Z",
+  "updated_at": "2026-12-19T10:43:45.371Z",
   "public_slug": "h-h-winter-goat-roping-series-2027-03-07",
   "city_slug": "lebanon",
   "path": "/events/lebanon/h-h-winter-goat-roping-series-2027-03-07/",

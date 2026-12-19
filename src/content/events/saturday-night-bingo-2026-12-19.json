@@ -1,0 +1,37 @@
+{
+  "id": "65a86b6c-c38a-4052-9283-70adb6f58bc9",
+  "slug": "saturday-night-bingo",
+  "title": "SATURDAY NIGHT BINGO",
+  "seo_title": "Saturday Night Bingo at American Legion Post 138",
+  "description": "Play bingo at the American Legion post on a Saturday evening.",
+  "display_title": "Saturday Night Bingo",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-19T22:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "American Legion Howard S. Keeling Post 138",
+  "address": "1424 W Broadway St,Bolivar, Missouri, Bolivar, MO",
+  "city": "Bolivar",
+  "state": "MO",
+  "organizer": {
+    "name": "Rebecca Clemmons",
+    "website": null
+  },
+  "categories": [
+    "arts-and-theater",
+    "community"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/saturday-night-bingo-eid3a0eh4gxmh",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czUvYmFubmVycy9iNmE1NzBhNzY0OWI4NjMxMjFiYWNjNGM3NjA3NWYxYmEwZjBjNDY4YzRlNmM4MDhhZGU1Njk0MGRjYzk4ZDhjLXJpbWctdzczMS1oOTYwLWRjZjhmOGY4LWdtaXI_dj0xNzk3NjQyNDI1.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/saturday-night-bingo-eid3a0eh4gxmh"
+  ],
+  "updated_at": "2026-12-19T10:43:45.371Z",
+  "public_slug": "saturday-night-bingo-2026-12-19",
+  "city_slug": "bolivar",
+  "path": "/events/bolivar/saturday-night-bingo-2026-12-19/",
+  "action_type": "details"
+}

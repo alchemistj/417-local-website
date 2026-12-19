@@ -1,0 +1,37 @@
+{
+  "id": "4caace01-a8b5-471c-945a-dd2e1d6916f5",
+  "slug": "trivia-night-jgh-christmas-edition",
+  "title": "Trivia Night @ JGH Christmas Edition",
+  "seo_title": "Christmas Trivia Night at Joplin Greenhouse",
+  "description": "A Christmas edition of trivia night hosted by Joplin Greenhouse & The Coffee Shop.",
+  "display_title": "Christmas Trivia Night at JGH",
+  "hook": null,
+  "suits": null,
+  "start": "2026-12-19T23:00:00+00:00",
+  "end": null,
+  "timezone": "America/Chicago",
+  "venue": "2820 E 32nd St, Joplin, MO, United States, Missouri 64804",
+  "address": "2801 E 32nd St, Joplin, MO 64804-3132, United States, Joplin, MO",
+  "city": "Joplin",
+  "state": "MO",
+  "organizer": {
+    "name": "Joplin Greenhouse & The Coffee Shop",
+    "website": null
+  },
+  "categories": [
+    "community",
+    "holiday"
+  ],
+  "price": null,
+  "is_free": null,
+  "registration_url": "https://happeningnext.com/event/trivia-night-jgh-christmas-edition-eid3a0eh43frd",
+  "image_url": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy80YThkMmVlNDg4MWVhODRhOGRjMTcxNGY3ZjkxOWEyOTY0YTViM2RiNTRiNGFiZmY0M2ZiMWFkYWM2NzYwODEyLXJpbWctdzY3NS1oOTYwLWRjMDgwODA4LWdtaXI_dj0xNzk3NjM1MzUx.avif",
+  "source_urls": [
+    "https://happeningnext.com/event/trivia-night-jgh-christmas-edition-eid3a0eh43frd"
+  ],
+  "updated_at": "2026-12-19T10:43:45.371Z",
+  "public_slug": "trivia-night-jgh-christmas-edition-2026-12-19",
+  "city_slug": "joplin",
+  "path": "/events/joplin/trivia-night-jgh-christmas-edition-2026-12-19/",
+  "action_type": "details"
+}

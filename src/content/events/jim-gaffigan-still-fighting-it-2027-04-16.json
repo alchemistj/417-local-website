@@ -2,10 +2,10 @@
   "id": "14b85b01-ae5f-4f09-8863-578a548c7920",
   "slug": "jim-gaffigan-still-fighting-it",
   "title": "Jim Gaffigan: Still Fighting It",
-  "seo_title": "Jim Gaffigan: Still Fighting It Tour in Springfield",
-  "description": "Comedian Jim Gaffigan performs his all-new Still Fighting It Tour, with observational humor and relatable takes on everyday life. Parking is $20, or $50 for premium parking, and can be bought in advance or by credit card at the lot entrance.",
+  "seo_title": "Jim Gaffigan: Still Fighting It Comedy Tour",
+  "description": "Jim Gaffigan, an eight-time Grammy-nominated comedian known for observational humor and relatable takes on everyday life, performs his all-new Still Fighting It tour. Parking is $20, or $50 for premium parking, and can be bought in advance or by credit card at the lot entrance.",
   "display_title": "Jim Gaffigan: Still Fighting It",
-  "hook": "Laugh at Jim Gaffigan's observational takes on everyday life in his new tour. Doors open at 6 PM, and parking is $20 or $50 premium.",
+  "hook": "Laugh at Jim Gaffigan's observational takes on everyday life in his new tour. Doors open at 6 PM; parking is $20 or $50 premium.",
   "suits": null,
   "start": "2027-04-17T00:00:00+00:00",
   "end": null,
@@ -15,20 +15,20 @@
   "city": "Springfield",
   "state": "MO",
   "organizer": {
-    "name": "Great Southern Bank Arena",
+    "name": "Missouri State University",
     "website": "https://greatsouthernbankarena.com/"
   },
   "categories": [
     "comedy"
   ],
-  "price": null,
-  "is_free": null,
+  "price": "Parking: $20; Premium Parking: $50",
+  "is_free": false,
   "registration_url": "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4101",
   "image_url": null,
   "source_urls": [
     "https://greatsouthernbankarena.com/ViewEvent.aspx?ID=4101"
   ],
-  "updated_at": "2026-12-18T10:49:39.112Z",
+  "updated_at": "2026-12-19T10:43:45.371Z",
   "public_slug": "jim-gaffigan-still-fighting-it-2027-04-16",
   "city_slug": "springfield",
   "path": "/events/springfield/jim-gaffigan-still-fighting-it-2027-04-16/",
